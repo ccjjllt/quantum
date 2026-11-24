@@ -58,6 +58,28 @@ cleanup:
 * `peak_spans`/`high_spans_ge36` concentrate in 7,279-10,887, 11,809-13,364
   and the long tail 13,436-36,000+, plus the 57k-60.7k cleanup.
 
+### 1b. Value-based liveness (sharper model, from `20261124_q37_opt`)
+
+The interval model above over-counts: a wire is "live" there even when its value
+is already dead and only re-written later. The parallel line
+`experiments/invsqrt/20261124_q37_opt` re-ran liveness with a *value* model
+(`value != 0 and next access is a read`) and got a much sharper picture:
+
+* true peak 37 in only **190 ops / 11 runs**, at file lines **40,404-42,682** and
+  **51,433-51,980**; width >=36 in 504 ops, >=35 in 842, >=34 in 2,097;
+* those 190 ops contain **0 Toffolis**: all 11 runs are the same template,
+  `X ...; PUSH_CONDITION if b; CZ q_i q (16-17 partners); POP_CONDITION`
+  followed by a CCX that recomputes the same wire — i.e. the phase-correction
+  cascade of measurement-based uncomputation;
+* at all 190 peak ops the 37 live values are pairwise distinct, non-zero and
+  **affine-independent** (no `a^b=c`), and all 22 x wires are live and must be
+  restored.
+
+So both models agree the 37 is real, but the honest statement is: **37Q is
+needed only inside 11 short HMR phase-repayment cascades**, not over 25% of the
+tape. The interval histogram is still the right number for the static
+`reaction_depth`/op-rank view and for the squeeze tool's search.
+
 ## 2. Liveness / interval-colouring result (can dead wires be re-labelled?)
 
 No. Independent checks from the widthaudit + squeeze kernels:
@@ -98,11 +120,16 @@ of them with an exact rebuild: 240 (affine 63, one CCX 177) (1,120 s)
 then TIMEOUT before choosing drops (1,500 s cap)
 ```
 
-Pricing this correctly: one drop per peak run would already need ~350
-rebuilds; the whole tape only offers 53 zero-CCX sites (covering 167 of
-14,924 peak ops = **1.1 %**) and 240 one-CCX sites (<= ~5 % coverage by
-scaling). Reaching full coverage needs on the order of 2,000-3,000
-rebuilds, i.e. **2,000+ Toffoli-eq against a 44.5 budget** — 45x over.
+Pricing this correctly: the peak *is* real but it is concentrated in 11 short
+HMR-cascade runs (190 ops, see §1b). Eleven drops would be enough in
+principle, but the squeeze tool's free rebuilds are not at those sites, and the
+`q37_opt` value census proves no free rebuild can exist there: at the 190 peak
+ops the 37 values are pairwise distinct and affine-independent, so a dropped
+wire can only be restored by replaying the nonlinear AND chain that produced it
+(its inputs are already dead / not in the GF(2) span of the live values). That
+is a recompute of tens of CCX per wire, against a total 44.5 budget, and the
+tool's whole-tape numbers confirm it: 53 zero-CCX rebuild sites cover 167 of
+14,924 interval-peak ops (1.1 %), 240 one-CCX sites would cover <=5 %.
 Conclusion: 36Q is not reachable by tape edits at any acceptable price; it
 needs a register-level generator redesign (mantissa split / different
 lifetime algorithm). Do not fund squeeze-style tape work again.
