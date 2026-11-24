@@ -1,0 +1,20 @@
+{
+  "id": "qingyu1232/qcc-dqi-q890-real-20261124",
+  "title": "QCC DQI Q890 Real 20261124",
+  "code_file": "main.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "kernel_sources": [
+    "tonylica/quantum-ai-32-85306-ready",
+    "leotang09/vqcc-t7421-eligible",
+    "rithvikredrouthu/shut-up-and-calculate-vqcc-32-86114"
+  ]
+}

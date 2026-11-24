@@ -1,0 +1,318 @@
+{
+ "found": true,
+ "dir": "/kaggle/input/datasets/tonylica/quantum-ai-32-85306-task-generators/dqi",
+ "files": [
+  {
+   "name": "README.md",
+   "size": 2243
+  },
+  {
+   "name": "arithmetic.py",
+   "size": 1815
+  },
+  {
+   "name": "build.py",
+   "size": 3396
+  },
+  {
+   "name": "d16/field_1_between_products.kmx.xz",
+   "size": 17028
+  },
+  {
+   "name": "d16/field_1_entry.kmx.xz",
+   "size": 13400
+  },
+  {
+   "name": "d16/field_1_exit.kmx.xz",
+   "size": 3328
+  },
+  {
+   "name": "d16/field_1_outputs_84.tsv",
+   "size": 6841
+  },
+  {
+   "name": "d16/field_1_wiring_70.json",
+   "size": 366
+  },
+  {
+   "name": "d16/field_1_wiring_84.json",
+   "size": 1823
+  },
+  {
+   "name": "d16/field_2_between_products.kmx.xz",
+   "size": 31004
+  },
+  {
+   "name": "d16/field_2_entry.kmx.xz",
+   "size": 25692
+  },
+  {
+   "name": "d16/field_2_exit.kmx.xz",
+   "size": 4900
+  },
+  {
+   "name": "d16/field_2_outputs_84.tsv",
+   "size": 7525
+  },
+  {
+   "name": "d16/field_2_wiring_70.json",
+   "size": 383
+  },
+  {
+   "name": "d16/field_2_wiring_84.json",
+   "size": 1991
+  },
+  {
+   "name": "d16/field_3_between_products.kmx.xz",
+   "size": 5224
+  },
+  {
+   "name": "d16/field_3_entry.kmx.xz",
+   "size": 2424
+  },
+  {
+   "name": "d16/field_3_exit.kmx.xz",
+   "size": 1476
+  },
+  {
+   "name": "d16/field_3_outputs_84.tsv",
+   "size": 1141
+  },
+  {
+   "name": "d16/field_3_wiring_70.json",
+   "size": 403
+  },
+  {
+   "name": "d16/field_3_wiring_84.json",
+   "size": 527
+  },
+  {
+   "name": "d16/field_4_between_products.kmx.xz",
+   "size": 6876
+  },
+  {
+   "name": "d16/field_4_entry.kmx.xz",
+   "size": 2228
+  },
+  {
+   "name": "d16/field_4_exit.kmx.xz",
+   "size": 1264
+  },
+  {
+   "name": "d16/field_4_outputs_84.tsv",
+   "size": 1357
+  },
+  {
+   "name": "d16/field_4_wiring_70.json",
+   "size": 407
+  },
+  {
+   "name": "d16/field_4_wiring_84.json",
+   "size": 577
+  },
+  {
+   "name": "d16/inputs_70.tsv",
+   "size": 1444
+  },
+  {
+   "name": "d16/inputs_84.tsv",
+   "size": 1718
+  },
+  {
+   "name": "d16/outputs_70.tsv",
+   "size": 489
+  },
+  {
+   "name": "decoder/classical_decoder_entry.kmx.xz",
+   "size": 510456
+  },
+  {
+   "name": "decoder/decoder_return.kmx.xz",
+   "size": 26351692
+  },
+  {
+   "name": "decoder/field_1_to_field_2.kmx.xz",
+   "size": 1633036
+  },
+  {
+   "name": "decoder/field_2_to_root_1330_phase.kmx.xz",
+   "size": 15234648
+  },
+  {
+   "name": "decoder/field_3_to_field_4.kmx.xz",
+   "size": 4793580
+  },
+  {
+   "name": "decoder/pa001_field_1.kmx.xz",
+   "size": 23820
+  },
+  {
+   "name": "decoder/pa001_field_2.kmx.xz",
+   "size": 40084
+  },
+  {
+   "name": "decoder/pa001_field_3.kmx.xz",
+   "size": 7012
+  },
+  {
+   "name": "decoder/pa001_field_4.kmx.xz",
+   "size": 8736
+  },
+  {
+   "name": "decoder/quantum_decoder_to_field_1.kmx.xz",
+   "size": 18215040
+  },
+  {
+   "name": "decoder/registers.kmx.xz",
+   "size": 66844
+  },
+  {
+   "name": "decoder/root_1330_phase_to_field_3.kmx.xz",
+   "size": 9611788
+  },
+  {
+   "name": "selector/cached_words.json",
+   "size": 401
+  },
+  {
+   "name": "selector/residual_maps.tsv",
+   "size": 16642787
+  },
+  {
+   "name": "selector.py",
+   "size": 6635
+  },
+  {
+   "name": "stages.json",
+   "size": 2212
+  }
+ ],
+ "alloc_lines": [
+  "build.py:15: from selector import Classical, emit_lambda_phase, emit_selector, gauges",
+  "build.py:54: elif stage[\"generate\"] == \"restore_gauges\":",
+  "build.py:55: gauges(Classical(stream), restore=True)",
+  "selector.py:1: \"\"\"Emit the compact PA001 lambda-only classical gauge selector as native KMX.\"\"\"",
+  "selector.py:179: def gauges(emit, restore=False):",
+  "selector.py:208: gauges(emit)",
+  "selector.py:212: \"\"\"Map the stored gauge through the inverse root-1330 phase response.\"\"\""
+ ],
+ "stages_json": [
+  {
+   "kmx": "decoder/registers.kmx.xz"
+  },
+  {
+   "generate": "lambda_selector"
+  },
+  {
+   "kmx": "decoder/classical_decoder_entry.kmx.xz"
+  },
+  {
+   "kmx": "decoder/quantum_decoder_to_field_1.kmx.xz"
+  },
+  {
+   "field": 1,
+   "pa001": "decoder/pa001_field_1.kmx.xz",
+   "d16": [
+    {
+     "kmx": "d16/field_1_entry.kmx.xz"
+    },
+    {
+     "product": "d16/field_1_wiring_84.json"
+    },
+    {
+     "kmx": "d16/field_1_between_products.kmx.xz"
+    },
+    {
+     "product": "d16/field_1_wiring_70.json"
+    },
+    {
+     "kmx": "d16/field_1_exit.kmx.xz"
+    }
+   ]
+  },
+  {
+   "kmx": "decoder/field_1_to_field_2.kmx.xz"
+  },
+  {
+   "field": 2,
+   "pa001": "decoder/pa001_field_2.kmx.xz",
+   "d16": [
+    {
+     "kmx": "d16/field_2_entry.kmx.xz"
+    },
+    {
+     "product": "d16/field_2_wiring_84.json"
+    },
+    {
+     "kmx": "d16/field_2_between_products.kmx.xz"
+    },
+    {
+     "product": "d16/field_2_wiring_70.json"
+    },
+    {
+     "kmx": "d16/field_2_exit.kmx.xz"
+    }
+   ]
+  },
+  {
+   "kmx": "decoder/field_2_to_root_1330_phase.kmx.xz"
+  },
+  {
+   "generate": "lambda_phase"
+  },
+  {
+   "kmx": "decoder/root_1330_phase_to_field_3.kmx.xz"
+  },
+  {
+   "field": 3,
+   "pa001": "decoder/pa001_field_3.kmx.xz",
+   "d16": [
+    {
+     "kmx": "d16/field_3_entry.kmx.xz"
+    },
+    {
+     "product": "d16/field_3_wiring_84.json"
+    },
+    {
+     "kmx": "d16/field_3_between_products.kmx.xz"
+    },
+    {
+     "product": "d16/field_3_wiring_70.json"
+    },
+    {
+     "kmx": "d16/field_3_exit.kmx.xz"
+    }
+   ]
+  },
+  {
+   "kmx": "decoder/field_3_to_field_4.kmx.xz"
+  },
+  {
+   "field": 4,
+   "pa001": "decoder/pa001_field_4.kmx.xz",
+   "d16": [
+    {
+     "kmx": "d16/field_4_entry.kmx.xz"
+    },
+    {
+     "product": "d16/field_4_wiring_84.json"
+    },
+    {
+     "kmx": "d16/field_4_between_products.kmx.xz"
+    },
+    {
+     "product": "d16/field_4_wiring_70.json"
+    },
+    {
+     "kmx": "d16/field_4_exit.kmx.xz"
+    }
+   ]
+  },
+  {
+   "kmx": "decoder/decoder_return.kmx.xz"
+  },
+  {
+   "generate": "restore_gauges"
+  }
+ ]
+}

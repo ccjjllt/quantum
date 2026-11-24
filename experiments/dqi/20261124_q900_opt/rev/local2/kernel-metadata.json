@@ -1,0 +1,18 @@
+{
+  "id": "qingyu1232/qcc-dqi-rev-local2-20261124",
+  "title": "QCC DQI Rev Local2 20261124",
+  "code_file": "main.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "kernel_sources": [
+    "rithvikredrouthu/shut-up-and-calculate-vqcc-32-86114"
+  ]
+}

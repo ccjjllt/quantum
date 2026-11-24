@@ -1,0 +1,21 @@
+{
+  "id": "qingyu1232/qcc-dqi-tof-prof-20261124",
+  "title": "QCC DQI Tof Prof 20261124",
+  "code_file": "main.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "ahoirg/qcc-reproducible-circuit-assets",
+    "leotang09/vqcc-t7421-eligible-generators"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "kernel_sources": [
+    "aslan007x/qcc-v4-portfolio"
+  ]
+}

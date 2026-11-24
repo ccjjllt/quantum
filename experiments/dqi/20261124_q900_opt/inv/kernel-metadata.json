@@ -1,0 +1,23 @@
+{
+  "id": "qingyu1232/qcc-dqi-q890-inventory-20261124",
+  "title": "QCC DQI Q890 Inventory 20261124",
+  "code_file": "main.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "leotang09/vqcc-t7421-eligible-generators",
+    "ahoirg/qcc-reproducible-circuit-assets",
+    "tonylica/quantum-ai-32-85306-task-generators"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "kernel_sources": [
+    "tonylica/quantum-ai-32-85306-ready",
+    "aslan007x/qcc-v4-portfolio"
+  ]
+}
