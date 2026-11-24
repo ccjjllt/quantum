@@ -1,0 +1,37 @@
+[{"stream_name":"stdout","time":11.779052996,"data":"ThemBones invsqrt source: /kaggle/input/datasets/danishlynxthembones/vqcc-thembones-milestone-generators/invsqrt\n"}
+,{"stream_name":"stdout","time":18.367910321,"data":"[   17.2s] layout ready\n"}
+,{"stream_name":"stdout","time":20.548125863,"data":"[   19.3s] [preflight] rc=0 2.2s :: /usr/bin/python3 -c import sys,numpy,scipy,numba,kickmix;print(sys.version);print(numpy.__version__, scipy.__version__, numba.__version__)\n"}
+,{"stream_name":"stdout","time":20.548372363,"data":"[   19.3s] preflight ok\n"}
+,{"stream_name":"stdout","time":628.632829095,"data":"[  627.4s] [el_cores0] rc=0 608.1s :: bash /tmp/tbhome/Quantum/tools/elig_inv_stack.sh q18 el /kaggle/input/datasets/danishlynxthembones/vqcc-thembones-milestone-generators/invsqrt/prog/dq\n"}
+,{"stream_name":"stdout","time":628.676753922,"data":"[  627.5s] control final: {\"sha256\": \"e2787831e1d4ce3abe19c4e7e634a7329cbb526244c98bb3cc36748156b20793\", \"qubits\": 39, \"ops\": 24894, \"toffoli_static\": 1500, \"toffoli_exp\": 1408.0, \"zpow\": {\"clifford\": 0, \"t\": 3, \"rotation\": 33}, \"rot_eq\": 239.0, \"C_est\": 1647.0, \"num_qubits\": 39, \"num_ops\": 24894}\n"}
+,{"stream_name":"stdout","time":694.193983343,"data":"[  693.0s] VERIFY [control] {\"status\": \"PASS\", \"score\": 63074.76240947754, \"toffoli_equivalent\": 1617.3016002430138, \"toffoli_count\": 1379.8806782423985, \"max_toffoli_count\": 1500, \"t_count\": 3.0, \"rotation_count\": 33.0, \"rotation_eps\": 2.6793418329568626e-13, \"num_qubits\": 39, \"reaction_depth\": 1279, \"num_ops\": 24894, \"verified_shots\": 3133452, \"worst_error_over_tolerance\": 0.9995545416459666, \"worst_x\": 89, \"circuit_sha256\n"}
+,{"stream_name":"stdout","time":701.348039964,"data":"[  700.1s] [emit_control_emit] rc=0 7.2s :: /tmp/tbhome/qcc/.venv/bin/python -I /tmp/tbhome/Quantum/tools/r64_inv_stack_xcrun.py emit /tmp/tbhome/qcc/ws/f9_i1/src/el /tmp/tbhome/probe/control_em\n"}
+,{"stream_name":"stdout","time":701.536891343,"data":"[  700.3s] [early_control_emit] rc=0 0.2s :: /tmp/tbhome/qcc/.venv/bin/python /tmp/tbhome/Quantum/tools/r63_inv_ghost_early.py /tmp/tbhome/probe/control_emit/invsqrt.kmx /tmp/tbhome/probe/control\n"}
+,{"stream_name":"stdout","time":701.739751057,"data":"[  700.5s] [xpair_control_emit] rc=0 0.2s :: /tmp/tbhome/qcc/.venv/bin/python /tmp/tbhome/Quantum/tools/inv_i39_xpair.py /tmp/tbhome/probe/control_emit/early.kmx /tmp/tbhome/probe/control_emit/xp\n"}
+,{"stream_name":"stdout","time":726.038270568,"data":"[  724.8s] [relabel_control_emit] rc=0 24.3s :: /tmp/tbhome/qcc/.venv/bin/python /tmp/tbhome/Quantum/tools/inv_i39_relabel.py /tmp/tbhome/probe/control_emit/xpair.kmx /tmp/tbhome/probe/control_emit/\n"}
+,{"stream_name":"stdout","time":726.124788539,"data":"[  724.9s] probe control_emit: /tmp/tbhome/probe/control_emit/xpair.kmx: wires before 40, peak busy 39, labels after 39 (24 s) -\u003e /tmp/tbhome/probe/control_emit/relabelled.kmx\n"}
+,{"stream_name":"stdout","time":726.633148897,"data":"[  725.4s] [emit_tags38] rc=1 0.5s :: /tmp/tbhome/qcc/.venv/bin/python -I /tmp/tbhome/Quantum/tools/r64_inv_stack_xcrun.py emit /tmp/tbhome/qcc/ws/f9_i1/src/el /tmp/tbhome/probe/tags38 /tm\n"}
+,{"stream_name":"stdout","time":726.633985705,"data":"[  725.4s] probe tags38: EMIT FAILED\n"}
+,{"stream_name":"stdout","time":727.142442956,"data":"[  725.9s] [emit_tags37] rc=1 0.5s :: /tmp/tbhome/qcc/.venv/bin/python -I /tmp/tbhome/Quantum/tools/r64_inv_stack_xcrun.py emit /tmp/tbhome/qcc/ws/f9_i1/src/el /tmp/tbhome/probe/tags37 /tm\n"}
+,{"stream_name":"stdout","time":727.143360967,"data":"[  725.9s] probe tags37: EMIT FAILED\n"}
+,{"stream_name":"stdout","time":734.069687582,"data":"[  732.9s] [emit_end38] rc=1 6.9s :: /tmp/tbhome/qcc/.venv/bin/python -I /tmp/tbhome/Quantum/tools/r64_inv_stack_xcrun.py emit /tmp/tbhome/qcc/ws/f9_i1/src/el /tmp/tbhome/probe/end38 /tmp\n"}
+,{"stream_name":"stdout","time":734.070625366,"data":"[  732.9s] probe end38: EMIT FAILED\n"}
+,{"stream_name":"stdout","time":734.56755377,"data":"[  733.4s] [emit_h1_38] rc=1 0.5s :: /tmp/tbhome/qcc/.venv/bin/python -I /tmp/tbhome/Quantum/tools/r64_inv_stack_xcrun.py emit /tmp/tbhome/qcc/ws/f9_i1/src/el /tmp/tbhome/probe/h1_38 /tmp\n"}
+,{"stream_name":"stdout","time":734.568551182,"data":"[  733.4s] probe h1_38: EMIT FAILED\n"}
+,{"stream_name":"stdout","time":740.669078881,"data":"[  739.5s] [emit_main2_38] rc=1 6.1s :: /tmp/tbhome/qcc/.venv/bin/python -I /tmp/tbhome/Quantum/tools/r64_inv_stack_xcrun.py emit /tmp/tbhome/qcc/ws/f9_i1/src/el /tmp/tbhome/probe/main2_38 /\n"}
+,{"stream_name":"stdout","time":740.670165915,"data":"[  739.5s] probe main2_38: EMIT FAILED\n"}
+,{"stream_name":"stdout","time":741.190409863,"data":"[  740.0s] [emit_cap38] rc=1 0.5s :: /tmp/tbhome/qcc/.venv/bin/python -I /tmp/tbhome/Quantum/tools/r64_inv_stack_xcrun.py emit /tmp/tbhome/qcc/ws/f9_i1/src/el /tmp/tbhome/probe/cap38 /tmp\n"}
+,{"stream_name":"stdout","time":741.192011168,"data":"[  740.0s] probe cap38: EMIT FAILED\n"}
+,{"stream_name":"stdout","time":747.367407569,"data":"[  746.2s] [emit_r23n38] rc=1 6.2s :: /tmp/tbhome/qcc/.venv/bin/python -I /tmp/tbhome/Quantum/tools/r64_inv_stack_xcrun.py emit /tmp/tbhome/qcc/ws/f9_i1/src/el /tmp/tbhome/probe/r23n38 /tm\n"}
+,{"stream_name":"stdout","time":747.368505626,"data":"[  746.2s] probe r23n38: EMIT FAILED\n"}
+,{"stream_name":"stdout","time":747.875369625,"data":"[  746.7s] [emit_cap38_r23n38] rc=1 0.5s :: /tmp/tbhome/qcc/.venv/bin/python -I /tmp/tbhome/Quantum/tools/r64_inv_stack_xcrun.py emit /tmp/tbhome/qcc/ws/f9_i1/src/el /tmp/tbhome/probe/cap38_r23n\n"}
+,{"stream_name":"stdout","time":747.876548303,"data":"[  746.7s] probe cap38_r23n38: EMIT FAILED\n"}
+,{"stream_name":"stdout","time":747.877112058,"data":"[  746.7s] best probe: None\n"}
+,{"stream_name":"stdout","time":747.877593998,"data":"[  746.7s] ALL DONE\n"}
+,{"stream_name":"stderr","time":750.925528732,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":750.925563862,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":751.283803074,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":751.283837255,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":752.354545958,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":753.73050229,"data":"[NbConvertApp] Writing 355255 bytes to __results__.html\n"}
+]

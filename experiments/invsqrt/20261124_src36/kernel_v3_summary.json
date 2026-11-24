@@ -1,0 +1,295 @@
+{
+  "control": {
+    "sha256": "e2787831e1d4ce3abe19c4e7e634a7329cbb526244c98bb3cc36748156b20793",
+    "qubits": 39,
+    "ops": 24894,
+    "toffoli_static": 1500,
+    "toffoli_exp": 1408.0,
+    "zpow": {
+      "clifford": 0,
+      "t": 3,
+      "rotation": 33
+    },
+    "rot_eq": 239.0,
+    "C_est": 1647.0,
+    "num_qubits": 39,
+    "num_ops": 24894
+  },
+  "steps": {
+    "preflight": {
+      "rc": 0,
+      "time_s": 2.2,
+      "tail": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]\n2.1.3 1.16.3 0.61.2\n"
+    },
+    "el_cores0": {
+      "rc": 0,
+      "time_s": 608.1,
+      "tail": "l cost 99, held 19\nemit /tmp/tbhome/qcc/ws/f9_i1/files/el: sha f06c6e1c880a638b0830 toffolis_exp 1402.38 static 1493 wires 40 peak 40 kmb qubits 40; w24 log [{'w22_lend': 28, 'dlow': 32, 'ands': 6}, {'w22_lend': 28, 'dlow': 32, 'ands': 6}]\n== all-input check of the emit against fc18_M's emit 16:17:16Z (11 s)\nELIG: comparison with the published fc18_M emit skipped\n== width step (relabel) 16:17:16Z (11 s)\nHMR q21: moved back over 5 ops; now right after: CX q21 q37\nremoved 666 X pairs: [(595, 598, 'q20'), (594, 599, 'q21'), (614, 615, 'q18'), (\n/tmp/tbhome/qcc/ws/f9_i1/files/el_x/invsqrt.kmx: wires before 40, peak busy 39, labels after 39 (24 s) -> /tmp/tbhome/qcc/ws/f9_i1/files/el_w/invsqrt.kmx\n== all-input check (emit vs relabelled) 16:17:40Z (35 s)\nnew, outcomes rand seed 2: x restored True, dirty wires [], phase differs from the base on 0 inputs, Toffoli-like 1402.372 a shot, 39 wires [7 s]\nCHECK PASS: Toffoli-like a shot with random outcomes = 1402.373 (mean of the two seeds; the exact expectation is the generator's toffolis_exp)\n== P1 pass + post-chain 16:18:12Z (67 s)\nsites 19, rewritten 19, skipped [] expected Toffoli-class: 1430.500 -> 1411.500 CHECK PASS 10.8 s \nel_w.aff: fair-coin Toffoli-class 1411.500 -> 1408.500 (-3.000); CHECK against the input PASS\nT-type Z_POWs folded: 1 (T -1 per shot); CHECK against the input PASS\npost-chain final: /tmp/tbhome/qcc/ws/f9_i1/files/el_w.pc/el_w.aff/final.kmb  sha 01bf598e2e691ecc  16:26:40Z (575 s)\n== R91 split-debt pass (the b312 carry) 16:26:40Z (575 s)\nr91pass: b312 -> coin b270, HMR op 16862, t op 17037\nb270: delete 5 ops ['CCX q12 q13 q29 if b270', 'CZ q12 q14 if b270', 'PUSH_CONDITION if b270', 'CZ q12 q13 if b1005', 'POP_CONDITION']; insert 8 after op 16862, 2 after op 17037 (CCX q11 q29 q33)\nops 24889 -> 24894 qubits 39 bits 1362\nnew, outcomes rand seed 2: x restored True, dirty wires [], phase differs from the base on 0 inputs, Toffoli-like 1379.874 a shot, 39 wires [7 s]\nCHECK PASS: Toffoli-like a shot with random outcomes = 1379.877 (mean of the two seeds; the exact expectation is the generator's toffolis_exp)\ntext written, ops 24894 qubits 39\nfinal: /tmp/tbhome/qcc/ws/f9_i1/best/el/invsqrt.kmb  sha e2787831e1d4ce3a  carry 1  16:27:13Z (608 s)\nwires: 39\n== EXACT PROOF against the base, ALL inputs 16:27:13Z (608 s)\nELIG: proof against the published base skipped; CHECK PASS (skipped)\n== PROVED 16:27:13Z: wall-clock 608 s from the program to the proved file /tmp/tbhome/qcc/ws/f9_i1/best/el/invsqrt.kmb\n"
+    },
+    "emit_control_emit": {
+      "rc": 0,
+      "time_s": 7.2,
+      "tail": "fx xc applied: XC='DIV1' XT='MAIN' XTK=''\nm3: merged blocks [27][28, 29, 30] (n 11): forward 44.0 -> 42.0, 3 carries renamed, peak carries 4 + held\nm3: merged blocks [27][28, 29, 30] (n 11): forward 44.0 -> 42.0, 3 carries renamed, peak carries 4 + held\nR55 net: pairs 59, cap 3, model cost 99, held 19\nemit /tmp/tbhome/probe/control_emit: sha d22882ad6cfd2bc6958c toffolis_exp 1403.50 static 1502 wires 40 peak 40 kmb qubits 40; w24 log [{'w22_lend': 28, 'dlow': 32, 'ands': 6}, {'w22_lend': 28, 'dlow': 32, 'ands': 6}]\n\nSTDERR:\nFC17 r24 undo: cap 39 live 37 C 2\nFC17 skipE row 24: undo kind mixed k=1 C 2 xccz 8\nFC17 r24 undo: cap 39 live 37 C 2\nFC17 skipE row 24: undo kind mixed k=1 C 2 xccz 8\n"
+    },
+    "early_control_emit": {
+      "rc": 0,
+      "time_s": 0.2,
+      "tail": "HMR q18: moved back over 10 ops; now right after: CX q18 q21\nHMR q19: moved back over 9 ops; now right after: CX q19 q21\nHMR q20: moved back over 3 ops; now right after: CCX q20 q36 q37\nHMR q21: moved back over 5 ops; now right after: CX q21 q37\n"
+    },
+    "xpair_control_emit": {
+      "rc": 0,
+      "time_s": 0.2,
+      "tail": "removed 666 X pairs: [(595, 598, 'q20'), (594, 599, 'q21'), (614, 615, 'q18'), (756, 787, 'q21'), (860, 896, 'q20'), (861, 897, 'q21'), (985, 1026, 'q19'), (986, 1027, 'q20'), (987, 1028, 'q21'), (1131, 1177, 'q18'), (1132, 1178, 'q19'), (1133, 1179, 'q20')]\n"
+    },
+    "relabel_control_emit": {
+      "rc": 0,
+      "time_s": 24.3,
+      "tail": "/tmp/tbhome/probe/control_emit/xpair.kmx: wires before 40, peak busy 39, labels after 39 (24 s) -> /tmp/tbhome/probe/control_emit/relabelled.kmx\n"
+    },
+    "emit_tags38": {
+      "rc": 1,
+      "time_s": 0.5,
+      "tail": "IV1': 38, 'DIV2': 38, 'END': 38} (others 39)\n\nSTDERR:\nTraceback (most recent call last):\n  File \"/tmp/tbhome/Quantum/tools/r64_inv_stack_xcrun.py\", line 45, in <module>\n    R.main()\n    ~~~~~~^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fw_fcpolrun.py\", line 112, in main\n    c, regs = F8.build_full(cfg, [int(t) for t in a[\"ang\"]], [int(t) for t in a[\"feat\"]])\n              ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fk_w24ret.py\", line 405, in build_full\n    c, regs = ob(cfg, ang, feat)\n              ~~^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1872, in build_full\n    rel = relations(cfg)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1479, in relations\n    r3, _ = derive_relations(dict(cfg, _rel1=r1, _rel2=r2), \"main\")\n            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1430, in derive_relations\n    c, regs = build(cfg, [\"root\", \"centre\", \"div1\", \"div2\", \"main\"], relations=rel12)\n              ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fk_w24ret.py\", line 395, in build\n    return obuild(*a, **kw)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1564, in build\n    regs[\"word\"], regs[\"rest\"] = st_main(c, regs[\"U\"], v, cfg)\n                                 ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1c.py\", line 2017, in st_main_h1c\n    c0 = stage(F8, c, U, cfg_)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1c.py\", line 1461, in stage\n    _sw1_pre = _sword_g0(F8, c, o, T, R, s, nb, lits, tog, tstate, par, first=True)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1c.py\", line 889, in _sword_g0\n    k_f = table(bw)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1c.py\", line 826, in table\n    k_ += CP.emit(c, pg, list(zin) + [bw_[d] for d in given], [bw_[q_] for q_ in bs_],\n          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                  max(1, c.cap - c.live))\n                  ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fw_chiprog.py\", line 499, in emit\n    assert sched is not None, \"no schedule within %d temporaries\" % budget\n           ^^^^^^^^^^^^^^^^^\nAssertionError: no schedule within 1 temporaries\n"
+    },
+    "emit_tags37": {
+      "rc": 1,
+      "time_s": 0.5,
+      "tail": "IV1': 37, 'DIV2': 37, 'END': 37} (others 39)\n\nSTDERR:\nTraceback (most recent call last):\n  File \"/tmp/tbhome/Quantum/tools/r64_inv_stack_xcrun.py\", line 45, in <module>\n    R.main()\n    ~~~~~~^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fw_fcpolrun.py\", line 112, in main\n    c, regs = F8.build_full(cfg, [int(t) for t in a[\"ang\"]], [int(t) for t in a[\"feat\"]])\n              ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fk_w24ret.py\", line 405, in build_full\n    c, regs = ob(cfg, ang, feat)\n              ~~^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1872, in build_full\n    rel = relations(cfg)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1479, in relations\n    r3, _ = derive_relations(dict(cfg, _rel1=r1, _rel2=r2), \"main\")\n            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1430, in derive_relations\n    c, regs = build(cfg, [\"root\", \"centre\", \"div1\", \"div2\", \"main\"], relations=rel12)\n              ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fk_w24ret.py\", line 395, in build\n    return obuild(*a, **kw)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1564, in build\n    regs[\"word\"], regs[\"rest\"] = st_main(c, regs[\"U\"], v, cfg)\n                                 ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1c.py\", line 2017, in st_main_h1c\n    c0 = stage(F8, c, U, cfg_)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1c.py\", line 1461, in stage\n    _sw1_pre = _sword_g0(F8, c, o, T, R, s, nb, lits, tog, tstate, par, first=True)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1c.py\", line 889, in _sword_g0\n    k_f = table(bw)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1c.py\", line 826, in table\n    k_ += CP.emit(c, pg, list(zin) + [bw_[d] for d in given], [bw_[q_] for q_ in bs_],\n          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                  max(1, c.cap - c.live))\n                  ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fw_chiprog.py\", line 499, in emit\n    assert sched is not None, \"no schedule within %d temporaries\" % budget\n           ^^^^^^^^^^^^^^^^^\nAssertionError: no schedule within 1 temporaries\n"
+    },
+    "emit_end38": {
+      "rc": 1,
+      "time_s": 6.9,
+      "tail": "fx xc applied: XC='DIV1' XT='MAIN' XTK=''\nper-tag caps: {'END': 38} (others 39)\nm3: merged blocks [27][28, 29, 30] (n 11): forward 44.0 -> 42.0, 3 carries renamed, peak carries 4 + held\nm3: merged blocks [27][28, 29, 30] (n 11): forward 44.0 -> 42.0, 3 carries renamed, peak carries 4 + held\nR55 net: pairs 59, cap 2, model cost 119, held -1\n\nSTDERR:\nFC17 r24 undo: cap 39 live 37 C 2\nFC17 skipE row 24: undo kind mixed k=1 C 2 xccz 8\nFC17 r24 undo: cap 39 live 37 C 2\nFC17 skipE row 24: undo kind mixed k=1 C 2 xccz 8\nTraceback (most recent call last):\n  File \"/tmp/tbhome/Quantum/tools/r64_inv_stack_xcrun.py\", line 45, in <module>\n    R.main()\n    ~~~~~~^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fw_fcpolrun.py\", line 112, in main\n    c, regs = F8.build_full(cfg, [int(t) for t in a[\"ang\"]], [int(t) for t in a[\"feat\"]])\n              ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fk_w24ret.py\", line 405, in build_full\n    c, regs = ob(cfg, ang, feat)\n              ~~^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1880, in build_full\n    info = st_end_f1(c, regs[\"word\"], regs[\"F\"], ang, feat, cfg)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_w26.py\", line 87, in st_end_f1\n    return EPN.emit_ring(c, word, F, net, ang, feat, cap, const_token=ci, const_one=True,\n           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                         retire=retire, **extra)\n                         ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fk_epN.py\", line 315, in emit_ring\n    feat_fn(ep, p, w[x], wrap_ang)\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fk_epN.py\", line 121, in feature\n    h = ep.lanes.get()\n  File \"/tmp/tbhome/Quantum/tools/invsqrt_fk_epkit.py\", line 92, in get\n    assert self.used <= self.cap, (\"endpoint lanes\", self.used, self.cap)\n           ^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('endpoint lanes', 3, 2)\n"
+    },
+    "emit_h1_38": {
+      "rc": 1,
+      "time_s": 0.5,
+      "tail": " XTK=''\nper-tag caps: {'H1': 38} (others 39)\n\nSTDERR:\nTraceback (most recent call last):\n  File \"/tmp/tbhome/Quantum/tools/r64_inv_stack_xcrun.py\", line 45, in <module>\n    R.main()\n    ~~~~~~^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fw_fcpolrun.py\", line 112, in main\n    c, regs = F8.build_full(cfg, [int(t) for t in a[\"ang\"]], [int(t) for t in a[\"feat\"]])\n              ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fk_w24ret.py\", line 405, in build_full\n    c, regs = ob(cfg, ang, feat)\n              ~~^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1872, in build_full\n    rel = relations(cfg)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1479, in relations\n    r3, _ = derive_relations(dict(cfg, _rel1=r1, _rel2=r2), \"main\")\n            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1430, in derive_relations\n    c, regs = build(cfg, [\"root\", \"centre\", \"div1\", \"div2\", \"main\"], relations=rel12)\n              ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fk_w24ret.py\", line 395, in build\n    return obuild(*a, **kw)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1564, in build\n    regs[\"word\"], regs[\"rest\"] = st_main(c, regs[\"U\"], v, cfg)\n                                 ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1c.py\", line 2017, in st_main_h1c\n    c0 = stage(F8, c, U, cfg_)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1c.py\", line 1461, in stage\n    _sw1_pre = _sword_g0(F8, c, o, T, R, s, nb, lits, tog, tstate, par, first=True)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1c.py\", line 889, in _sword_g0\n    k_f = table(bw)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1c.py\", line 826, in table\n    k_ += CP.emit(c, pg, list(zin) + [bw_[d] for d in given], [bw_[q_] for q_ in bs_],\n          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                  max(1, c.cap - c.live))\n                  ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fw_chiprog.py\", line 499, in emit\n    assert sched is not None, \"no schedule within %d temporaries\" % budget\n           ^^^^^^^^^^^^^^^^^\nAssertionError: no schedule within 1 temporaries\n"
+    },
+    "emit_main2_38": {
+      "rc": 1,
+      "time_s": 6.1,
+      "tail": "ull(cfg, [int(t) for t in a[\"ang\"]], [int(t) for t in a[\"feat\"]])\n              ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fk_w24ret.py\", line 405, in build_full\n    c, regs = ob(cfg, ang, feat)\n              ~~^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1872, in build_full\n    rel = relations(cfg)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1479, in relations\n    r3, _ = derive_relations(dict(cfg, _rel1=r1, _rel2=r2), \"main\")\n            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1430, in derive_relations\n    c, regs = build(cfg, [\"root\", \"centre\", \"div1\", \"div2\", \"main\"], relations=rel12)\n              ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fk_w24ret.py\", line 395, in build\n    return obuild(*a, **kw)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1564, in build\n    regs[\"word\"], regs[\"rest\"] = st_main(c, regs[\"U\"], v, cfg)\n                                 ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1c.py\", line 2021, in st_main_h1c\n    return orig(c, U, v, cfg_)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py [FC2 w26 patch]\", line 82, in st_main\n    dm = 0.0\n    \n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fx_xc.py\", line 71, in fadd\n    return orig_fadd(c, ctl, src, tgt, cin, force)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_arith.py\", line 300, in fadd\n    add(c, src, tgt, cin, force)\n    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fk_w24ret.py\", line 726, in add\n    return _r24_lazy_block(c, list(src), list(tgt), info)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_k4fuse.py\", line 668, in route\n    _r16 = r24_lazy_block_k4(c, src, tgt, info)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_k4fuse.py\", line 687, in r24_lazy_block_k4\n    return _S17.r24_block(c, src, tgt, info)\n           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc17_skipe.py\", line 547, in r24_block\n    assert C >= 2 or __import__(\"os\").environ.get(\"FC18_C1\"), (\"row 24 skipE: undo needs two clean wires\", C)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('row 24 skipE: undo needs two clean wires', 1)\n"
+    },
+    "emit_cap38": {
+      "rc": 1,
+      "time_s": 0.5,
+      "tail": "fx xc applied: XC='DIV1' XT='MAIN' XTK=''\n\nSTDERR:\nTraceback (most recent call last):\n  File \"/tmp/tbhome/Quantum/tools/r64_inv_stack_xcrun.py\", line 45, in <module>\n    R.main()\n    ~~~~~~^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fw_fcpolrun.py\", line 112, in main\n    c, regs = F8.build_full(cfg, [int(t) for t in a[\"ang\"]], [int(t) for t in a[\"feat\"]])\n              ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fk_w24ret.py\", line 405, in build_full\n    c, regs = ob(cfg, ang, feat)\n              ~~^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1872, in build_full\n    rel = relations(cfg)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1479, in relations\n    r3, _ = derive_relations(dict(cfg, _rel1=r1, _rel2=r2), \"main\")\n            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1430, in derive_relations\n    c, regs = build(cfg, [\"root\", \"centre\", \"div1\", \"div2\", \"main\"], relations=rel12)\n              ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fk_w24ret.py\", line 395, in build\n    return obuild(*a, **kw)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1564, in build\n    regs[\"word\"], regs[\"rest\"] = st_main(c, regs[\"U\"], v, cfg)\n                                 ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1c.py\", line 2017, in st_main_h1c\n    c0 = stage(F8, c, U, cfg_)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1c.py\", line 1461, in stage\n    _sw1_pre = _sword_g0(F8, c, o, T, R, s, nb, lits, tog, tstate, par, first=True)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1c.py\", line 889, in _sword_g0\n    k_f = table(bw)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1c.py\", line 826, in table\n    k_ += CP.emit(c, pg, list(zin) + [bw_[d] for d in given], [bw_[q_] for q_ in bs_],\n          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                  max(1, c.cap - c.live))\n                  ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fw_chiprog.py\", line 499, in emit\n    assert sched is not None, \"no schedule within %d temporaries\" % budget\n           ^^^^^^^^^^^^^^^^^\nAssertionError: no schedule within 1 temporaries\n"
+    },
+    "emit_r23n38": {
+      "rc": 1,
+      "time_s": 6.2,
+      "tail": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fk_w24ret.py\", line 405, in build_full\n    c, regs = ob(cfg, ang, feat)\n              ~~^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1872, in build_full\n    rel = relations(cfg)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1479, in relations\n    r3, _ = derive_relations(dict(cfg, _rel1=r1, _rel2=r2), \"main\")\n            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1430, in derive_relations\n    c, regs = build(cfg, [\"root\", \"centre\", \"div1\", \"div2\", \"main\"], relations=rel12)\n              ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fk_w24ret.py\", line 395, in build\n    return obuild(*a, **kw)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1564, in build\n    regs[\"word\"], regs[\"rest\"] = st_main(c, regs[\"U\"], v, cfg)\n                                 ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1c.py\", line 2021, in st_main_h1c\n    return orig(c, U, v, cfg_)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py [FC2 w26 patch]\", line 82, in st_main\n    dm = 0.0\n    \n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fx_xc.py\", line 71, in fadd\n    return orig_fadd(c, ctl, src, tgt, cin, force)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_arith.py\", line 300, in fadd\n    add(c, src, tgt, cin, force)\n    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc16_r24n.py\", line 391, in add\n    return block23(c, list(src), list(tgt), info, info[\"cap\"])\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc17_skipe.py\", line 637, in block23\n    return block23_skipe(c, src, tgt, info, cap, st)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc17_skipe.py\", line 677, in block23_skipe\n    debts = NW.fwd(c, src[:9], list(tgt[:9]), None)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_narrow.py\", line 146, in fwd\n    t = c.alloc(1)[0]\n        ~~~~~~~^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc17_skipe.py\", line 665, in alloc_chk\n    chk()\n    ~~~^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc17_skipe.py\", line 660, in chk\n    assert c.live <= cap, (\"r23n: live %d above the cap %d\" % (c.live, cap))\n           ^^^^^^^^^^^^^\nAssertionError: r23n: live 39 above the cap 38\n"
+    },
+    "emit_cap38_r23n38": {
+      "rc": 1,
+      "time_s": 0.5,
+      "tail": "fx xc applied: XC='DIV1' XT='MAIN' XTK=''\n\nSTDERR:\nTraceback (most recent call last):\n  File \"/tmp/tbhome/Quantum/tools/r64_inv_stack_xcrun.py\", line 45, in <module>\n    R.main()\n    ~~~~~~^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fw_fcpolrun.py\", line 112, in main\n    c, regs = F8.build_full(cfg, [int(t) for t in a[\"ang\"]], [int(t) for t in a[\"feat\"]])\n              ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fk_w24ret.py\", line 405, in build_full\n    c, regs = ob(cfg, ang, feat)\n              ~~^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1872, in build_full\n    rel = relations(cfg)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1479, in relations\n    r3, _ = derive_relations(dict(cfg, _rel1=r1, _rel2=r2), \"main\")\n            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1430, in derive_relations\n    c, regs = build(cfg, [\"root\", \"centre\", \"div1\", \"div2\", \"main\"], relations=rel12)\n              ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fk_w24ret.py\", line 395, in build\n    return obuild(*a, **kw)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1564, in build\n    regs[\"word\"], regs[\"rest\"] = st_main(c, regs[\"U\"], v, cfg)\n                                 ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1c.py\", line 2017, in st_main_h1c\n    c0 = stage(F8, c, U, cfg_)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1c.py\", line 1461, in stage\n    _sw1_pre = _sword_g0(F8, c, o, T, R, s, nb, lits, tog, tstate, par, first=True)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1c.py\", line 889, in _sword_g0\n    k_f = table(bw)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1c.py\", line 826, in table\n    k_ += CP.emit(c, pg, list(zin) + [bw_[d] for d in given], [bw_[q_] for q_ in bs_],\n          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                  max(1, c.cap - c.live))\n                  ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fw_chiprog.py\", line 499, in emit\n    assert sched is not None, \"no schedule within %d temporaries\" % budget\n           ^^^^^^^^^^^^^^^^^\nAssertionError: no schedule within 1 temporaries\n"
+    }
+  },
+  "verify_control": {
+    "status": "PASS",
+    "score": 63074.76240947754,
+    "toffoli_equivalent": 1617.3016002430138,
+    "toffoli_count": 1379.8806782423985,
+    "max_toffoli_count": 1500,
+    "t_count": 3.0,
+    "rotation_count": 33.0,
+    "rotation_eps": 2.6793418329568626e-13,
+    "num_qubits": 39,
+    "reaction_depth": 1279,
+    "num_ops": 24894,
+    "verified_shots": 3133452,
+    "worst_error_over_tolerance": 0.9995545416459666,
+    "worst_x": 89,
+    "circuit_sha256": "e2787831e1d4ce3abe19c4e7e634a7329cbb526244c98bb3cc36748156b20793",
+    "time_s": 65.5,
+    "sha256": "e2787831e1d4ce3abe19c4e7e634a7329cbb526244c98bb3cc36748156b20793"
+  },
+  "probes": {
+    "control_emit": {
+      "cfg_patch": {},
+      "env_patch": {},
+      "emit_rc": 0,
+      "emit_s": 7.2,
+      "emit_line": "emit /tmp/tbhome/probe/control_emit: sha d22882ad6cfd2bc6958c toffolis_exp 1403.50 static 1502 wires 40 peak 40 kmb qubits 40; w24 log [{'w22_lend': 28, 'dlow': 32, 'ands': 6}, {'w22_lend': 28, 'dlow': 32, 'ands': 6}]",
+      "relabel_line": "/tmp/tbhome/probe/control_emit/xpair.kmx: wires before 40, peak busy 39, labels after 39 (24 s) -> /tmp/tbhome/probe/control_emit/relabelled.kmx",
+      "stats_emit": {
+        "qubits": 40,
+        "ops": 26452,
+        "toffoli_static": 1536,
+        "toffoli_exp": 1437.0,
+        "zpow": {
+          "clifford": 0,
+          "t": 4,
+          "rotation": 33
+        },
+        "rot_eq": 239.0,
+        "C_est": 1676.0
+      },
+      "stats_relabelled": {
+        "qubits": 39,
+        "ops": 25120,
+        "toffoli_static": 1536,
+        "toffoli_exp": 1437.0,
+        "zpow": {
+          "clifford": 0,
+          "t": 4,
+          "rotation": 33
+        },
+        "rot_eq": 239.0,
+        "C_est": 1676.0
+      },
+      "ok": true,
+      "wall_s": 31.9,
+      "score_est": 65364.0
+    },
+    "tags38": {
+      "cfg_patch": {},
+      "env_patch": {
+        "I39_CAPS": "H1=38,DIV1=38,DIV2=38,END=38"
+      },
+      "emit_rc": 1,
+      "emit_s": 0.5,
+      "emit_line": "",
+      "ok": false,
+      "error": [
+        "                  max(1, c.cap - c.live))",
+        "                  ^^^^^^^^^^^^^^^^^^^^^^^",
+        "  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fw_chiprog.py\", line 499, in emit",
+        "    assert sched is not None, \"no schedule within %d temporaries\" % budget",
+        "           ^^^^^^^^^^^^^^^^^",
+        "AssertionError: no schedule within 1 temporaries"
+      ]
+    },
+    "tags37": {
+      "cfg_patch": {},
+      "env_patch": {
+        "I39_CAPS": "H1=37,DIV1=37,DIV2=37,END=37"
+      },
+      "emit_rc": 1,
+      "emit_s": 0.5,
+      "emit_line": "",
+      "ok": false,
+      "error": [
+        "                  max(1, c.cap - c.live))",
+        "                  ^^^^^^^^^^^^^^^^^^^^^^^",
+        "  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fw_chiprog.py\", line 499, in emit",
+        "    assert sched is not None, \"no schedule within %d temporaries\" % budget",
+        "           ^^^^^^^^^^^^^^^^^",
+        "AssertionError: no schedule within 1 temporaries"
+      ]
+    },
+    "end38": {
+      "cfg_patch": {},
+      "env_patch": {
+        "I39_CAPS": "END=38"
+      },
+      "emit_rc": 1,
+      "emit_s": 6.9,
+      "emit_line": "",
+      "ok": false,
+      "error": [
+        "  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fk_epN.py\", line 121, in feature",
+        "    h = ep.lanes.get()",
+        "  File \"/tmp/tbhome/Quantum/tools/invsqrt_fk_epkit.py\", line 92, in get",
+        "    assert self.used <= self.cap, (\"endpoint lanes\", self.used, self.cap)",
+        "           ^^^^^^^^^^^^^^^^^^^^^",
+        "AssertionError: ('endpoint lanes', 3, 2)"
+      ]
+    },
+    "h1_38": {
+      "cfg_patch": {},
+      "env_patch": {
+        "I39_CAPS": "H1=38"
+      },
+      "emit_rc": 1,
+      "emit_s": 0.5,
+      "emit_line": "",
+      "ok": false,
+      "error": [
+        "                  max(1, c.cap - c.live))",
+        "                  ^^^^^^^^^^^^^^^^^^^^^^^",
+        "  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fw_chiprog.py\", line 499, in emit",
+        "    assert sched is not None, \"no schedule within %d temporaries\" % budget",
+        "           ^^^^^^^^^^^^^^^^^",
+        "AssertionError: no schedule within 1 temporaries"
+      ]
+    },
+    "main2_38": {
+      "cfg_patch": {},
+      "env_patch": {
+        "I39_CAPS": "MAIN2=38"
+      },
+      "emit_rc": 1,
+      "emit_s": 6.1,
+      "emit_line": "",
+      "ok": false,
+      "error": [
+        "    return _S17.r24_block(c, src, tgt, info)",
+        "           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^",
+        "  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc17_skipe.py\", line 547, in r24_block",
+        "    assert C >= 2 or __import__(\"os\").environ.get(\"FC18_C1\"), (\"row 24 skipE: undo needs two clean wires\", C)",
+        "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+        "AssertionError: ('row 24 skipE: undo needs two clean wires', 1)"
+      ]
+    },
+    "cap38": {
+      "cfg_patch": {
+        "cap": 38
+      },
+      "env_patch": {},
+      "emit_rc": 1,
+      "emit_s": 0.5,
+      "emit_line": "",
+      "ok": false,
+      "error": [
+        "                  max(1, c.cap - c.live))",
+        "                  ^^^^^^^^^^^^^^^^^^^^^^^",
+        "  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fw_chiprog.py\", line 499, in emit",
+        "    assert sched is not None, \"no schedule within %d temporaries\" % budget",
+        "           ^^^^^^^^^^^^^^^^^",
+        "AssertionError: no schedule within 1 temporaries"
+      ]
+    },
+    "r23n38": {
+      "cfg_patch": {
+        "_fc16r23n": 38
+      },
+      "env_patch": {},
+      "emit_rc": 1,
+      "emit_s": 6.2,
+      "emit_line": "",
+      "ok": false,
+      "error": [
+        "    chk()",
+        "    ~~~^^",
+        "  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc17_skipe.py\", line 660, in chk",
+        "    assert c.live <= cap, (\"r23n: live %d above the cap %d\" % (c.live, cap))",
+        "           ^^^^^^^^^^^^^",
+        "AssertionError: r23n: live 39 above the cap 38"
+      ]
+    },
+    "cap38_r23n38": {
+      "cfg_patch": {
+        "cap": 38,
+        "_fc16r23n": 38
+      },
+      "env_patch": {},
+      "emit_rc": 1,
+      "emit_s": 0.5,
+      "emit_line": "",
+      "ok": false,
+      "error": [
+        "                  max(1, c.cap - c.live))",
+        "                  ^^^^^^^^^^^^^^^^^^^^^^^",
+        "  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fw_chiprog.py\", line 499, in emit",
+        "    assert sched is not None, \"no schedule within %d temporaries\" % budget",
+        "           ^^^^^^^^^^^^^^^^^",
+        "AssertionError: no schedule within 1 temporaries"
+      ]
+    }
+  },
+  "best_probe": null,
+  "elapsed_s": 746.7
+}
