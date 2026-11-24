@@ -115,7 +115,41 @@ term always exceeds the saving (each dropped column costs ~9.5 products).
 
 ## 4. Verification level
 
-- Strict family: **level (b)** — exact static/symbolic table check on all 2,048 addresses
-  plus the official simulator's 64-shot chain recovery (forward + reverse). HMR phase
-  kickback is only exercised by the official verifier, so this is *not* level (c) yet.
+- Strict family: **level (c) — FULL official `dfthcsos.verify` PASS** on Kaggle
+  (`qcc-chem-loader-xorverify-20261124` v1, COMPLETE, 694 s; 78,016 shots):
+  `status PASS, score 267,887,130.52282128, toffoli_count 14,098 (= 6,500 heuristic +
+  7,598 ANGLES), num_qubits 405, lambda_eff 46.917981628218214`. This is an exact
+  match to the static projection (no Q change, +6.69 % on cost).
+  - Also level (b) evidence: IR table == target on all 77 × 16 address cells per circuit;
+    official simulator chain recovery forward+reverse exact on all 1,219 × 75 words;
+    `prev_reads = 0` / `o`-token-free features on all 15 emitted circuits.
 - Landscape numbers: level (a) — static GF(2) algebra on the recovered tables.
+
+## 5. Official verify output (strict family)
+
+```
+status PASS  score 267,887,130.52282128
+toffoli_count 14,098.0 = heuristic 6,500 + angles 7,598 (2 x 3,799)
+num_qubits 405 (118 persistent + 287 temporary; angles_qubits 126 <= 128)
+lambda_eff 46.917981628218214
+verified_shots 78,016
+```
+
+Kernel: `qingyu1232/qcc-chem-loader-xorverify-20261124` (v1). It re-runs the deterministic
+synthesis (same seeds -> same circuits), writes `subst/angle_k_0..14.kmx` +
+the baseline `submission.npz`, and calls `dfthcsos.verify.verify("subst", salt="")`.
+Artifacts: `verify_kernel/main.py`, `verify_summary.json`.
+
+## 6. What this means for the competition
+
+- The shipped 3,357 loader (251.09 M) is **not** a strict XOR oracle; 52 % of its ANDs
+  read the previous words. If the hosts rule that form illegal, this 3,799 / 267.89 M
+  family is the documented, officially-verified replacement (GM 33.17 -> ~32.45,
+  i.e. -0.72 GM), at zero risk to the current best submission.
+- No beating configuration exists in the product family: `L = 15` needs 159–160 products
+  per class-B circuit (vs 135 shipped), the shipped 8 mixed caches are worth 24 products,
+  and every `L < 15` trade is negative because the dropped-column repair rank (24 for
+  `L = 13`, 38 for `L = 11`) exceeds the product saving. The next loader lever is
+  therefore not this decomposition; it is the joint cache-set re-optimisation identified
+  by the earlier audit (class-A bit-0 columns, ~78 T reachable, -2.3 %), or the shape /
+  factorization line.
