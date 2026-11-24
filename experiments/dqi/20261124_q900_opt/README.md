@@ -489,3 +489,49 @@ No candidate was built, no verifier was run and **no `submission.zip` was produc
 DQI-only PASS would not be submit-ready anyway (a new DQI SHA changes the salt draw, so the trio would
 have to be re-verified). The window census above is the deliverable.
 
+
+---
+
+# Part 5 — The second public 890Q lane (`syed3000` D70): built, measured, closed
+
+- **Kernel:** `qingyu1232/qcc-dqi-d70-rebuild-20261124` **v2** — overall status `ERROR`, but the build
+  phase completed and wrote `d70/build.json` before the failure (the failure is in the later
+  `km.Circuit.from_file` / profile/census phase, not in the build). Artifact kept:
+  `artifacts/d70b/build.json` (345 B). The 828 MB `dqi.kmb` was **not** downloaded (only an 88 MB
+  partial arrived before the fetch was killed; the partial was deleted — rule 4).
+- **Source:** `syed3000/vqcc-own-circuit-portfolio` → `dqi_generator/` with `build.py` and
+  `vendor/d70-source/`. The shipped vendor **zip** is missing (`v1` failed on
+  `FileNotFoundError: .../vendor/d70-source.zip`), so `d70b/main.py` rebuilds the archive from the
+  shipped tree, neutralises only the *archive*-provenance assertion in the local copy, and keeps the
+  circuit-SHA check.
+- **Result (`build.json`, profile `paired-plain`):**
+
+| field | value |
+|---|---:|
+| `width` | **890** |
+| `static_toffoli` | **359,293** |
+| `num_ops` | 105,687,555 |
+| `bytes` | 828,831,824 |
+| `lowered_fredkin` | 10,320 |
+| circuit `sha256` (lowered) | `fc2564c61931a0b1c789d8857a78e54f88466b546870f0e99ad252b8c59183c5` |
+| raw `sha256` | `e33d5904bf10195254e24ba859ae497fb124f76388332e2297fad3569dab8300` |
+
+- **Pricing** (`R = 1.19126`, `Q² = 792,100`, `T` = static, an optimistic floor):
+
+| variant | mean T | cost | vs 900Q `4b572141` |
+|---|---:|---:|---:|
+| as built | 359,293 | **339.03e9** | **+11.15 %** |
+| Fredkin-lowering undone (`−2×10,320`) | 338,653 | 319.55e9 | +4.76 % |
+| breakeven at Q=890 | 323,265 | 305.03e9 | 0 |
+| 900Q baseline | 316,123 | 305.03e9 | — |
+
+- **Verdict: closed.** This is a *different* 890Q circuit from `175a61e` (that one: 332,642 static,
+  327,944 mean, 309.45e9). Both public 890Q lanes are worse than the 900Q baseline; D70 misses
+  breakeven by ≥ 35 kT even after undoing the Fredkin lowering. No verifier run (nothing to verify).
+
+## Artifact index (added)
+
+| file | content |
+|---|---|
+| `artifacts/d70b/build.json` | the built circuit's profile/SHA/width/static T (the only kept output) |
+| `d70b/main.py` | the rebuild kernel (v2) |
