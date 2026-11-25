@@ -1,0 +1,553 @@
+{
+ "v16_sha": "51ed5e50d60a3ef3cc0a5bb43d1309a6719464a9b9ca4855724465e232344374",
+ "aslan_sha": "cd1e720be3b26f77790aaa95b28a21777126d0494503c52aaf8779e6d27f51e6",
+ "static_T": [
+  245,
+  240,
+  215,
+  215,
+  215,
+  240,
+  215,
+  240,
+  209,
+  215,
+  215,
+  240,
+  215,
+  209,
+  206
+ ],
+ "Q16": [
+  128,
+  128,
+  128,
+  128,
+  128,
+  128,
+  128,
+  128,
+  128,
+  128,
+  128,
+  128,
+  128,
+  128,
+  128
+ ],
+ "recovered_tof": 6668.0,
+ "same_files": {
+  "0": true,
+  "1": true,
+  "2": false,
+  "3": false,
+  "4": false,
+  "5": true,
+  "6": false,
+  "7": true,
+  "8": false,
+  "9": false,
+  "10": false,
+  "11": true,
+  "12": false,
+  "13": false,
+  "14": false
+ },
+ "same_words": {
+  "0": true,
+  "1": true,
+  "2": true,
+  "3": true,
+  "4": true,
+  "5": true,
+  "6": true,
+  "7": true,
+  "8": true,
+  "9": true,
+  "10": true,
+  "11": true,
+  "12": true,
+  "13": false,
+  "14": false
+ },
+ "brot": 7,
+ "batch_size": 5,
+ "census": [
+  {
+   "k": 0,
+   "T": 245,
+   "Q": 128,
+   "cached": 147,
+   "products": 98,
+   "roles": {
+    "low cache": 4,
+    "mixed cache": 124,
+    "high cache": 19,
+    "product": 98
+   },
+   "prev_reads": 0,
+   "checks": {
+    "forward_equals_simulation": true,
+    "reverse_returns_previous": true,
+    "features_same_on_both_passes": true,
+    "addresses": 2048,
+    "method": "symbolic lift evaluated on the verifier's chain vs independent truth-table simulation"
+   }
+  },
+  {
+   "k": 1,
+   "T": 240,
+   "Q": 128,
+   "cached": 144,
+   "products": 96,
+   "roles": {
+    "low cache": 1,
+    "mixed cache": 124,
+    "high cache": 19,
+    "product": 96
+   },
+   "prev_reads": 97,
+   "checks": {
+    "forward_equals_simulation": true,
+    "reverse_returns_previous": true,
+    "features_same_on_both_passes": true,
+    "addresses": 2048,
+    "method": "symbolic lift evaluated on the verifier's chain vs independent truth-table simulation"
+   }
+  },
+  {
+   "k": 2,
+   "T": 215,
+   "Q": 128,
+   "cached": 83,
+   "products": 132,
+   "roles": {
+    "high cache": 68,
+    "low cache": 6,
+    "mixed cache": 9,
+    "product": 132
+   },
+   "prev_reads": 146,
+   "checks": {
+    "forward_equals_simulation": true,
+    "reverse_returns_previous": true,
+    "features_same_on_both_passes": true,
+    "addresses": 2048,
+    "method": "symbolic lift evaluated on the verifier's chain vs independent truth-table simulation"
+   }
+  },
+  {
+   "k": 3,
+   "T": 215,
+   "Q": 128,
+   "cached": 83,
+   "products": 132,
+   "roles": {
+    "high cache": 68,
+    "low cache": 6,
+    "mixed cache": 9,
+    "product": 132
+   },
+   "prev_reads": 146,
+   "checks": {
+    "forward_equals_simulation": true,
+    "reverse_returns_previous": true,
+    "features_same_on_both_passes": true,
+    "addresses": 2048,
+    "method": "symbolic lift evaluated on the verifier's chain vs independent truth-table simulation"
+   }
+  },
+  {
+   "k": 4,
+   "T": 215,
+   "Q": 128,
+   "cached": 83,
+   "products": 132,
+   "roles": {
+    "high cache": 68,
+    "low cache": 6,
+    "mixed cache": 9,
+    "product": 132
+   },
+   "prev_reads": 146,
+   "checks": {
+    "forward_equals_simulation": true,
+    "reverse_returns_previous": true,
+    "features_same_on_both_passes": true,
+    "addresses": 2048,
+    "method": "symbolic lift evaluated on the verifier's chain vs independent truth-table simulation"
+   }
+  },
+  {
+   "k": 5,
+   "T": 240,
+   "Q": 128,
+   "cached": 144,
+   "products": 96,
+   "roles": {
+    "low cache": 1,
+    "mixed cache": 124,
+    "high cache": 19,
+    "product": 96
+   },
+   "prev_reads": 97,
+   "checks": {
+    "forward_equals_simulation": true,
+    "reverse_returns_previous": true,
+    "features_same_on_both_passes": true,
+    "addresses": 2048,
+    "method": "symbolic lift evaluated on the verifier's chain vs independent truth-table simulation"
+   }
+  },
+  {
+   "k": 6,
+   "T": 215,
+   "Q": 128,
+   "cached": 83,
+   "products": 132,
+   "roles": {
+    "high cache": 68,
+    "low cache": 6,
+    "mixed cache": 9,
+    "product": 132
+   },
+   "prev_reads": 146,
+   "checks": {
+    "forward_equals_simulation": true,
+    "reverse_returns_previous": true,
+    "features_same_on_both_passes": true,
+    "addresses": 2048,
+    "method": "symbolic lift evaluated on the verifier's chain vs independent truth-table simulation"
+   }
+  },
+  {
+   "k": 7,
+   "T": 240,
+   "Q": 128,
+   "cached": 144,
+   "products": 96,
+   "roles": {
+    "low cache": 1,
+    "mixed cache": 124,
+    "high cache": 19,
+    "product": 96
+   },
+   "prev_reads": 97,
+   "checks": {
+    "forward_equals_simulation": true,
+    "reverse_returns_previous": true,
+    "features_same_on_both_passes": true,
+    "addresses": 2048,
+    "method": "symbolic lift evaluated on the verifier's chain vs independent truth-table simulation"
+   }
+  },
+  {
+   "k": 8,
+   "T": 209,
+   "Q": 128,
+   "cached": 82,
+   "products": 127,
+   "roles": {
+    "high cache": 68,
+    "low cache": 6,
+    "mixed cache": 8,
+    "product": 127
+   },
+   "prev_reads": 140,
+   "checks": {
+    "forward_equals_simulation": true,
+    "reverse_returns_previous": true,
+    "features_same_on_both_passes": true,
+    "addresses": 2048,
+    "method": "symbolic lift evaluated on the verifier's chain vs independent truth-table simulation"
+   }
+  },
+  {
+   "k": 9,
+   "T": 215,
+   "Q": 128,
+   "cached": 83,
+   "products": 132,
+   "roles": {
+    "high cache": 68,
+    "low cache": 6,
+    "mixed cache": 9,
+    "product": 132
+   },
+   "prev_reads": 146,
+   "checks": {
+    "forward_equals_simulation": true,
+    "reverse_returns_previous": true,
+    "features_same_on_both_passes": true,
+    "addresses": 2048,
+    "method": "symbolic lift evaluated on the verifier's chain vs independent truth-table simulation"
+   }
+  },
+  {
+   "k": 10,
+   "T": 215,
+   "Q": 128,
+   "cached": 83,
+   "products": 132,
+   "roles": {
+    "high cache": 68,
+    "low cache": 6,
+    "mixed cache": 9,
+    "product": 132
+   },
+   "prev_reads": 146,
+   "checks": {
+    "forward_equals_simulation": true,
+    "reverse_returns_previous": true,
+    "features_same_on_both_passes": true,
+    "addresses": 2048,
+    "method": "symbolic lift evaluated on the verifier's chain vs independent truth-table simulation"
+   }
+  },
+  {
+   "k": 11,
+   "T": 240,
+   "Q": 128,
+   "cached": 144,
+   "products": 96,
+   "roles": {
+    "low cache": 1,
+    "mixed cache": 124,
+    "high cache": 19,
+    "product": 96
+   },
+   "prev_reads": 97,
+   "checks": {
+    "forward_equals_simulation": true,
+    "reverse_returns_previous": true,
+    "features_same_on_both_passes": true,
+    "addresses": 2048,
+    "method": "symbolic lift evaluated on the verifier's chain vs independent truth-table simulation"
+   }
+  },
+  {
+   "k": 12,
+   "T": 215,
+   "Q": 128,
+   "cached": 83,
+   "products": 132,
+   "roles": {
+    "high cache": 68,
+    "low cache": 6,
+    "mixed cache": 9,
+    "product": 132
+   },
+   "prev_reads": 146,
+   "checks": {
+    "forward_equals_simulation": true,
+    "reverse_returns_previous": true,
+    "features_same_on_both_passes": true,
+    "addresses": 2048,
+    "method": "symbolic lift evaluated on the verifier's chain vs independent truth-table simulation"
+   }
+  },
+  {
+   "k": 13,
+   "T": 209,
+   "Q": 128,
+   "cached": 82,
+   "products": 127,
+   "roles": {
+    "high cache": 68,
+    "low cache": 6,
+    "mixed cache": 8,
+    "product": 127
+   },
+   "prev_reads": 140,
+   "checks": {
+    "forward_equals_simulation": true,
+    "reverse_returns_previous": true,
+    "features_same_on_both_passes": true,
+    "addresses": 2048,
+    "method": "symbolic lift evaluated on the verifier's chain vs independent truth-table simulation"
+   }
+  },
+  {
+   "k": 14,
+   "T": 206,
+   "Q": 128,
+   "cached": 82,
+   "products": 124,
+   "roles": {
+    "high cache": 68,
+    "low cache": 6,
+    "mixed cache": 8,
+    "product": 124
+   },
+   "prev_reads": 137,
+   "checks": {
+    "forward_equals_simulation": true,
+    "reverse_returns_previous": true,
+    "features_same_on_both_passes": true,
+    "addresses": 2048,
+    "method": "symbolic lift evaluated on the verifier's chain vs independent truth-table simulation"
+   }
+  }
+ ],
+ "plans_chain": {
+  "0": {
+   "k": 0,
+   "resid_dim": 32,
+   "shipped_products": 98,
+   "kept_products": 98,
+   "caches": 147,
+   "bit0_product_terms_shipped": 236,
+   "all_products": 98,
+   "cover_ok": true,
+   "T": 245,
+   "caches_used": 147
+  },
+  "1": {
+   "k": 1,
+   "resid_dim": 30,
+   "shipped_products": 96,
+   "kept_products": 96,
+   "caches": 144,
+   "bit0_product_terms_shipped": 242,
+   "all_products": 96,
+   "cover_ok": true,
+   "T": 240,
+   "caches_used": 144
+  },
+  "5": {
+   "k": 5,
+   "resid_dim": 30,
+   "shipped_products": 96,
+   "kept_products": 96,
+   "caches": 144,
+   "bit0_product_terms_shipped": 250,
+   "all_products": 96,
+   "cover_ok": true,
+   "T": 240,
+   "caches_used": 144
+  },
+  "7": {
+   "k": 7,
+   "resid_dim": 30,
+   "shipped_products": 96,
+   "kept_products": 96,
+   "caches": 144,
+   "bit0_product_terms_shipped": 240,
+   "all_products": 96,
+   "cover_ok": true,
+   "T": 240,
+   "caches_used": 144
+  },
+  "11": {
+   "k": 11,
+   "resid_dim": 30,
+   "shipped_products": 96,
+   "kept_products": 96,
+   "caches": 144,
+   "bit0_product_terms_shipped": 241,
+   "all_products": 96,
+   "cover_ok": true,
+   "T": 240,
+   "caches_used": 144
+  }
+ },
+ "newA": {
+  "0": {
+   "T": 245,
+   "Q": 194,
+   "words_ok": false,
+   "checks": {
+    "forward_equals_simulation": true,
+    "reverse_returns_previous": true,
+    "features_same_on_both_passes": true,
+    "addresses": 2048,
+    "method": "symbolic lift evaluated on the verifier's chain vs independent truth-table simulation"
+   },
+   "prev_reads": 0
+  },
+  "1": {
+   "T": 240,
+   "Q": 191,
+   "words_ok": false,
+   "checks": {
+    "forward_equals_simulation": true,
+    "reverse_returns_previous": true,
+    "features_same_on_both_passes": true,
+    "addresses": 2048,
+    "method": "symbolic lift evaluated on the verifier's chain vs independent truth-table simulation"
+   },
+   "prev_reads": 1
+  },
+  "5": {
+   "T": 240,
+   "Q": 191,
+   "words_ok": false,
+   "checks": {
+    "forward_equals_simulation": true,
+    "reverse_returns_previous": true,
+    "features_same_on_both_passes": true,
+    "addresses": 2048,
+    "method": "symbolic lift evaluated on the verifier's chain vs independent truth-table simulation"
+   },
+   "prev_reads": 1
+  },
+  "7": {
+   "T": 240,
+   "Q": 191,
+   "words_ok": false,
+   "checks": {
+    "forward_equals_simulation": true,
+    "reverse_returns_previous": true,
+    "features_same_on_both_passes": true,
+    "addresses": 2048,
+    "method": "symbolic lift evaluated on the verifier's chain vs independent truth-table simulation"
+   },
+   "prev_reads": 1
+  },
+  "11": {
+   "T": 240,
+   "Q": 191,
+   "words_ok": false,
+   "checks": {
+    "forward_equals_simulation": true,
+    "reverse_returns_previous": true,
+    "features_same_on_both_passes": true,
+    "addresses": 2048,
+    "method": "symbolic lift evaluated on the verifier's chain vs independent truth-table simulation"
+   },
+   "prev_reads": 1
+  }
+ },
+ "interior_T_sum": 2129,
+ "new_classA_T_sum": null,
+ "total_T_per_pass": null,
+ "strict": {
+  "0": {
+   "n_o_free_caches": 147,
+   "strict_resid_dim": 32,
+   "known_strict_T": 285
+  },
+  "1": {
+   "n_o_free_caches": 143,
+   "strict_resid_dim": 30,
+   "known_strict_T": 280
+  },
+  "5": {
+   "n_o_free_caches": 143,
+   "strict_resid_dim": 30,
+   "known_strict_T": 285
+  },
+  "7": {
+   "n_o_free_caches": 143,
+   "strict_resid_dim": 30,
+   "known_strict_T": 285
+  },
+  "11": {
+   "n_o_free_caches": 143,
+   "strict_resid_dim": 30,
+   "known_strict_T": 285
+  }
+ },
+ "strict_batch_T_sum": 1420,
+ "elapsed_sec": 45.6
+}
