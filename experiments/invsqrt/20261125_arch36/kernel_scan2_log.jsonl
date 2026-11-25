@@ -1,0 +1,14 @@
+[{"stream_name":"stdout","time":41.169035616,"data":"[   39.5s] 7176 .kmb files\n"}
+,{"stream_name":"stdout","time":445.526206726,"data":"[  443.8s] qubit histogram: {19: 1, 37: 6, 39: 13, 42: 1, 43: 1, 44: 23, 46: 15, 48: 3, 49: 3, 61: 1, 62: 53, 63: 10, 64: 1, 66: 1, 68: 1, 76: 1, 82: 1, 89: 1, 90: 1, 93: 1, 95: 1, 105: 1, 112: 2, 113: 2, 116: 2, 119: 55, 120: 193, 121: 97, 122: 8, 123: 45, 124: 25, 125: 640, 126: 2223, 127: 177, 128: 3359, 140: 1, 145: 1, 159: 1, 172: 1, 208: 1, 239: 1, 249: 1, 256: 2, 258: 1, 260: 3, 273: 1, 877: 1, 880: 1, 881: 1, 882: 1, 883: 4, 888: 9, 889: 14, 890: 38, 891: 11, 892: 46, 893: 1, 895: 1, 896: 1, 897: 2, 898: 1, 900: 10, 901: 15, 904: 1, 905: 1, 1797: 1, 1818: 1, 1869: 1, 1893: 1, 3299: 1}\n"}
+,{"stream_name":"stdout","time":445.526386048,"data":"[  443.8s] \u003c=36Q files: 1\n"}
+,{"stream_name":"stdout","time":445.53361983,"data":"[  443.9s] largest \u003c=36Q circuits: [(19, 11, 'hmetic_round2/research/product_coefficient/top_transfer_native/row.kmb')]\n"}
+,{"stream_name":"stdout","time":660.275889209,"data":"[  658.6s] kmx \u003c=36Q: [(19, 11, 'hmetic_round2/research/product_coefficient/top_transfer_native/row.kmx')]\n"}
+,{"stream_name":"stdout","time":672.28935369,"data":"[  670.6s] indexes mentioning invsqrt: ['atasets/manwithacat/vqcc-apache-public-circuits/manifest.csv', 'e/input/datasets/asteriospanoras/qcc-circuit-atlas/README.md', 'nput/datasets/asteriospanoras/qcc-circuit-atlas/circuits.csv', 'ut/datasets/asteriospanoras/qcc-circuit-atlas/best/README.md', 'ts/asteriospanoras/qcc-circuit-atlas/contributions/README.md']\n"}
+,{"stream_name":"stdout","time":672.291036781,"data":"[  670.6s] ALL DONE\n"}
+,{"stream_name":"stderr","time":675.511009376,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":675.511052281,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":675.92988421,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":675.929919948,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":678.10924826,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":679.54161255,"data":"[NbConvertApp] Writing 311002 bytes to __results__.html\n"}
+]

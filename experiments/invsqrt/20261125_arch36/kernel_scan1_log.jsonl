@@ -1,0 +1,14 @@
+[{"stream_name":"stdout","time":32.08699238,"data":"[   30.7s] mounted: 7176 .kmb, 1446 .kmx\n"}
+,{"stream_name":"stdout","time":32.090671239,"data":"[   30.7s] named invsqrt: 228\n"}
+,{"stream_name":"stdout","time":43.751712881,"data":"[   42.4s] scanned 228; qubit histogram: {19: 2, 37: 6, 39: 15, 42: 2, 43: 1, 44: 23, 46: 24, 48: 7, 49: 5, 61: 2, 62: 82, 63: 14, 64: 1, 66: 2, 68: 2, 76: 1, 82: 4, 89: 1, 90: 3, 92: 2, 93: 4, 95: 2, 105: 1, 115: 2, 140: 1, 145: 1, 159: 1, 172: 1, 194: 1, 208: 1, 239: 1, 249: 1, 256: 2, 258: 1, 259: 1, 260: 6, 273: 2}\n"}
+,{"stream_name":"stdout","time":43.751770716,"data":"[   42.4s] best 8: [{\"qubits\": 19, \"ops\": 146, \"toffoli_static\": 11, \"rot_like\": 0, \"source\": \"/kaggle/input/datasets/billedenfield/vqcc-generator-line-sources/invsqrt_source/src/work/c10/narrow/arithmetic_round2/research/product_coefficient/top_transfer_native/row.kmb\", \"sha256\": \"1c9eb3ff15c00fba54317f59630e783fc40b4a959193fe871f4abe32e2447316\"}, {\"qubits\": 19, \"ops\": 146, \"source\": \"/kaggle/input/datasets/billedenfield/vqcc-generator-line-sources/invsqrt_source/src/work/c10/narrow/arithmetic_round2/research/product_coefficient/top_transfer_native/row.kmx\", \"toffoli_static\": 11}, {\"qubits\": 37, \"ops\": 60764, \"\n"}
+,{"stream_name":"stdout","time":43.752173577,"data":"[   42.4s] 0 invsqrt hits at \u003c=36 qubits\n"}
+,{"stream_name":"stdout","time":44.785018534,"data":"[   43.4s] generator-source dataset files: 1082 [\"MANIFEST.json\", \"dfthcsos_source/LICENSE\", \"dfthcsos_source/NOTICE\", \"dfthcsos_source/README.md\", \"dfthcsos_source/SHA256SUMS\", \"dfthcsos_source/build.sh\", \"dfthcsos_source/compiler/emit_k0.py\", \"dfthcsos_source/compiler/emit_plan.py\", \"dfthcsos_source/compiler/extract_matching.py\", \"dfthcsos_source/compiler/gauge_plan_fit.py\", \"dfthcsos_source/compiler/helper_coordinates.py\", \"dfthcsos_source/c\n"}
+,{"stream_name":"stdout","time":44.78563254,"data":"[   43.4s] ALL DONE\n"}
+,{"stream_name":"stderr","time":47.925727787,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":47.925767957,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":48.392645117,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":48.392680374,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":50.995763095,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":52.529667456,"data":"[NbConvertApp] Writing 310883 bytes to __results__.html\n"}
+]
