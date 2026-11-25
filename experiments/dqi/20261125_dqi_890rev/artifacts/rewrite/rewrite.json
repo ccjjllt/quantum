@@ -1,0 +1,30 @@
+{
+ "sha_src": "175a61e31f5ac33e2869c2d945caf194c12e1011a50588855e71546b16042099",
+ "Q": 890,
+ "staticT_src": 332642,
+ "staticT_rewritten": 332642,
+ "rewritten_gates": 0,
+ "candidate_stats": {
+  "target_ancilla": 53165,
+  "anc_unmatched": 48562,
+  "anc_matched": 4603,
+  "anc_matched_not_last": 4603,
+  "gated": 5090,
+  "target_syndrome": 92917
+ },
+ "per_stage": {},
+ "dynamic_1024": {
+  "shots": 1024,
+  "mean_toffoli": 327943.6376953125,
+  "value_errors": 0,
+  "phase_errors": 0,
+  "per_batch": [
+   83953338,
+   83953817,
+   83953801,
+   83953329
+  ]
+ },
+ "num_bits": 630255,
+ "ops": 105772226
+}

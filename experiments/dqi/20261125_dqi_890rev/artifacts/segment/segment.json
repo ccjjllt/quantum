@@ -1,0 +1,26 @@
+{
+ "fwd_ungated_ccx": 132388,
+ "ops": 105772176,
+ "stats": {
+  "unextract|unmatched|False|use": 15748,
+  "unouter|unmatched|False|use": 11423,
+  "unsynthesis|unmatched|False|use": 9036,
+  "unouter|matched|False|use": 6139,
+  "unfinish|unmatched|False|use": 4106,
+  "unsynthesis|matched|False|use": 3186,
+  "unextract|matched|False|use": 2137,
+  "unfinish|matched|False|use": 1330,
+  "unextract|unmatched|False|ccx_target": 55,
+  "unextract|matched|False|ccx_target": 5
+ },
+ "per_stage_total": {
+  "unfinish": 5436,
+  "unouter": 17562,
+  "unsynthesis": 12222,
+  "unextract": 17945
+ },
+ "hmr_calibration": {
+  "after_other": 70319,
+  "after_ccx": 26
+ }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "qingyu1232/qcc-dqi-890rev-rewrite-probe-20261125",
+  "title": "QCC DQI 890rev Rewrite Probe 20261125",
+  "code_file": "rewrite_probe.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "rithvikredrouthu/qcc-milestone-set"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "kernel_sources": []
+}
