@@ -1,0 +1,18 @@
+{
+  "id": "qingyu1232/qcc-dqi-890rev5-release-20261125",
+  "title": "QCC DQI 890rev5 Release 20261125",
+  "code_file": "journal_release.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "rithvikredrouthu/qcc-milestone-set"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "kernel_sources": []
+}

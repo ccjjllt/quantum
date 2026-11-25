@@ -1,0 +1,15 @@
+{
+ "baseT": 332642,
+ "newT": 324986,
+ "saved": 7656,
+ "counts": {
+  "unfinish": 1136,
+  "unsynthesis": 6520
+ },
+ "dynamic1024": {
+  "shots": 1024,
+  "mean_toffoli": 320289.1552734375,
+  "value_errors": 1024,
+  "phase_errors": 0
+ }
+}
