@@ -1,0 +1,18 @@
+{
+  "id": "qingyu1232/qcc-dqi-890rev2-scratch-20261125",
+  "title": "QCC DQI 890rev2 Scratch 20261125",
+  "code_file": "scratch900.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "tonylica/quantum-ai-32-85306-task-generators"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "kernel_sources": []
+}

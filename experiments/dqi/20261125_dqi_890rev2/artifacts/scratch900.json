@@ -1,0 +1,65 @@
+{
+ "scratch": [
+  15,
+  30,
+  48,
+  81,
+  83,
+  85,
+  97,
+  162,
+  168,
+  261
+ ],
+ "stages": {
+  "03_quantum_decoder_to_field_1": {
+   "cx": 11923007,
+   "ccx": 90670,
+   "ccx_touch_syn": 88311,
+   "cx_touch_scratch": 382461,
+   "ccx_touch_scratch": 4878,
+   "ccx_target_scratch": 2278,
+   "ccx_all_work": 2359,
+   "CCZ_touch_scratch": 1
+  },
+  "07_field_2_to_root_1330_phase": {
+   "cx": 6372002,
+   "ccx": 73010,
+   "ccx_touch_syn": 71543,
+   "cx_touch_scratch": 91680,
+   "ccx_touch_scratch": 42405,
+   "ccx_target_scratch": 40816,
+   "ccx_all_work": 1467,
+   "CCZ_touch_scratch": 4025
+  },
+  "09_root_1330_phase_to_field_3": {
+   "cx": 3349913,
+   "ccx": 23643,
+   "ccx_touch_scratch": 307,
+   "ccx_all_work": 11,
+   "ccx_target_scratch": 94,
+   "CCZ_touch_scratch": 1,
+   "cx_touch_scratch": 57620,
+   "ccx_touch_syn": 23632
+  },
+  "11_field_3_to_field_4": {
+   "cx": 1719414,
+   "ccx": 13766,
+   "ccx_touch_syn": 13746,
+   "cx_touch_scratch": 30152,
+   "ccx_touch_scratch": 550,
+   "ccx_target_scratch": 256,
+   "ccx_all_work": 20
+  },
+  "13_decoder_return": {
+   "cx": 14516268,
+   "cx_touch_scratch": 565479,
+   "ccx": 107422,
+   "ccx_touch_syn": 105283,
+   "ccx_touch_scratch": 6809,
+   "ccx_target_scratch": 3516,
+   "CCZ_touch_scratch": 174,
+   "ccx_all_work": 2139
+  }
+ }
+}
