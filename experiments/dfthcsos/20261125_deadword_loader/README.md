@@ -7,8 +7,12 @@ No splice, no official verifier (gate not met).
 - Kernel: `qingyu1232/qcc-chem-deadword-loader-20261125`. **v1 ERROR** (grabbed the
   competition `sample_submission` with a wrong-shaped table), **v2 COMPLETE** (fixed
   shape-validated discovery). Outputs in `kernel/out/`.
-- `qcc-chem-coopt` `20261125_deadword_sparse/`: scripts only (`analyze_dead.py`, `pack_*`,
-  `tree_search.py`), **no `.npz` table yet** ⇒ nothing to compile.
+- `qcc-chem-coopt` `20261125_deadword_sparse/` (arrived during the turn): delivered
+  `submission_packed_base.npz` + `dead_mask_base.npy` — the **exact `(rho,b)` permutation** of
+  the v17 table at zero accuracy change, with **998 exact dead words** (not ≥5,000; coopt
+  closed the pruning line: τ=0.003 already costs e2=48 mHa).  The v18 plans do **not** cover
+  the permuted table (`active_exact=False`, 6.6k–7.3k active mismatches per loader; e.g. k=2
+  6,935, k=14 7,314), so compiling it needs the offline re-solve — no drop-in loader.
 - Verification level: (a) exact GF(2)/value simulation + (b) kickmix-free v18 reproduction.
 
 ## 1. Dead mask validated exactly (2,400)
