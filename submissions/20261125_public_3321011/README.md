@@ -1,6 +1,14 @@
 # 2026-11-25 公开 33.21011 方案（Option 1，原样留档）
 
-本目录原样留档公开 notebook [goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-21011](https://www.kaggle.com/code/goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-21011) v16 的输出包（作者报告公开 LB **33.21011**，v15 为 33.21010；`ozertuu`/`areebbb`/`mizeroluckygall` 同期 33.2101 公开包均同源复现该组合）。尚未提交 Kaggle，待用户确认后决定是否提交。
+本目录原样留档公开 notebook [goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-21011](https://www.kaggle.com/code/goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-21011) v16 的输出包（作者报告公开 LB **33.21011**，v15 为 33.21010；`ozertuu`/`areebbb`/`mizeroluckygall` 同期 33.2101 公开包均同源复现该组合）。已于 2026-11-25 提交 Kaggle（`58858653`）并确认线上得分 **33.21011**。
+
+## 回执
+
+- **Submission Ref**：`58858653`
+- **提交账号**：`ccjjllt`
+- **提交时间（UTC）**：`2026-11-25T01:01:07Z`
+- **最终状态**：`SubmissionStatus.COMPLETE`
+- **线上 Public Score**：**`33.21011`**（新账号最高分，较此前 `33.17067` 提升 `+0.03944`）
 
 ## 公开来源与选件
 
