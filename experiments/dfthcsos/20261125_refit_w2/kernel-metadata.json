@@ -1,0 +1,14 @@
+{
+  "id": "qingyu1232/qcc-chem-refit-w2-20261125",
+  "title": "QCC Chem Refit W2 20261125",
+  "code_file": "main.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "competition_sources": ["google-verifiable-quantum-circuit-compilation"],
+  "kernel_sources": [],
+  "dataset_sources": ["leotang09/vqcc-t7421-eligible-generators"]
+}
