@@ -1,0 +1,159 @@
+{
+ "sha256": "1fa6dca491e0a1bd907f44e63f5cf3c69a6c10548bfe60d60244a3377cbecda2",
+ "T17": [
+  245,
+  240,
+  215,
+  215,
+  215,
+  240,
+  215,
+  240,
+  209,
+  215,
+  215,
+  240,
+  215,
+  209,
+  205
+ ],
+ "sumT17": 3333,
+ "no_go": {
+  "2": {
+   "nf": 100,
+   "nP": 132,
+   "rank_features": 100,
+   "rank_all": 232,
+   "prod_dirs": 132,
+   "independent": true
+  },
+  "3": {
+   "nf": 100,
+   "nP": 132,
+   "rank_features": 100,
+   "rank_all": 232,
+   "prod_dirs": 132,
+   "independent": true
+  },
+  "4": {
+   "nf": 100,
+   "nP": 132,
+   "rank_features": 100,
+   "rank_all": 232,
+   "prod_dirs": 132,
+   "independent": true
+  },
+  "6": {
+   "nf": 100,
+   "nP": 132,
+   "rank_features": 100,
+   "rank_all": 232,
+   "prod_dirs": 132,
+   "independent": true
+  },
+  "8": {
+   "nf": 99,
+   "nP": 127,
+   "rank_features": 99,
+   "rank_all": 226,
+   "prod_dirs": 127,
+   "independent": true
+  },
+  "9": {
+   "nf": 100,
+   "nP": 132,
+   "rank_features": 100,
+   "rank_all": 232,
+   "prod_dirs": 132,
+   "independent": true
+  },
+  "10": {
+   "nf": 100,
+   "nP": 132,
+   "rank_features": 100,
+   "rank_all": 232,
+   "prod_dirs": 132,
+   "independent": true
+  },
+  "12": {
+   "nf": 100,
+   "nP": 132,
+   "rank_features": 100,
+   "rank_all": 232,
+   "prod_dirs": 132,
+   "independent": true
+  },
+  "13": {
+   "nf": 99,
+   "nP": 127,
+   "rank_features": 99,
+   "rank_all": 226,
+   "prod_dirs": 127,
+   "independent": true
+  },
+  "14": {
+   "nf": 99,
+   "nP": 124,
+   "rank_features": 99,
+   "rank_all": 223,
+   "prod_dirs": 124,
+   "independent": true
+  }
+ },
+ "synth_v17": {
+  "1": {
+   "k": 1,
+   "nf": 100,
+   "caches": 83,
+   "plan_products": 132,
+   "covered_at_plan": false,
+   "residual_rank": 30,
+   "covered_with_extra": false,
+   "extra_products": 21,
+   "T_at_plan": null,
+   "T_if_extra": null,
+   "residual_rank_after": 30
+  },
+  "2": {
+   "k": 2,
+   "nf": 100,
+   "caches": 83,
+   "plan_products": 132,
+   "covered_at_plan": true,
+   "residual_rank": 0,
+   "covered_with_extra": true,
+   "extra_products": 0,
+   "T_at_plan": 215,
+   "T_if_extra": 215,
+   "residual_rank_after": 0
+  }
+ },
+ "synth_synth2body": {
+  "1": {
+   "k": 1,
+   "nf": 100,
+   "caches": 83,
+   "plan_products": 132,
+   "covered_at_plan": false,
+   "residual_rank": 30,
+   "covered_with_extra": false,
+   "extra_products": 21,
+   "T_at_plan": null,
+   "T_if_extra": null,
+   "residual_rank_after": 30
+  },
+  "2": {
+   "k": 2,
+   "nf": 100,
+   "caches": 83,
+   "plan_products": 132,
+   "covered_at_plan": false,
+   "residual_rank": 5,
+   "covered_with_extra": false,
+   "extra_products": 21,
+   "T_at_plan": null,
+   "T_if_extra": null,
+   "residual_rank_after": 5
+  }
+ }
+}
