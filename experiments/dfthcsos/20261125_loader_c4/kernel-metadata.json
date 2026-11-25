@@ -1,0 +1,21 @@
+{
+  "id": "qingyu1232/qcc-chem-loader-c4-20261125",
+  "title": "QCC Chem Loader C4 20261125",
+  "code_file": "main.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "kernel_sources": [
+    "aslan007x/qcc-v4-portfolio",
+    "goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-21179"
+  ],
+  "dataset_sources": [
+    "danishlynxthembones/vqcc-thembones-milestone-generators"
+  ]
+}
