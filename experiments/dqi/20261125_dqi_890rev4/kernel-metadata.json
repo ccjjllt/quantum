@@ -1,0 +1,19 @@
+{
+  "id": "qingyu1232/qcc-dqi-890rev4-extract-20261125",
+  "title": "QCC DQI 890rev4 Extract 20261125",
+  "code_file": "extract_stage.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "rithvikredrouthu/qcc-milestone-set",
+    "tonylica/quantum-ai-32-85306-task-generators"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "kernel_sources": []
+}
