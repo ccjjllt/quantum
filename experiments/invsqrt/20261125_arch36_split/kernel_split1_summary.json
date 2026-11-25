@@ -1,0 +1,2421 @@
+{
+  "base": {
+    "qubits": 37,
+    "lines": 60789,
+    "sha256": "6b59214530108d8c49c648f96c53b963d9b8477f8813db1edcf478bf45f6cf03"
+  },
+  "ops": 56224,
+  "peaks": [
+    {
+      "peak_lines": [
+        40404,
+        40421
+      ],
+      "n_live_scratch": 15,
+      "parked": [
+        {
+          "w": 22,
+          "create": "CX q5 q22",
+          "create_op": 38387,
+          "next_touch": "CZ q22 q36",
+          "next_touch_op": 38405,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        },
+        {
+          "w": 23,
+          "create": "CX q3 q23",
+          "create_op": 38390,
+          "next_touch": "CZ q21 q23",
+          "next_touch_op": 38462,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 25,
+          "create": "CX q5 q25",
+          "create_op": 38385,
+          "next_touch": "CZ q25 q31 if b1",
+          "next_touch_op": 38469,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        },
+        {
+          "w": 27,
+          "create": "CX q2 q27",
+          "create_op": 38392,
+          "next_touch": "CZ q14 q27",
+          "next_touch_op": 38509,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 28,
+          "create": "CX q9 q28",
+          "create_op": 38378,
+          "next_touch": "CZ q20 q28",
+          "next_touch_op": 38483,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        }
+      ],
+      "live": [
+        {
+          "w": 22,
+          "create": "CX q5 q22",
+          "create_op": 38387,
+          "next_touch": "CZ q22 q36",
+          "next_touch_op": 38405,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        },
+        {
+          "w": 23,
+          "create": "CX q3 q23",
+          "create_op": 38390,
+          "next_touch": "CZ q21 q23",
+          "next_touch_op": 38462,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 24,
+          "create": "CCX q29 q35 q24",
+          "create_op": 38330,
+          "next_touch": "CZ q24 q36",
+          "next_touch_op": 38406,
+          "parked": false
+        },
+        {
+          "w": 25,
+          "create": "CX q5 q25",
+          "create_op": 38385,
+          "next_touch": "CZ q25 q31 if b1",
+          "next_touch_op": 38469,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        },
+        {
+          "w": 26,
+          "create": "CX q2 q26",
+          "create_op": 38010,
+          "next_touch": "CZ q12 q26",
+          "next_touch_op": 38529,
+          "parked": false
+        },
+        {
+          "w": 27,
+          "create": "CX q2 q27",
+          "create_op": 38392,
+          "next_touch": "CZ q14 q27",
+          "next_touch_op": 38509,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 28,
+          "create": "CX q9 q28",
+          "create_op": 38378,
+          "next_touch": "CZ q20 q28",
+          "next_touch_op": 38483,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 29,
+          "create": "CX q2 q29",
+          "create_op": 38391,
+          "next_touch": "CZ q29 q36",
+          "next_touch_op": 39219,
+          "parked": false
+        },
+        {
+          "w": 30,
+          "create": "CX q8 q30",
+          "create_op": 36382,
+          "next_touch": "CZ q21 q30",
+          "next_touch_op": 38463,
+          "parked": false
+        },
+        {
+          "w": 31,
+          "create": "CX q14 q31",
+          "create_op": 38311,
+          "next_touch": "CZ q31 q36",
+          "next_touch_op": 38407,
+          "parked": false
+        },
+        {
+          "w": 32,
+          "create": "CX q3 q32",
+          "create_op": 38292,
+          "next_touch": "CZ q32 q36",
+          "next_touch_op": 38408,
+          "parked": false
+        },
+        {
+          "w": 33,
+          "create": "CX q2 q33",
+          "create_op": 38233,
+          "next_touch": "CZ q33 q36",
+          "next_touch_op": 38409,
+          "parked": false
+        },
+        {
+          "w": 34,
+          "create": "CX q16 q34",
+          "create_op": 38213,
+          "next_touch": "CZ q34 q36",
+          "next_touch_op": 38410,
+          "parked": false
+        },
+        {
+          "w": 35,
+          "create": "CX q5 q35",
+          "create_op": 38328,
+          "next_touch": "CZ q35 q36",
+          "next_touch_op": 38411,
+          "parked": false
+        },
+        {
+          "w": 36,
+          "create": "CCX q5 q8 q36",
+          "create_op": 38029,
+          "next_touch": "CZ q0 q36",
+          "next_touch_op": 38395,
+          "parked": false
+        }
+      ]
+    },
+    {
+      "peak_lines": [
+        40842,
+        40859
+      ],
+      "n_live_scratch": 15,
+      "parked": [
+        {
+          "w": 22,
+          "create": "CX q3 q22",
+          "create_op": 38794,
+          "next_touch": "CZ q22 q36",
+          "next_touch_op": 38810,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 23,
+          "create": "CX q5 q23",
+          "create_op": 38788,
+          "next_touch": "CZ q15 q23 if b1",
+          "next_touch_op": 38900,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        },
+        {
+          "w": 25,
+          "create": "CX q5 q25",
+          "create_op": 38787,
+          "next_touch": "CZ q25 q36",
+          "next_touch_op": 38812,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        },
+        {
+          "w": 27,
+          "create": "CX q11 q27",
+          "create_op": 38775,
+          "next_touch": "CZ q20 q27",
+          "next_touch_op": 38891,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 28,
+          "create": "CX q9 q28",
+          "create_op": 38779,
+          "next_touch": "CZ q28 q36",
+          "next_touch_op": 38813,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 29,
+          "create": "X q29",
+          "create_op": 38394,
+          "next_touch": "CZ q29 q36",
+          "next_touch_op": 39219,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": []
+        },
+        {
+          "w": 30,
+          "create": "CX q9 q30",
+          "create_op": 38778,
+          "next_touch": "CZ q20 q30",
+          "next_touch_op": 38893,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        }
+      ],
+      "live": [
+        {
+          "w": 22,
+          "create": "CX q3 q22",
+          "create_op": 38794,
+          "next_touch": "CZ q22 q36",
+          "next_touch_op": 38810,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 23,
+          "create": "CX q5 q23",
+          "create_op": 38788,
+          "next_touch": "CZ q15 q23 if b1",
+          "next_touch_op": 38900,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        },
+        {
+          "w": 24,
+          "create": "CCX q30 q33 q24",
+          "create_op": 38714,
+          "next_touch": "CZ q24 q36",
+          "next_touch_op": 38811,
+          "parked": false
+        },
+        {
+          "w": 25,
+          "create": "CX q5 q25",
+          "create_op": 38787,
+          "next_touch": "CZ q25 q36",
+          "next_touch_op": 38812,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        },
+        {
+          "w": 26,
+          "create": "CX q2 q26",
+          "create_op": 38010,
+          "next_touch": "CZ q10 q26",
+          "next_touch_op": 38947,
+          "parked": false
+        },
+        {
+          "w": 27,
+          "create": "CX q11 q27",
+          "create_op": 38775,
+          "next_touch": "CZ q20 q27",
+          "next_touch_op": 38891,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 28,
+          "create": "CX q9 q28",
+          "create_op": 38779,
+          "next_touch": "CZ q28 q36",
+          "next_touch_op": 38813,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 29,
+          "create": "X q29",
+          "create_op": 38394,
+          "next_touch": "CZ q29 q36",
+          "next_touch_op": 39219,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": []
+        },
+        {
+          "w": 30,
+          "create": "CX q9 q30",
+          "create_op": 38778,
+          "next_touch": "CZ q20 q30",
+          "next_touch_op": 38893,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 31,
+          "create": "CX q3 q31",
+          "create_op": 38695,
+          "next_touch": "CZ q31 q35 if b1",
+          "next_touch_op": 38876,
+          "parked": false
+        },
+        {
+          "w": 32,
+          "create": "CX q2 q32",
+          "create_op": 38795,
+          "next_touch": "CZ q24 q32",
+          "next_touch_op": 38842,
+          "parked": false
+        },
+        {
+          "w": 33,
+          "create": "CX q3 q33",
+          "create_op": 38712,
+          "next_touch": "CZ q21 q33 if b1",
+          "next_touch_op": 38851,
+          "parked": false
+        },
+        {
+          "w": 34,
+          "create": "CX q16 q34",
+          "create_op": 38602,
+          "next_touch": "CZ q34 q36",
+          "next_touch_op": 38814,
+          "parked": false
+        },
+        {
+          "w": 35,
+          "create": "CX q9 q35",
+          "create_op": 38694,
+          "next_touch": "CZ q35 q36",
+          "next_touch_op": 38815,
+          "parked": false
+        },
+        {
+          "w": 36,
+          "create": "CCX q5 q17 q36",
+          "create_op": 38412,
+          "next_touch": "CZ q1 q36",
+          "next_touch_op": 38799,
+          "parked": false
+        }
+      ]
+    },
+    {
+      "peak_lines": [
+        41287,
+        41299
+      ],
+      "n_live_scratch": 15,
+      "parked": [
+        {
+          "w": 22,
+          "create": "CX q3 q22",
+          "create_op": 39204,
+          "next_touch": "CZ q22 q36",
+          "next_touch_op": 39216,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 23,
+          "create": "CX q5 q23",
+          "create_op": 39197,
+          "next_touch": "CZ q21 q23",
+          "next_touch_op": 39269,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        },
+        {
+          "w": 25,
+          "create": "CX q5 q25",
+          "create_op": 39196,
+          "next_touch": "CZ q25 q36",
+          "next_touch_op": 39218,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        },
+        {
+          "w": 27,
+          "create": "CX q5 q27",
+          "create_op": 39195,
+          "next_touch": "CZ q20 q27",
+          "next_touch_op": 39296,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        },
+        {
+          "w": 28,
+          "create": "SWAP q28 q6",
+          "create_op": 39194,
+          "next_touch": "CZ q21 q28",
+          "next_touch_op": 39270,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": []
+        },
+        {
+          "w": 29,
+          "create": "X q29",
+          "create_op": 38394,
+          "next_touch": "CZ q29 q36",
+          "next_touch_op": 39219,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": []
+        },
+        {
+          "w": 31,
+          "create": "CX q9 q31",
+          "create_op": 39183,
+          "next_touch": "CZ q21 q31",
+          "next_touch_op": 39273,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        }
+      ],
+      "live": [
+        {
+          "w": 22,
+          "create": "CX q3 q22",
+          "create_op": 39204,
+          "next_touch": "CZ q22 q36",
+          "next_touch_op": 39216,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 23,
+          "create": "CX q5 q23",
+          "create_op": 39197,
+          "next_touch": "CZ q21 q23",
+          "next_touch_op": 39269,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        },
+        {
+          "w": 24,
+          "create": "CCX q27 q35 q24",
+          "create_op": 39111,
+          "next_touch": "CZ q24 q36",
+          "next_touch_op": 39217,
+          "parked": false
+        },
+        {
+          "w": 25,
+          "create": "CX q5 q25",
+          "create_op": 39196,
+          "next_touch": "CZ q25 q36",
+          "next_touch_op": 39218,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        },
+        {
+          "w": 26,
+          "create": "CX q2 q26",
+          "create_op": 38010,
+          "next_touch": "CZ q8 q26",
+          "next_touch_op": 39393,
+          "parked": false
+        },
+        {
+          "w": 27,
+          "create": "CX q5 q27",
+          "create_op": 39195,
+          "next_touch": "CZ q20 q27",
+          "next_touch_op": 39296,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        },
+        {
+          "w": 28,
+          "create": "SWAP q28 q6",
+          "create_op": 39194,
+          "next_touch": "CZ q21 q28",
+          "next_touch_op": 39270,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": []
+        },
+        {
+          "w": 29,
+          "create": "X q29",
+          "create_op": 38394,
+          "next_touch": "CZ q29 q36",
+          "next_touch_op": 39219,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": []
+        },
+        {
+          "w": 30,
+          "create": "CX q12 q30",
+          "create_op": 39059,
+          "next_touch": "CZ q21 q30",
+          "next_touch_op": 39272,
+          "parked": false
+        },
+        {
+          "w": 31,
+          "create": "CX q9 q31",
+          "create_op": 39183,
+          "next_touch": "CZ q21 q31",
+          "next_touch_op": 39273,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 32,
+          "create": "X q32",
+          "create_op": 38798,
+          "next_touch": "CZ q21 q32",
+          "next_touch_op": 39274,
+          "parked": false
+        },
+        {
+          "w": 33,
+          "create": "CX q2 q33",
+          "create_op": 39205,
+          "next_touch": "CZ q21 q33",
+          "next_touch_op": 39275,
+          "parked": false
+        },
+        {
+          "w": 34,
+          "create": "CX q3 q34",
+          "create_op": 39094,
+          "next_touch": "CZ q34 q36",
+          "next_touch_op": 39220,
+          "parked": false
+        },
+        {
+          "w": 35,
+          "create": "CX q5 q35",
+          "create_op": 39109,
+          "next_touch": "CZ q35 q36",
+          "next_touch_op": 39221,
+          "parked": false
+        },
+        {
+          "w": 36,
+          "create": "CCX q5 q15 q36",
+          "create_op": 38816,
+          "next_touch": "CZ q10 q36",
+          "next_touch_op": 39210,
+          "parked": false
+        }
+      ]
+    },
+    {
+      "peak_lines": [
+        41722,
+        41743
+      ],
+      "n_live_scratch": 15,
+      "parked": [
+        {
+          "w": 22,
+          "create": "CX q5 q22",
+          "create_op": 39603,
+          "next_touch": "CZ q17 q22",
+          "next_touch_op": 39673,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        },
+        {
+          "w": 24,
+          "create": "CX q5 q24",
+          "create_op": 39602,
+          "next_touch": "CZ q24 q36",
+          "next_touch_op": 39623,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        },
+        {
+          "w": 25,
+          "create": "SWAP q25 q11",
+          "create_op": 39592,
+          "next_touch": "CZ q25 q36",
+          "next_touch_op": 39624,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": []
+        },
+        {
+          "w": 27,
+          "create": "CX q5 q27",
+          "create_op": 39601,
+          "next_touch": "CZ q27 q36",
+          "next_touch_op": 39625,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        }
+      ],
+      "live": [
+        {
+          "w": 22,
+          "create": "CX q5 q22",
+          "create_op": 39603,
+          "next_touch": "CZ q17 q22",
+          "next_touch_op": 39673,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        },
+        {
+          "w": 23,
+          "create": "CX q2 q23",
+          "create_op": 39495,
+          "next_touch": "CZ q17 q23",
+          "next_touch_op": 39674,
+          "parked": false
+        },
+        {
+          "w": 24,
+          "create": "CX q5 q24",
+          "create_op": 39602,
+          "next_touch": "CZ q24 q36",
+          "next_touch_op": 39623,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        },
+        {
+          "w": 25,
+          "create": "SWAP q25 q11",
+          "create_op": 39592,
+          "next_touch": "CZ q25 q36",
+          "next_touch_op": 39624,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": []
+        },
+        {
+          "w": 26,
+          "create": "CX q2 q26",
+          "create_op": 38010,
+          "next_touch": "CZ q7 q26",
+          "next_touch_op": 39805,
+          "parked": false
+        },
+        {
+          "w": 27,
+          "create": "CX q5 q27",
+          "create_op": 39601,
+          "next_touch": "CZ q27 q36",
+          "next_touch_op": 39625,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        },
+        {
+          "w": 28,
+          "create": "CX q15 q28",
+          "create_op": 39428,
+          "next_touch": "CZ q20 q28",
+          "next_touch_op": 39695,
+          "parked": false
+        },
+        {
+          "w": 29,
+          "create": "X q29",
+          "create_op": 38394,
+          "next_touch": "CZ q29 q36",
+          "next_touch_op": 39626,
+          "parked": false
+        },
+        {
+          "w": 30,
+          "create": "CX q3 q30",
+          "create_op": 39494,
+          "next_touch": "CZ q30 q36",
+          "next_touch_op": 39627,
+          "parked": false
+        },
+        {
+          "w": 31,
+          "create": "CX q3 q31",
+          "create_op": 39607,
+          "next_touch": "CZ q31 q36",
+          "next_touch_op": 39628,
+          "parked": false
+        },
+        {
+          "w": 32,
+          "create": "X q32",
+          "create_op": 38798,
+          "next_touch": "CZ q20 q32",
+          "next_touch_op": 39697,
+          "parked": false
+        },
+        {
+          "w": 33,
+          "create": "X q33",
+          "create_op": 39209,
+          "next_touch": "CZ q33 q36",
+          "next_touch_op": 39629,
+          "parked": false
+        },
+        {
+          "w": 34,
+          "create": "CX q3 q34",
+          "create_op": 39537,
+          "next_touch": "CZ q34 q36",
+          "next_touch_op": 39630,
+          "parked": false
+        },
+        {
+          "w": 35,
+          "create": "CX q6 q35",
+          "create_op": 39535,
+          "next_touch": "CZ q35 q36",
+          "next_touch_op": 39631,
+          "parked": false
+        },
+        {
+          "w": 36,
+          "create": "CCX q5 q6 q36",
+          "create_op": 39222,
+          "next_touch": "CZ q1 q36",
+          "next_touch_op": 39611,
+          "parked": false
+        }
+      ]
+    },
+    {
+      "peak_lines": [
+        41752,
+        41772
+      ],
+      "n_live_scratch": 15,
+      "parked": [
+        {
+          "w": 22,
+          "create": "CX q5 q22",
+          "create_op": 39603,
+          "next_touch": "CZ q17 q22",
+          "next_touch_op": 39673,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        },
+        {
+          "w": 36,
+          "create": "CCX q5 q6 q36",
+          "create_op": 39632,
+          "next_touch": "CZ q6 q36",
+          "next_touch_op": 39658,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between",
+            "q6 written in between"
+          ]
+        }
+      ],
+      "live": [
+        {
+          "w": 22,
+          "create": "CX q5 q22",
+          "create_op": 39603,
+          "next_touch": "CZ q17 q22",
+          "next_touch_op": 39673,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        },
+        {
+          "w": 23,
+          "create": "CX q2 q23",
+          "create_op": 39495,
+          "next_touch": "CZ q17 q23",
+          "next_touch_op": 39674,
+          "parked": false
+        },
+        {
+          "w": 24,
+          "create": "CX q5 q24",
+          "create_op": 39602,
+          "next_touch": "CZ q6 q24",
+          "next_touch_op": 39649,
+          "parked": false
+        },
+        {
+          "w": 25,
+          "create": "SWAP q25 q11",
+          "create_op": 39592,
+          "next_touch": "CZ q6 q25",
+          "next_touch_op": 39650,
+          "parked": false
+        },
+        {
+          "w": 26,
+          "create": "CX q2 q26",
+          "create_op": 38010,
+          "next_touch": "CZ q7 q26",
+          "next_touch_op": 39805,
+          "parked": false
+        },
+        {
+          "w": 27,
+          "create": "CX q5 q27",
+          "create_op": 39601,
+          "next_touch": "CZ q6 q27",
+          "next_touch_op": 39651,
+          "parked": false
+        },
+        {
+          "w": 28,
+          "create": "CX q15 q28",
+          "create_op": 39428,
+          "next_touch": "CZ q20 q28",
+          "next_touch_op": 39695,
+          "parked": false
+        },
+        {
+          "w": 29,
+          "create": "X q29",
+          "create_op": 38394,
+          "next_touch": "CZ q6 q29",
+          "next_touch_op": 39652,
+          "parked": false
+        },
+        {
+          "w": 30,
+          "create": "CX q3 q30",
+          "create_op": 39494,
+          "next_touch": "CZ q6 q30",
+          "next_touch_op": 39653,
+          "parked": false
+        },
+        {
+          "w": 31,
+          "create": "X q31",
+          "create_op": 39610,
+          "next_touch": "CZ q6 q31",
+          "next_touch_op": 39654,
+          "parked": false
+        },
+        {
+          "w": 32,
+          "create": "X q32",
+          "create_op": 38798,
+          "next_touch": "CZ q20 q32",
+          "next_touch_op": 39697,
+          "parked": false
+        },
+        {
+          "w": 33,
+          "create": "X q33",
+          "create_op": 39209,
+          "next_touch": "CZ q6 q33",
+          "next_touch_op": 39655,
+          "parked": false
+        },
+        {
+          "w": 34,
+          "create": "CX q3 q34",
+          "create_op": 39537,
+          "next_touch": "CZ q6 q34",
+          "next_touch_op": 39656,
+          "parked": false
+        },
+        {
+          "w": 35,
+          "create": "CX q6 q35",
+          "create_op": 39535,
+          "next_touch": "CZ q6 q35",
+          "next_touch_op": 39657,
+          "parked": false
+        },
+        {
+          "w": 36,
+          "create": "CCX q5 q6 q36",
+          "create_op": 39632,
+          "next_touch": "CZ q6 q36",
+          "next_touch_op": 39658,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between",
+            "q6 written in between"
+          ]
+        }
+      ]
+    },
+    {
+      "peak_lines": [
+        42169,
+        42185
+      ],
+      "n_live_scratch": 15,
+      "parked": [
+        {
+          "w": 22,
+          "create": "CX q3 q22",
+          "create_op": 40019,
+          "next_touch": "CZ q22 q36",
+          "next_touch_op": 40034,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 23,
+          "create": "CX q5 q23",
+          "create_op": 40012,
+          "next_touch": "CZ q23 q30 if b1",
+          "next_touch_op": 40115,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        },
+        {
+          "w": 24,
+          "create": "CX q5 q24",
+          "create_op": 40011,
+          "next_touch": "CZ q24 q36",
+          "next_touch_op": 40035,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        },
+        {
+          "w": 25,
+          "create": "CX q9 q25",
+          "create_op": 39997,
+          "next_touch": "CZ q17 q25",
+          "next_touch_op": 40104,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        }
+      ],
+      "live": [
+        {
+          "w": 22,
+          "create": "CX q3 q22",
+          "create_op": 40019,
+          "next_touch": "CZ q22 q36",
+          "next_touch_op": 40034,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 23,
+          "create": "CX q5 q23",
+          "create_op": 40012,
+          "next_touch": "CZ q23 q30 if b1",
+          "next_touch_op": 40115,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        },
+        {
+          "w": 24,
+          "create": "CX q5 q24",
+          "create_op": 40011,
+          "next_touch": "CZ q24 q36",
+          "next_touch_op": 40035,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        },
+        {
+          "w": 25,
+          "create": "CX q9 q25",
+          "create_op": 39997,
+          "next_touch": "CZ q17 q25",
+          "next_touch_op": 40104,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 26,
+          "create": "CX q2 q26",
+          "create_op": 38010,
+          "next_touch": "CZ q26 q36",
+          "next_touch_op": 40036,
+          "parked": false
+        },
+        {
+          "w": 27,
+          "create": "CX q24 q27",
+          "create_op": 39813,
+          "next_touch": "CZ q27 q36",
+          "next_touch_op": 40037,
+          "parked": false
+        },
+        {
+          "w": 28,
+          "create": "CX q10 q28",
+          "create_op": 39883,
+          "next_touch": "CZ q17 q28",
+          "next_touch_op": 40106,
+          "parked": false
+        },
+        {
+          "w": 29,
+          "create": "X q29",
+          "create_op": 38394,
+          "next_touch": "CZ q17 q29",
+          "next_touch_op": 40107,
+          "parked": false
+        },
+        {
+          "w": 30,
+          "create": "CX q12 q30",
+          "create_op": 39921,
+          "next_touch": "CZ q30 q36",
+          "next_touch_op": 40038,
+          "parked": false
+        },
+        {
+          "w": 31,
+          "create": "X q31",
+          "create_op": 39610,
+          "next_touch": "CZ q17 q31",
+          "next_touch_op": 40108,
+          "parked": false
+        },
+        {
+          "w": 32,
+          "create": "X q32",
+          "create_op": 38798,
+          "next_touch": "CZ q32 q36",
+          "next_touch_op": 40039,
+          "parked": false
+        },
+        {
+          "w": 33,
+          "create": "X q33",
+          "create_op": 39209,
+          "next_touch": "CZ q17 q33",
+          "next_touch_op": 40110,
+          "parked": false
+        },
+        {
+          "w": 34,
+          "create": "CX q3 q34",
+          "create_op": 39902,
+          "next_touch": "CZ q17 q34",
+          "next_touch_op": 40111,
+          "parked": false
+        },
+        {
+          "w": 35,
+          "create": "CX q5 q35",
+          "create_op": 39938,
+          "next_touch": "CZ q17 q35 if b1",
+          "next_touch_op": 40083,
+          "parked": false
+        },
+        {
+          "w": 36,
+          "create": "CCX q5 q6 q36",
+          "create_op": 39632,
+          "next_touch": "CZ q2 q36",
+          "next_touch_op": 40024,
+          "parked": false
+        }
+      ]
+    },
+    {
+      "peak_lines": [
+        42662,
+        42682
+      ],
+      "n_live_scratch": 15,
+      "parked": [
+        {
+          "w": 22,
+          "create": "CX q9 q22",
+          "create_op": 40467,
+          "next_touch": "CZ q12 q22 if b1",
+          "next_touch_op": 40611,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 23,
+          "create": "CX q9 q23",
+          "create_op": 40466,
+          "next_touch": "CZ q17 q23",
+          "next_touch_op": 40570,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 24,
+          "create": "CX q7 q24",
+          "create_op": 40475,
+          "next_touch": "CZ q24 q36",
+          "next_touch_op": 40494,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 25,
+          "create": "CX q9 q25",
+          "create_op": 40464,
+          "next_touch": "CZ q25 q36",
+          "next_touch_op": 40495,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 26,
+          "create": "CX q9 q26",
+          "create_op": 40463,
+          "next_touch": "CZ q20 q26",
+          "next_touch_op": 40535,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        }
+      ],
+      "live": [
+        {
+          "w": 22,
+          "create": "CX q9 q22",
+          "create_op": 40467,
+          "next_touch": "CZ q12 q22 if b1",
+          "next_touch_op": 40611,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 23,
+          "create": "CX q9 q23",
+          "create_op": 40466,
+          "next_touch": "CZ q17 q23",
+          "next_touch_op": 40570,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 24,
+          "create": "CX q7 q24",
+          "create_op": 40475,
+          "next_touch": "CZ q24 q36",
+          "next_touch_op": 40494,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 25,
+          "create": "CX q9 q25",
+          "create_op": 40464,
+          "next_touch": "CZ q25 q36",
+          "next_touch_op": 40495,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 26,
+          "create": "CX q9 q26",
+          "create_op": 40463,
+          "next_touch": "CZ q20 q26",
+          "next_touch_op": 40535,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 27,
+          "create": "CX q8 q27",
+          "create_op": 40397,
+          "next_touch": "CZ q27 q36",
+          "next_touch_op": 40496,
+          "parked": false
+        },
+        {
+          "w": 28,
+          "create": "CX q8 q28",
+          "create_op": 40336,
+          "next_touch": "CZ q28 q36",
+          "next_touch_op": 40497,
+          "parked": false
+        },
+        {
+          "w": 29,
+          "create": "X q29",
+          "create_op": 38394,
+          "next_touch": "CZ q29 q36",
+          "next_touch_op": 40498,
+          "parked": false
+        },
+        {
+          "w": 30,
+          "create": "CX q3 q30",
+          "create_op": 40379,
+          "next_touch": "CZ q30 q36",
+          "next_touch_op": 40499,
+          "parked": false
+        },
+        {
+          "w": 31,
+          "create": "X q31",
+          "create_op": 39610,
+          "next_touch": "CZ q31 q36",
+          "next_touch_op": 40500,
+          "parked": false
+        },
+        {
+          "w": 32,
+          "create": "X q32",
+          "create_op": 38798,
+          "next_touch": "CZ q32 q36",
+          "next_touch_op": 40501,
+          "parked": false
+        },
+        {
+          "w": 33,
+          "create": "X q33",
+          "create_op": 39209,
+          "next_touch": "CZ q14 q33",
+          "next_touch_op": 40601,
+          "parked": false
+        },
+        {
+          "w": 34,
+          "create": "CX q3 q34",
+          "create_op": 40337,
+          "next_touch": "CZ q14 q34",
+          "next_touch_op": 40602,
+          "parked": false
+        },
+        {
+          "w": 35,
+          "create": "CX q8 q35",
+          "create_op": 40377,
+          "next_touch": "CZ q35 q36",
+          "next_touch_op": 40502,
+          "parked": false
+        },
+        {
+          "w": 36,
+          "create": "CCX q5 q11 q36",
+          "create_op": 40040,
+          "next_touch": "CZ q0 q36",
+          "next_touch_op": 40483,
+          "parked": false
+        }
+      ]
+    },
+    {
+      "peak_lines": [
+        51433,
+        51450
+      ],
+      "n_live_scratch": 15,
+      "parked": [
+        {
+          "w": 28,
+          "create": "CX q5 q28",
+          "create_op": 47372,
+          "next_touch": "CZ q28 q33",
+          "next_touch_op": 47390,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        },
+        {
+          "w": 34,
+          "create": "CX q5 q34",
+          "create_op": 47371,
+          "next_touch": "CZ q33 q34",
+          "next_touch_op": 47392,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        }
+      ],
+      "live": [
+        {
+          "w": 22,
+          "create": "CX q3 q22",
+          "create_op": 47291,
+          "next_touch": "CZ q22 q26",
+          "next_touch_op": 47420,
+          "parked": false
+        },
+        {
+          "w": 23,
+          "create": "CX q5 q23",
+          "create_op": 47337,
+          "next_touch": "CZ q20 q23 if b1",
+          "next_touch_op": 47419,
+          "parked": false
+        },
+        {
+          "w": 24,
+          "create": "CX q3 q24",
+          "create_op": 47308,
+          "next_touch": "CZ q24 q33",
+          "next_touch_op": 47388,
+          "parked": false
+        },
+        {
+          "w": 25,
+          "create": "CX q10 q25",
+          "create_op": 47231,
+          "next_touch": "CZ q25 q33",
+          "next_touch_op": 47389,
+          "parked": false
+        },
+        {
+          "w": 26,
+          "create": "CX q8 q26",
+          "create_op": 47290,
+          "next_touch": "CZ q22 q26",
+          "next_touch_op": 47420,
+          "parked": false
+        },
+        {
+          "w": 27,
+          "create": "CX q7 q27",
+          "create_op": 46538,
+          "next_touch": "CZ q20 q27",
+          "next_touch_op": 47432,
+          "parked": false
+        },
+        {
+          "w": 28,
+          "create": "CX q5 q28",
+          "create_op": 47372,
+          "next_touch": "CZ q28 q33",
+          "next_touch_op": 47390,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        },
+        {
+          "w": 29,
+          "create": "CX q3 q29",
+          "create_op": 47246,
+          "next_touch": "CZ q16 q29 if b1",
+          "next_touch_op": 47470,
+          "parked": false
+        },
+        {
+          "w": 30,
+          "create": "CX q2 q30",
+          "create_op": 47166,
+          "next_touch": "CZ q30 q33",
+          "next_touch_op": 47391,
+          "parked": false
+        },
+        {
+          "w": 31,
+          "create": "CX q12 q31",
+          "create_op": 47365,
+          "next_touch": "CX q31 q34",
+          "next_touch_op": 47581,
+          "parked": false
+        },
+        {
+          "w": 32,
+          "create": "SWAP q1 q32",
+          "create_op": 44257,
+          "next_touch": "CZ q32 q36 if b999",
+          "next_touch_op": 48059,
+          "parked": false
+        },
+        {
+          "w": 33,
+          "create": "CCX q5 q8 q33",
+          "create_op": 46861,
+          "next_touch": "CZ q1 q33",
+          "next_touch_op": 47378,
+          "parked": false
+        },
+        {
+          "w": 34,
+          "create": "CX q5 q34",
+          "create_op": 47371,
+          "next_touch": "CZ q33 q34",
+          "next_touch_op": 47392,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        },
+        {
+          "w": 35,
+          "create": "CX q6 q35",
+          "create_op": 47150,
+          "next_touch": "CZ q33 q35",
+          "next_touch_op": 47393,
+          "parked": false
+        },
+        {
+          "w": 36,
+          "create": "CX q6 q36",
+          "create_op": 47206,
+          "next_touch": "CZ q33 q36",
+          "next_touch_op": 47394,
+          "parked": false
+        }
+      ]
+    },
+    {
+      "peak_lines": [
+        51458,
+        51475
+      ],
+      "n_live_scratch": 15,
+      "parked": [
+        {
+          "w": 31,
+          "create": "X q31",
+          "create_op": 47377,
+          "next_touch": "CX q31 q34",
+          "next_touch_op": 47581,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": []
+        },
+        {
+          "w": 33,
+          "create": "CCX q5 q11 q33",
+          "create_op": 47395,
+          "next_touch": "CX q33 q29",
+          "next_touch_op": 47796,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between",
+            "q11 written in between"
+          ]
+        }
+      ],
+      "live": [
+        {
+          "w": 22,
+          "create": "CX q3 q22",
+          "create_op": 47291,
+          "next_touch": "CZ q22 q26",
+          "next_touch_op": 47420,
+          "parked": false
+        },
+        {
+          "w": 23,
+          "create": "CX q5 q23",
+          "create_op": 47337,
+          "next_touch": "CZ q20 q23 if b1",
+          "next_touch_op": 47419,
+          "parked": false
+        },
+        {
+          "w": 24,
+          "create": "CX q3 q24",
+          "create_op": 47308,
+          "next_touch": "CZ q11 q24",
+          "next_touch_op": 47411,
+          "parked": false
+        },
+        {
+          "w": 25,
+          "create": "CX q10 q25",
+          "create_op": 47231,
+          "next_touch": "CZ q11 q25",
+          "next_touch_op": 47412,
+          "parked": false
+        },
+        {
+          "w": 26,
+          "create": "CX q8 q26",
+          "create_op": 47290,
+          "next_touch": "CZ q22 q26",
+          "next_touch_op": 47420,
+          "parked": false
+        },
+        {
+          "w": 27,
+          "create": "CX q7 q27",
+          "create_op": 46538,
+          "next_touch": "CZ q20 q27",
+          "next_touch_op": 47432,
+          "parked": false
+        },
+        {
+          "w": 28,
+          "create": "CX q5 q28",
+          "create_op": 47372,
+          "next_touch": "CZ q11 q28",
+          "next_touch_op": 47413,
+          "parked": false
+        },
+        {
+          "w": 29,
+          "create": "CX q3 q29",
+          "create_op": 47246,
+          "next_touch": "CZ q16 q29 if b1",
+          "next_touch_op": 47470,
+          "parked": false
+        },
+        {
+          "w": 30,
+          "create": "CX q2 q30",
+          "create_op": 47166,
+          "next_touch": "CZ q11 q30",
+          "next_touch_op": 47414,
+          "parked": false
+        },
+        {
+          "w": 31,
+          "create": "X q31",
+          "create_op": 47377,
+          "next_touch": "CX q31 q34",
+          "next_touch_op": 47581,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": []
+        },
+        {
+          "w": 32,
+          "create": "SWAP q1 q32",
+          "create_op": 44257,
+          "next_touch": "CZ q32 q36 if b999",
+          "next_touch_op": 48059,
+          "parked": false
+        },
+        {
+          "w": 33,
+          "create": "CCX q5 q11 q33",
+          "create_op": 47395,
+          "next_touch": "CX q33 q29",
+          "next_touch_op": 47796,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between",
+            "q11 written in between"
+          ]
+        },
+        {
+          "w": 34,
+          "create": "CX q5 q34",
+          "create_op": 47371,
+          "next_touch": "CZ q11 q34",
+          "next_touch_op": 47415,
+          "parked": false
+        },
+        {
+          "w": 35,
+          "create": "CX q6 q35",
+          "create_op": 47150,
+          "next_touch": "CZ q11 q35",
+          "next_touch_op": 47416,
+          "parked": false
+        },
+        {
+          "w": 36,
+          "create": "CX q6 q36",
+          "create_op": 47206,
+          "next_touch": "CZ q11 q36",
+          "next_touch_op": 47417,
+          "parked": false
+        }
+      ]
+    },
+    {
+      "peak_lines": [
+        51950,
+        51961
+      ],
+      "n_live_scratch": 15,
+      "parked": [
+        {
+          "w": 23,
+          "create": "CX q2 q23",
+          "create_op": 47838,
+          "next_touch": "CZ q23 q28",
+          "next_touch_op": 47933,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 24,
+          "create": "CX q3 q24",
+          "create_op": 47837,
+          "next_touch": "CZ q24 q33",
+          "next_touch_op": 47848,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 26,
+          "create": "CX q3 q26",
+          "create_op": 47836,
+          "next_touch": "CZ q26 q31",
+          "next_touch_op": 47886,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 29,
+          "create": "CX q5 q29",
+          "create_op": 47829,
+          "next_touch": "CZ q29 q33",
+          "next_touch_op": 47850,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        },
+        {
+          "w": 36,
+          "create": "CX q5 q36",
+          "create_op": 47828,
+          "next_touch": "CZ q31 q36",
+          "next_touch_op": 47889,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        }
+      ],
+      "live": [
+        {
+          "w": 22,
+          "create": "CX q2 q22",
+          "create_op": 47745,
+          "next_touch": "CZ q22 q33",
+          "next_touch_op": 47847,
+          "parked": false
+        },
+        {
+          "w": 23,
+          "create": "CX q2 q23",
+          "create_op": 47838,
+          "next_touch": "CZ q23 q28",
+          "next_touch_op": 47933,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 24,
+          "create": "CX q3 q24",
+          "create_op": 47837,
+          "next_touch": "CZ q24 q33",
+          "next_touch_op": 47848,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 25,
+          "create": "CX q2 q25",
+          "create_op": 47728,
+          "next_touch": "CZ q25 q31",
+          "next_touch_op": 47885,
+          "parked": false
+        },
+        {
+          "w": 26,
+          "create": "CX q3 q26",
+          "create_op": 47836,
+          "next_touch": "CZ q26 q31",
+          "next_touch_op": 47886,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 27,
+          "create": "X q27",
+          "create_op": 47653,
+          "next_touch": "CZ q27 q33",
+          "next_touch_op": 47849,
+          "parked": false
+        },
+        {
+          "w": 28,
+          "create": "CX q3 q28",
+          "create_op": 47759,
+          "next_touch": "CZ q28 q31",
+          "next_touch_op": 47887,
+          "parked": false
+        },
+        {
+          "w": 29,
+          "create": "CX q5 q29",
+          "create_op": 47829,
+          "next_touch": "CZ q29 q33",
+          "next_touch_op": 47850,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        },
+        {
+          "w": 30,
+          "create": "CX q3 q30",
+          "create_op": 47774,
+          "next_touch": "CZ q30 q33",
+          "next_touch_op": 47851,
+          "parked": false
+        },
+        {
+          "w": 31,
+          "create": "CX q9 q31",
+          "create_op": 47787,
+          "next_touch": "CX q31 q10",
+          "next_touch_op": 47853,
+          "parked": false
+        },
+        {
+          "w": 32,
+          "create": "SWAP q1 q32",
+          "create_op": 44257,
+          "next_touch": "CZ q32 q36 if b999",
+          "next_touch_op": 48059,
+          "parked": false
+        },
+        {
+          "w": 33,
+          "create": "CCX q5 q11 q33",
+          "create_op": 47395,
+          "next_touch": "CZ q3 q33",
+          "next_touch_op": 47841,
+          "parked": false
+        },
+        {
+          "w": 34,
+          "create": "CX q5 q34",
+          "create_op": 47788,
+          "next_touch": "CZ q31 q34 if b1",
+          "next_touch_op": 47870,
+          "parked": false
+        },
+        {
+          "w": 35,
+          "create": "CX q6 q35",
+          "create_op": 47682,
+          "next_touch": "CZ q31 q35",
+          "next_touch_op": 47888,
+          "parked": false
+        },
+        {
+          "w": 36,
+          "create": "CX q5 q36",
+          "create_op": 47828,
+          "next_touch": "CZ q31 q36",
+          "next_touch_op": 47889,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        }
+      ]
+    },
+    {
+      "peak_lines": [
+        51969,
+        51980
+      ],
+      "n_live_scratch": 15,
+      "parked": [
+        {
+          "w": 23,
+          "create": "CX q2 q23",
+          "create_op": 47838,
+          "next_touch": "CZ q23 q28",
+          "next_touch_op": 47933,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 26,
+          "create": "CX q3 q26",
+          "create_op": 47836,
+          "next_touch": "CZ q26 q31",
+          "next_touch_op": 47886,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 33,
+          "create": "CCX q5 q10 q33",
+          "create_op": 47852,
+          "next_touch": "CX q33 q26",
+          "next_touch_op": 48239,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between",
+            "q10 written in between"
+          ]
+        },
+        {
+          "w": 36,
+          "create": "CX q5 q36",
+          "create_op": 47828,
+          "next_touch": "CZ q31 q36",
+          "next_touch_op": 47889,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        }
+      ],
+      "live": [
+        {
+          "w": 22,
+          "create": "CX q2 q22",
+          "create_op": 47745,
+          "next_touch": "CZ q10 q22",
+          "next_touch_op": 47864,
+          "parked": false
+        },
+        {
+          "w": 23,
+          "create": "CX q2 q23",
+          "create_op": 47838,
+          "next_touch": "CZ q23 q28",
+          "next_touch_op": 47933,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 24,
+          "create": "CX q3 q24",
+          "create_op": 47837,
+          "next_touch": "CZ q10 q24",
+          "next_touch_op": 47865,
+          "parked": false
+        },
+        {
+          "w": 25,
+          "create": "CX q2 q25",
+          "create_op": 47728,
+          "next_touch": "CZ q25 q31",
+          "next_touch_op": 47885,
+          "parked": false
+        },
+        {
+          "w": 26,
+          "create": "CX q3 q26",
+          "create_op": 47836,
+          "next_touch": "CZ q26 q31",
+          "next_touch_op": 47886,
+          "parked": true,
+          "alap_ok": true,
+          "alap_why": []
+        },
+        {
+          "w": 27,
+          "create": "X q27",
+          "create_op": 47653,
+          "next_touch": "CZ q10 q27",
+          "next_touch_op": 47866,
+          "parked": false
+        },
+        {
+          "w": 28,
+          "create": "CX q3 q28",
+          "create_op": 47759,
+          "next_touch": "CZ q28 q31",
+          "next_touch_op": 47887,
+          "parked": false
+        },
+        {
+          "w": 29,
+          "create": "CX q5 q29",
+          "create_op": 47829,
+          "next_touch": "CZ q10 q29",
+          "next_touch_op": 47867,
+          "parked": false
+        },
+        {
+          "w": 30,
+          "create": "CX q3 q30",
+          "create_op": 47774,
+          "next_touch": "CZ q10 q30",
+          "next_touch_op": 47868,
+          "parked": false
+        },
+        {
+          "w": 31,
+          "create": "CX q9 q31",
+          "create_op": 47787,
+          "next_touch": "CZ q31 q34 if b1",
+          "next_touch_op": 47870,
+          "parked": false
+        },
+        {
+          "w": 32,
+          "create": "SWAP q1 q32",
+          "create_op": 44257,
+          "next_touch": "CZ q32 q36 if b999",
+          "next_touch_op": 48059,
+          "parked": false
+        },
+        {
+          "w": 33,
+          "create": "CCX q5 q10 q33",
+          "create_op": 47852,
+          "next_touch": "CX q33 q26",
+          "next_touch_op": 48239,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between",
+            "q10 written in between"
+          ]
+        },
+        {
+          "w": 34,
+          "create": "CX q5 q34",
+          "create_op": 47788,
+          "next_touch": "CZ q31 q34 if b1",
+          "next_touch_op": 47870,
+          "parked": false
+        },
+        {
+          "w": 35,
+          "create": "CX q6 q35",
+          "create_op": 47682,
+          "next_touch": "CZ q31 q35",
+          "next_touch_op": 47888,
+          "parked": false
+        },
+        {
+          "w": 36,
+          "create": "CX q5 q36",
+          "create_op": 47828,
+          "next_touch": "CZ q31 q36",
+          "next_touch_op": 47889,
+          "parked": true,
+          "alap_ok": false,
+          "alap_why": [
+            "q5 written in between"
+          ]
+        }
+      ]
+    }
+  ],
+  "cands": {
+    "23": [
+      {
+        "create_op": 38390,
+        "to_op": 38462,
+        "peaks": [
+          [
+            40404,
+            40421
+          ]
+        ]
+      },
+      {
+        "create_op": 40466,
+        "to_op": 40570,
+        "peaks": [
+          [
+            42662,
+            42682
+          ]
+        ]
+      },
+      {
+        "create_op": 47838,
+        "to_op": 47933,
+        "peaks": [
+          [
+            51950,
+            51961
+          ]
+        ]
+      },
+      {
+        "create_op": 47838,
+        "to_op": 47933,
+        "peaks": [
+          [
+            51969,
+            51980
+          ]
+        ]
+      }
+    ],
+    "27": [
+      {
+        "create_op": 38392,
+        "to_op": 38509,
+        "peaks": [
+          [
+            40404,
+            40421
+          ]
+        ]
+      },
+      {
+        "create_op": 38775,
+        "to_op": 38891,
+        "peaks": [
+          [
+            40842,
+            40859
+          ]
+        ]
+      }
+    ],
+    "28": [
+      {
+        "create_op": 38378,
+        "to_op": 38483,
+        "peaks": [
+          [
+            40404,
+            40421
+          ]
+        ]
+      },
+      {
+        "create_op": 38779,
+        "to_op": 38813,
+        "peaks": [
+          [
+            40842,
+            40859
+          ]
+        ]
+      }
+    ],
+    "22": [
+      {
+        "create_op": 38794,
+        "to_op": 38810,
+        "peaks": [
+          [
+            40842,
+            40859
+          ]
+        ]
+      },
+      {
+        "create_op": 39204,
+        "to_op": 39216,
+        "peaks": [
+          [
+            41287,
+            41299
+          ]
+        ]
+      },
+      {
+        "create_op": 40019,
+        "to_op": 40034,
+        "peaks": [
+          [
+            42169,
+            42185
+          ]
+        ]
+      },
+      {
+        "create_op": 40467,
+        "to_op": 40611,
+        "peaks": [
+          [
+            42662,
+            42682
+          ]
+        ]
+      }
+    ],
+    "30": [
+      {
+        "create_op": 38778,
+        "to_op": 38893,
+        "peaks": [
+          [
+            40842,
+            40859
+          ]
+        ]
+      }
+    ],
+    "31": [
+      {
+        "create_op": 39183,
+        "to_op": 39273,
+        "peaks": [
+          [
+            41287,
+            41299
+          ]
+        ]
+      }
+    ],
+    "25": [
+      {
+        "create_op": 39997,
+        "to_op": 40104,
+        "peaks": [
+          [
+            42169,
+            42185
+          ]
+        ]
+      },
+      {
+        "create_op": 40464,
+        "to_op": 40495,
+        "peaks": [
+          [
+            42662,
+            42682
+          ]
+        ]
+      }
+    ],
+    "24": [
+      {
+        "create_op": 40475,
+        "to_op": 40494,
+        "peaks": [
+          [
+            42662,
+            42682
+          ]
+        ]
+      },
+      {
+        "create_op": 47837,
+        "to_op": 47848,
+        "peaks": [
+          [
+            51950,
+            51961
+          ]
+        ]
+      }
+    ],
+    "26": [
+      {
+        "create_op": 40463,
+        "to_op": 40535,
+        "peaks": [
+          [
+            42662,
+            42682
+          ]
+        ]
+      },
+      {
+        "create_op": 47836,
+        "to_op": 47886,
+        "peaks": [
+          [
+            51950,
+            51961
+          ]
+        ]
+      },
+      {
+        "create_op": 47836,
+        "to_op": 47886,
+        "peaks": [
+          [
+            51969,
+            51980
+          ]
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "early_c0": {
+      "rc": 1,
+      "tail": "\nSTDERR:\nTraceback (most recent call last):\n  File \"/kaggle/input/datasets/danishlynxthembones/vqcc-thembones-milestone-generators/invsqrt/tools/r63_inv_ghost_early.py\", line 55, in <module>\n    main()\n    ~~~~^^\n  File \"/kaggle/input/datasets/danishlynxthembones/vqcc-thembones-milestone-generators/invsqrt/tools/r63_inv_ghost_early.py\", line 34, in main\n    assert best is not None, \"the run of retires was not found\"\n           ^^^^^^^^^^^^^^^^\nAssertionError: the run of retires was not found\n"
+    },
+    "xpair_c0": {
+      "rc": 0,
+      "tail": "removed 69 X pairs: [(212, 215, 'q1'), (220, 248, 'q19'), (7364, 7411, 'q16'), (8074, 8089, 'q32'), (8264, 8279, 'q13'), (8374, 8389, 'q25'), (8484, 8499, 'q26'), (8594, 8609, 'q30'), (8704, 8719, 'q33'), (8814, 8829, 'q12'), (8924, 8939, 'q11'), (9034, 9049, 'q10')]\n"
+    },
+    "relabel_c0": {
+      "rc": 0,
+      "tail": "/tmp/inv36/c0_xpair.kmx: wires before 37, peak busy 37, labels after 37 (43 s) -> /tmp/inv36/c0_rel.kmx\n"
+    },
+    "early_c1": {
+      "rc": 1,
+      "tail": "\nSTDERR:\nTraceback (most recent call last):\n  File \"/kaggle/input/datasets/danishlynxthembones/vqcc-thembones-milestone-generators/invsqrt/tools/r63_inv_ghost_early.py\", line 55, in <module>\n    main()\n    ~~~~^^\n  File \"/kaggle/input/datasets/danishlynxthembones/vqcc-thembones-milestone-generators/invsqrt/tools/r63_inv_ghost_early.py\", line 34, in main\n    assert best is not None, \"the run of retires was not found\"\n           ^^^^^^^^^^^^^^^^\nAssertionError: the run of retires was not found\n"
+    },
+    "xpair_c1": {
+      "rc": 0,
+      "tail": "removed 69 X pairs: [(212, 215, 'q1'), (220, 248, 'q19'), (7364, 7411, 'q16'), (8074, 8089, 'q32'), (8264, 8279, 'q13'), (8374, 8389, 'q25'), (8484, 8499, 'q26'), (8594, 8609, 'q30'), (8704, 8719, 'q33'), (8814, 8829, 'q12'), (8924, 8939, 'q11'), (9034, 9049, 'q10')]\n"
+    },
+    "relabel_c1": {
+      "rc": 0,
+      "tail": "/tmp/inv36/c1_xpair.kmx: wires before 37, peak busy 37, labels after 37 (43 s) -> /tmp/inv36/c1_rel.kmx\n"
+    },
+    "early_c2": {
+      "rc": 1,
+      "tail": "\nSTDERR:\nTraceback (most recent call last):\n  File \"/kaggle/input/datasets/danishlynxthembones/vqcc-thembones-milestone-generators/invsqrt/tools/r63_inv_ghost_early.py\", line 55, in <module>\n    main()\n    ~~~~^^\n  File \"/kaggle/input/datasets/danishlynxthembones/vqcc-thembones-milestone-generators/invsqrt/tools/r63_inv_ghost_early.py\", line 34, in main\n    assert best is not None, \"the run of retires was not found\"\n           ^^^^^^^^^^^^^^^^\nAssertionError: the run of retires was not found\n"
+    },
+    "xpair_c2": {
+      "rc": 0,
+      "tail": "removed 69 X pairs: [(212, 215, 'q1'), (220, 248, 'q19'), (7364, 7411, 'q16'), (8074, 8089, 'q32'), (8264, 8279, 'q13'), (8374, 8389, 'q25'), (8484, 8499, 'q26'), (8594, 8609, 'q30'), (8704, 8719, 'q33'), (8814, 8829, 'q12'), (8924, 8939, 'q11'), (9034, 9049, 'q10')]\n"
+    },
+    "relabel_c2": {
+      "rc": 0,
+      "tail": "/tmp/inv36/c2_xpair.kmx: wires before 37, peak busy 37, labels after 37 (44 s) -> /tmp/inv36/c2_rel.kmx\n"
+    }
+  },
+  "children": [
+    {
+      "wire": 23,
+      "move_op": [
+        38390,
+        38462
+      ],
+      "qubits": 37,
+      "width_line": [
+        "37",
+        "37",
+        "37"
+      ],
+      "relabel_out": "/tmp/inv36/c0_xpair.kmx: wires before 37, peak busy 37, labels after 37 (43 s) -> /tmp/inv36/c0_rel.kmx\n",
+      "labels_after": 37
+    },
+    {
+      "wire": 27,
+      "move_op": [
+        38392,
+        38509
+      ],
+      "qubits": 37,
+      "width_line": [
+        "37",
+        "37",
+        "37"
+      ],
+      "relabel_out": "/tmp/inv36/c1_xpair.kmx: wires before 37, peak busy 37, labels after 37 (43 s) -> /tmp/inv36/c1_rel.kmx\n",
+      "labels_after": 37
+    },
+    {
+      "wire": 28,
+      "move_op": [
+        38378,
+        38483
+      ],
+      "qubits": 37,
+      "width_line": [
+        "37",
+        "37",
+        "37"
+      ],
+      "relabel_out": "/tmp/inv36/c2_xpair.kmx: wires before 37, peak busy 37, labels after 37 (44 s) -> /tmp/inv36/c2_rel.kmx\n",
+      "labels_after": 37
+    }
+  ],
+  "elapsed_s": 137.6
+}

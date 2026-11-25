@@ -1,0 +1,33 @@
+[{"stream_name":"stdout","time":3.75030013,"data":"[    2.6s] base: 37 qubits, 60789 kmx lines\n"}
+,{"stream_name":"stdout","time":4.6678601,"data":"[    3.6s] peak 40404-40421: live=15 parked=5 alap_ok=3\n"}
+,{"stream_name":"stdout","time":4.66848906,"data":"[    3.6s] peak 40842-40859: live=15 parked=7 alap_ok=4\n"}
+,{"stream_name":"stdout","time":4.669007433,"data":"[    3.6s] peak 41287-41299: live=15 parked=7 alap_ok=2\n"}
+,{"stream_name":"stdout","time":4.669633925,"data":"[    3.6s] peak 41722-41743: live=15 parked=4 alap_ok=0\n"}
+,{"stream_name":"stdout","time":4.669923278,"data":"[    3.6s] peak 41752-41772: live=15 parked=2 alap_ok=0\n"}
+,{"stream_name":"stdout","time":4.670417493,"data":"[    3.6s] peak 42169-42185: live=15 parked=4 alap_ok=2\n"}
+,{"stream_name":"stdout","time":4.670841068,"data":"[    3.6s] peak 42662-42682: live=15 parked=5 alap_ok=5\n"}
+,{"stream_name":"stdout","time":4.6713589859999995,"data":"[    3.6s] peak 51433-51450: live=15 parked=2 alap_ok=0\n"}
+,{"stream_name":"stdout","time":4.671844019,"data":"[    3.6s] peak 51458-51475: live=15 parked=2 alap_ok=0\n"}
+,{"stream_name":"stdout","time":4.67224838,"data":"[    3.6s] peak 51950-51961: live=15 parked=5 alap_ok=3\n"}
+,{"stream_name":"stdout","time":4.672535471,"data":"[    3.6s] peak 51969-51980: live=15 parked=4 alap_ok=2\n"}
+,{"stream_name":"stdout","time":4.673647044,"data":"[    3.6s] ALAP-movable parked wires: {23: [{'create_op': 38390, 'to_op': 38462, 'peaks': [[40404, 40421]]}, {'create_op': 40466, 'to_op': 40570, 'peaks': [[42662, 42682]]}, {'create_op': 47838, 'to_op': 47933, 'peaks': [[51950, 51961]]}, {'create_op': 47838, 'to_op': 47933, 'peaks': [[51969, 51980]]}], 27: [{'create_op': 38392, 'to_op': 38509, 'peaks': [[40404, 40421]]}, {'create_op': 38775, 'to_op': 38891, 'peaks': [[40842, 40859]]}], 28: [{'create_op': 38378, 'to_op': 38483, 'peaks': [[40404, 40421]]}, {'create_op': 38779, 'to_op': 38813, 'peaks': [[40842, 40859]]}], 22: [{'create_op': 38794, 'to_op': 38810, 'peaks': [[40842, 40859]]}, {'create_op': 39204, 'to_op': 39216, 'peaks': [[41287, 41299]]}, {'create_op': 40019, 'to_op': 40034, 'peaks': [[42169, 42185]]}, {'create_op': 40467, 'to_op': 40611, 'peaks': [[42662, 42682]]}], 30: [{'create_op': 38778, 'to_op': 38893, 'peaks': [[40842, 40859]]}], 31: [{'create_op': 39183, 'to_op': 39273, 'peaks': [[41287, 41299]]}], 25: [{'create_op': 39997, 'to_op': 40104, 'peaks': [[42169, 42185]]}, {'create_op': 40464, 'to_op': 40495, 'peaks': [[42662, 42682]]}], 24: [{'create_op': 40475, 'to_op': 40494, 'peaks': [[42662, 42682]]}, {'create_op': 47837, 'to_op': 47848, 'peaks': [[51950, 51961]]}]}\n"}
+,{"stream_name":"stdout","time":5.015214181,"data":"[    3.9s] [early_c0] rc=1 0.3s\n"}
+,{"stream_name":"stdout","time":5.329403067,"data":"[    4.2s] [xpair_c0] rc=0 0.3s\n"}
+,{"stream_name":"stdout","time":49.23794439,"data":"[   48.1s] [relabel_c0] rc=0 43.9s\n"}
+,{"stream_name":"stdout","time":49.240120635,"data":"[   48.1s] child0 wire q23: ('37', '37', '37')\n"}
+,{"stream_name":"stdout","time":49.50729631,"data":"[   48.4s] [early_c1] rc=1 0.2s\n"}
+,{"stream_name":"stdout","time":49.748088702,"data":"[   48.6s] [xpair_c1] rc=0 0.2s\n"}
+,{"stream_name":"stdout","time":93.450859393,"data":"[   92.3s] [relabel_c1] rc=0 43.7s\n"}
+,{"stream_name":"stdout","time":93.452831181,"data":"[   92.3s] child1 wire q27: ('37', '37', '37')\n"}
+,{"stream_name":"stdout","time":93.724721919,"data":"[   92.6s] [early_c2] rc=1 0.2s\n"}
+,{"stream_name":"stdout","time":93.976599778,"data":"[   92.9s] [xpair_c2] rc=0 0.3s\n"}
+,{"stream_name":"stdout","time":138.738009313,"data":"[  137.6s] [relabel_c2] rc=0 44.8s\n"}
+,{"stream_name":"stdout","time":138.740137446,"data":"[  137.6s] child2 wire q28: ('37', '37', '37')\n"}
+,{"stream_name":"stdout","time":138.741025914,"data":"[  137.6s] ALL DONE\n"}
+,{"stream_name":"stderr","time":142.167243252,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":142.167283827,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":142.548766087,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":142.548805394,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":144.515528191,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":145.905137815,"data":"[NbConvertApp] Writing 348953 bytes to __results__.html\n"}
+]
