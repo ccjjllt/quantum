@@ -1,0 +1,155 @@
+{
+  "steps": {
+    "genpatch": {
+      "rc": 0,
+      "time_s": 0.1,
+      "tail": "patched /tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1c.py\n"
+    },
+    "emit_ctl39_ep3": {
+      "rc": 0,
+      "time_s": 12.0,
+      "tail": "fx xc applied: XC='DIV1' XT='MAIN' XTK=''\nm3: merged blocks [27][28, 29, 30] (n 11): forward 44.0 -> 42.0, 3 carries renamed, peak carries 4 + held\nm3: merged blocks [27][28, 29, 30] (n 11): forward 44.0 -> 42.0, 3 carries renamed, peak carries 4 + held\nR55 net: pairs 59, cap 3, model cost 99, held 19\nemit /tmp/tbhome/probe/ctl39_ep3: sha d22882ad6cfd2bc6958c toffolis_exp 1403.50 static 1502 wires 40 peak 40 kmb qubits 40; w24 log [{'w22_lend': 28, 'dlow': 32, 'ands': 6}, {'w22_lend': 28, 'dlow': 32, 'ands': 6}]\n\nSTDERR:\nFC17 r24 undo: cap 39 live 37 C 2\nFC17 skipE row 24: undo kind mixed k=1 C 2 xccz 8\nFC17 r24 undo: cap 39 live 37 C 2\nFC17 skipE row 24: undo kind mixed k=1 C 2 xccz 8\n"
+    },
+    "early_ctl39_ep3": {
+      "rc": 0,
+      "time_s": 0.2,
+      "tail": "HMR q18: moved back over 10 ops; now right after: CX q18 q21\nHMR q19: moved back over 9 ops; now right after: CX q19 q21\nHMR q20: moved back over 3 ops; now right after: CCX q20 q36 q37\nHMR q21: moved back over 5 ops; now right after: CX q21 q37\n"
+    },
+    "xpair_ctl39_ep3": {
+      "rc": 0,
+      "time_s": 0.2,
+      "tail": "removed 666 X pairs: [(595, 598, 'q20'), (594, 599, 'q21'), (614, 615, 'q18'), (756, 787, 'q21'), (860, 896, 'q20'), (861, 897, 'q21'), (985, 1026, 'q19'), (986, 1027, 'q20'), (987, 1028, 'q21'), (1131, 1177, 'q18'), (1132, 1178, 'q19'), (1133, 1179, 'q20')]\n"
+    },
+    "relabel_ctl39_ep3": {
+      "rc": 0,
+      "time_s": 24.1,
+      "tail": "/tmp/tbhome/probe/ctl39_ep3/xpair.kmx: wires before 40, peak busy 39, labels after 39 (24 s) -> /tmp/tbhome/probe/ctl39_ep3/relabelled.kmx\n"
+    },
+    "emit_c37_ep4": {
+      "rc": 1,
+      "time_s": 4.1,
+      "tail": "fx xc applied: XC='DIV1' XT='MAIN' XTK=''\nm3: merged blocks [32][33, 34, 35] (n 11): forward 44.0 -> 42.0, 3 carries renamed, peak carries 4 + held\nm3: merged blocks [32][33, 34, 35] (n 11): forward 44.0 -> 42.0, 3 carries renamed, peak carries 4 + held\nR55 net: pairs 59, cap 1, model cost 119, held -1\n\nSTDERR:\nCUB budget 2 live 37 cap 37\nCUB budget 2 live 36 cap 37\nCUB budget 2 live 36 cap 37\nFC17 r24 undo: cap 37 live 37 C 2\nFC17 skipE row 24: undo kind mixed k=1 C 2 xccz 8\nCUB budget 2 live 37 cap 37\nCUB budget 2 live 36 cap 37\nCUB budget 2 live 36 cap 37\nFC17 r24 undo: cap 37 live 37 C 2\nFC17 skipE row 24: undo kind mixed k=1 C 2 xccz 8\nTraceback (most recent call last):\n  File \"/tmp/tbhome/Quantum/tools/r64_inv_stack_xcrun.py\", line 45, in <module>\n    R.main()\n    ~~~~~~^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fw_fcpolrun.py\", line 112, in main\n    c, regs = F8.build_full(cfg, [int(t) for t in a[\"ang\"]], [int(t) for t in a[\"feat\"]])\n              ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fk_w24ret.py\", line 405, in build_full\n    c, regs = ob(cfg, ang, feat)\n              ~~^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1880, in build_full\n    info = st_end_f1(c, regs[\"word\"], regs[\"F\"], ang, feat, cfg)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_w26.py\", line 87, in st_end_f1\n    return EPN.emit_ring(c, word, F, net, ang, feat, cap, const_token=ci, const_one=True,\n           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                         retire=retire, **extra)\n                         ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fk_epN.py\", line 315, in emit_ring\n    feat_fn(ep, p, w[x], wrap_ang)\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fk_epN.py\", line 118, in feature\n    q = ep.lanes.get()\n  File \"/tmp/tbhome/Quantum/tools/invsqrt_fk_epkit.py\", line 92, in get\n    assert self.used <= self.cap, (\"endpoint lanes\", self.used, self.cap)\n           ^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('endpoint lanes', 2, 1)\n"
+    },
+    "emit_c37_ep5": {
+      "rc": 1,
+      "time_s": 4.0,
+      "tail": "fx xc applied: XC='DIV1' XT='MAIN' XTK=''\nm3: merged blocks [32][33, 34, 35] (n 11): forward 44.0 -> 42.0, 3 carries renamed, peak carries 4 + held\nm3: merged blocks [32][33, 34, 35] (n 11): forward 44.0 -> 42.0, 3 carries renamed, peak carries 4 + held\nR55 net: pairs 59, cap 1, model cost 119, held -1\n\nSTDERR:\nFC17 r24 undo: cap 37 live 37 C 2\nFC17 skipE row 24: undo kind mixed k=1 C 2 xccz 8\nFC17 r24 undo: cap 37 live 37 C 2\nFC17 skipE row 24: undo kind mixed k=1 C 2 xccz 8\nTraceback (most recent call last):\n  File \"/tmp/tbhome/Quantum/tools/r64_inv_stack_xcrun.py\", line 45, in <module>\n    R.main()\n    ~~~~~~^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fw_fcpolrun.py\", line 112, in main\n    c, regs = F8.build_full(cfg, [int(t) for t in a[\"ang\"]], [int(t) for t in a[\"feat\"]])\n              ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fk_w24ret.py\", line 405, in build_full\n    c, regs = ob(cfg, ang, feat)\n              ~~^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1880, in build_full\n    info = st_end_f1(c, regs[\"word\"], regs[\"F\"], ang, feat, cfg)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_w26.py\", line 87, in st_end_f1\n    return EPN.emit_ring(c, word, F, net, ang, feat, cap, const_token=ci, const_one=True,\n           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                         retire=retire, **extra)\n                         ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fk_epN.py\", line 315, in emit_ring\n    feat_fn(ep, p, w[x], wrap_ang)\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fk_epN.py\", line 118, in feature\n    q = ep.lanes.get()\n  File \"/tmp/tbhome/Quantum/tools/invsqrt_fk_epkit.py\", line 92, in get\n    assert self.used <= self.cap, (\"endpoint lanes\", self.used, self.cap)\n           ^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('endpoint lanes', 2, 1)\n"
+    },
+    "emit_c36_ep4_mt3": {
+      "rc": 1,
+      "time_s": 6.7,
+      "tail": "fx xc applied: XC='DIV1' XT='MAIN' XTK=''\nm3: merged blocks [34][35, 36, 37] (n 11): forward 44.0 -> 42.0, 3 carries renamed, peak carries 4 + held\nm3: merged blocks [34][35, 36, 37] (n 11): forward 44.0 -> 42.0, 3 carries renamed, peak carries 4 + held\nR55 net: pairs 59, cap 0, model cost 119, held -1\n\nSTDERR:\nFC17 r24 undo: cap 36 live 37 C 3\nFC17 skipE row 24: undo kind game C 3 xccz 2\nFC17 r24 undo: cap 36 live 37 C 3\nFC17 skipE row 24: undo kind game C 3 xccz 2\nTraceback (most recent call last):\n  File \"/tmp/tbhome/Quantum/tools/r64_inv_stack_xcrun.py\", line 45, in <module>\n    R.main()\n    ~~~~~~^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fw_fcpolrun.py\", line 112, in main\n    c, regs = F8.build_full(cfg, [int(t) for t in a[\"ang\"]], [int(t) for t in a[\"feat\"]])\n              ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fk_w24ret.py\", line 405, in build_full\n    c, regs = ob(cfg, ang, feat)\n              ~~^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1880, in build_full\n    info = st_end_f1(c, regs[\"word\"], regs[\"F\"], ang, feat, cfg)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_w26.py\", line 87, in st_end_f1\n    return EPN.emit_ring(c, word, F, net, ang, feat, cap, const_token=ci, const_one=True,\n           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                         retire=retire, **extra)\n                         ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fk_epN.py\", line 302, in emit_ring\n    pw = ep.lanes.get()\n  File \"/tmp/tbhome/Quantum/tools/invsqrt_fk_epkit.py\", line 92, in get\n    assert self.used <= self.cap, (\"endpoint lanes\", self.used, self.cap)\n           ^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('endpoint lanes', 1, 0)\n"
+    },
+    "emit_c36_ep5_mt3": {
+      "rc": 1,
+      "time_s": 6.8,
+      "tail": "fx xc applied: XC='DIV1' XT='MAIN' XTK=''\nm3: merged blocks [34][35, 36, 37] (n 11): forward 44.0 -> 42.0, 3 carries renamed, peak carries 4 + held\nm3: merged blocks [34][35, 36, 37] (n 11): forward 44.0 -> 42.0, 3 carries renamed, peak carries 4 + held\nR55 net: pairs 59, cap 0, model cost 119, held -1\n\nSTDERR:\nFC17 r24 undo: cap 36 live 37 C 3\nFC17 skipE row 24: undo kind game C 3 xccz 2\nFC17 r24 undo: cap 36 live 37 C 3\nFC17 skipE row 24: undo kind game C 3 xccz 2\nTraceback (most recent call last):\n  File \"/tmp/tbhome/Quantum/tools/r64_inv_stack_xcrun.py\", line 45, in <module>\n    R.main()\n    ~~~~~~^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fw_fcpolrun.py\", line 112, in main\n    c, regs = F8.build_full(cfg, [int(t) for t in a[\"ang\"]], [int(t) for t in a[\"feat\"]])\n              ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fk_w24ret.py\", line 405, in build_full\n    c, regs = ob(cfg, ang, feat)\n              ~~^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1880, in build_full\n    info = st_end_f1(c, regs[\"word\"], regs[\"F\"], ang, feat, cfg)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_w26.py\", line 87, in st_end_f1\n    return EPN.emit_ring(c, word, F, net, ang, feat, cap, const_token=ci, const_one=True,\n           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                         retire=retire, **extra)\n                         ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fk_epN.py\", line 302, in emit_ring\n    pw = ep.lanes.get()\n  File \"/tmp/tbhome/Quantum/tools/invsqrt_fk_epkit.py\", line 92, in get\n    assert self.used <= self.cap, (\"endpoint lanes\", self.used, self.cap)\n           ^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('endpoint lanes', 1, 0)\n"
+    }
+  },
+  "patched": {
+    "invsqrt_fc16_r24n.py": 4,
+    "invsqrt_fc17_skipe.py": 3,
+    "invsqrt_fc2_k4fuse.py": 5,
+    "invsqrt_fc2_patch_h1b.py": 1,
+    "invsqrt_fc2_patch_h1c.py": 9,
+    "invsqrt_fc_narrow.py": 1,
+    "invsqrt_fk_w24ret.py": 4,
+    "invsqrt_fw_c1add.py": 1,
+    "invsqrt_fw_chiprog.py": 4
+  },
+  "probes": {
+    "ctl39_ep3": {
+      "cap": 39,
+      "MT_MIN": "1",
+      "_fc16r23n": 39,
+      "ep_cap": 3,
+      "nocap": true,
+      "emit_rc": 0,
+      "emit_s": 12.0,
+      "emit_line": "emit /tmp/tbhome/probe/ctl39_ep3: sha d22882ad6cfd2bc6958c toffolis_exp 1403.50 static 1502 wires 40 peak 40 kmb qubits 40; w24 log [{'w22_lend': 28, 'dlow': 32, 'ands': 6}, {'w22_lend': 28, 'dlow': 32, 'ands': 6}]",
+      "toffolis_exp": 1403.5,
+      "static": 1502,
+      "wires_emit": 40,
+      "peak_emit": 40,
+      "relabel_line": "/tmp/tbhome/probe/ctl39_ep3/xpair.kmx: wires before 40, peak busy 39, labels after 39 (24 s) -> /tmp/tbhome/probe/ctl39_ep3/relabelled.kmx",
+      "wires_before": 40,
+      "peak_busy": 39,
+      "labels_after": 39,
+      "ok": true,
+      "wall_s": 36.5
+    },
+    "c37_ep4": {
+      "cap": 37,
+      "MT_MIN": "2",
+      "_fc16r23n": 37,
+      "ep_cap": 4,
+      "nocap": true,
+      "emit_rc": 1,
+      "emit_s": 4.1,
+      "emit_line": "",
+      "trace_n": 6,
+      "trace_min": 2,
+      "trace_tight": [],
+      "ok": false,
+      "error": [
+        "  File \"/tmp/tbhome/Quantum/tools/invsqrt_fk_epkit.py\", line 92, in get",
+        "    assert self.used <= self.cap, (\"endpoint lanes\", self.used, self.cap)",
+        "           ^^^^^^^^^^^^^^^^^^^^^",
+        "AssertionError: ('endpoint lanes', 2, 1)"
+      ]
+    },
+    "c37_ep5": {
+      "cap": 37,
+      "MT_MIN": "2",
+      "_fc16r23n": 37,
+      "ep_cap": 5,
+      "nocap": true,
+      "emit_rc": 1,
+      "emit_s": 4.0,
+      "emit_line": "",
+      "ok": false,
+      "error": [
+        "  File \"/tmp/tbhome/Quantum/tools/invsqrt_fk_epkit.py\", line 92, in get",
+        "    assert self.used <= self.cap, (\"endpoint lanes\", self.used, self.cap)",
+        "           ^^^^^^^^^^^^^^^^^^^^^",
+        "AssertionError: ('endpoint lanes', 2, 1)"
+      ]
+    },
+    "c36_ep4_mt3": {
+      "cap": 36,
+      "MT_MIN": "3",
+      "_fc16r23n": 36,
+      "ep_cap": 4,
+      "nocap": true,
+      "emit_rc": 1,
+      "emit_s": 6.7,
+      "emit_line": "",
+      "ok": false,
+      "error": [
+        "  File \"/tmp/tbhome/Quantum/tools/invsqrt_fk_epkit.py\", line 92, in get",
+        "    assert self.used <= self.cap, (\"endpoint lanes\", self.used, self.cap)",
+        "           ^^^^^^^^^^^^^^^^^^^^^",
+        "AssertionError: ('endpoint lanes', 1, 0)"
+      ]
+    },
+    "c36_ep5_mt3": {
+      "cap": 36,
+      "MT_MIN": "3",
+      "_fc16r23n": 36,
+      "ep_cap": 5,
+      "nocap": true,
+      "emit_rc": 1,
+      "emit_s": 6.8,
+      "emit_line": "",
+      "ok": false,
+      "error": [
+        "  File \"/tmp/tbhome/Quantum/tools/invsqrt_fk_epkit.py\", line 92, in get",
+        "    assert self.used <= self.cap, (\"endpoint lanes\", self.used, self.cap)",
+        "           ^^^^^^^^^^^^^^^^^^^^^",
+        "AssertionError: ('endpoint lanes', 1, 0)"
+      ]
+    }
+  },
+  "best": null,
+  "elapsed_s": 70.9
+}

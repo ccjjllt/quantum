@@ -1,0 +1,25 @@
+[{"stream_name":"stdout","time":13.877262236,"data":"[   12.8s] [genpatch] rc=0 0.1s\n"}
+,{"stream_name":"stdout","time":13.914330137,"data":"[   12.8s] cfg ready, cap 39 _fc16r23n 39\n"}
+,{"stream_name":"stdout","time":13.968442314,"data":"[   12.8s] patched: {'invsqrt_fc16_r24n.py': 4, 'invsqrt_fc17_skipe.py': 3, 'invsqrt_fc2_k4fuse.py': 5, 'invsqrt_fc2_patch_h1b.py': 1, 'invsqrt_fc2_patch_h1c.py': 9, 'invsqrt_fc_narrow.py': 1, 'invsqrt_fk_w24ret.py': 4, 'invsqrt_fw_c1add.py': 1, 'invsqrt_fw_chiprog.py': 4}\n"}
+,{"stream_name":"stdout","time":25.943800912,"data":"[   24.8s] [emit_ctl39_ep3] rc=0 12.0s\n"}
+,{"stream_name":"stdout","time":26.130475791,"data":"[   25.0s] [early_ctl39_ep3] rc=0 0.2s\n"}
+,{"stream_name":"stdout","time":26.323738347,"data":"[   25.2s] [xpair_ctl39_ep3] rc=0 0.2s\n"}
+,{"stream_name":"stdout","time":50.445364924,"data":"[   49.3s] [relabel_ctl39_ep3] rc=0 24.1s\n"}
+,{"stream_name":"stdout","time":50.446825307,"data":"[   49.3s] probe ctl39_ep3: /tmp/tbhome/probe/ctl39_ep3/xpair.kmx: wires before 40, peak busy 39, labels after 39 (24 s) -\u003e /tmp/tbhome/probe/ctl39_ep3/relabelled.kmx toff=1403.5\n"}
+,{"stream_name":"stdout","time":54.524595477,"data":"[   53.4s] [emit_c37_ep4] rc=1 4.1s\n"}
+,{"stream_name":"stdout","time":54.525492269,"data":"[   53.4s] probe c37_ep4: EMIT FAILED ['  File \"/tmp/tbhome/Quantum/tools/invsqrt_fk_epkit.py\", line 92, in get', '    assert self.used \u003c= self.cap, (\"endpoint lanes\", self.used, self.cap)', '           ^^^^^^^^^^^^^^^^^^^^^', \"AssertionError: ('endpoint lanes', 2, 1)\"]\n"}
+,{"stream_name":"stdout","time":58.489950063,"data":"[   57.4s] [emit_c37_ep5] rc=1 4.0s\n"}
+,{"stream_name":"stdout","time":58.490829189,"data":"[   57.4s] probe c37_ep5: EMIT FAILED ['  File \"/tmp/tbhome/Quantum/tools/invsqrt_fk_epkit.py\", line 92, in get', '    assert self.used \u003c= self.cap, (\"endpoint lanes\", self.used, self.cap)', '           ^^^^^^^^^^^^^^^^^^^^^', \"AssertionError: ('endpoint lanes', 2, 1)\"]\n"}
+,{"stream_name":"stdout","time":65.203121698,"data":"[   64.1s] [emit_c36_ep4_mt3] rc=1 6.7s\n"}
+,{"stream_name":"stdout","time":65.20401455,"data":"[   64.1s] probe c36_ep4_mt3: EMIT FAILED ['  File \"/tmp/tbhome/Quantum/tools/invsqrt_fk_epkit.py\", line 92, in get', '    assert self.used \u003c= self.cap, (\"endpoint lanes\", self.used, self.cap)', '           ^^^^^^^^^^^^^^^^^^^^^', \"AssertionError: ('endpoint lanes', 1, 0)\"]\n"}
+,{"stream_name":"stdout","time":72.030008726,"data":"[   70.9s] [emit_c36_ep5_mt3] rc=1 6.8s\n"}
+,{"stream_name":"stdout","time":72.030896414,"data":"[   70.9s] probe c36_ep5_mt3: EMIT FAILED ['  File \"/tmp/tbhome/Quantum/tools/invsqrt_fk_epkit.py\", line 92, in get', '    assert self.used \u003c= self.cap, (\"endpoint lanes\", self.used, self.cap)', '           ^^^^^^^^^^^^^^^^^^^^^', \"AssertionError: ('endpoint lanes', 1, 0)\"]\n"}
+,{"stream_name":"stdout","time":72.031433662,"data":"[   70.9s] best: None\n"}
+,{"stream_name":"stdout","time":72.031811637,"data":"[   70.9s] ALL DONE\n"}
+,{"stream_name":"stderr","time":74.94384318,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":74.943877736,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":75.302987356,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":75.30306382,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":76.445964583,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":77.89005898,"data":"[NbConvertApp] Writing 356086 bytes to __results__.html\n"}
+]

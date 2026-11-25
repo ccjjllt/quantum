@@ -5,6 +5,8 @@ Kernels (private CPU script kernels):
   budget floor + 8-variant (cap, MT) sweep.
 * `qingyu1232/qcc-invsqrt-multitemp-grid-20261125` v1 — COMPLETE 86 s: every
   `cap - live` budget floored, the three `live <= cap` asserts made optional, 10-variant grid.
+* `qingyu1232/qcc-invsqrt-multitemp-ep-20261125` v1 — COMPLETE 71 s: `ep_cap`
+  4/5 at cap 37 and 36 (endpoint-lane follow-up).
 Code: `patch_and_sweep.py`, `patch_and_grid.py` (the kernel `main.py`s).
 
 ## 0. Why do this, and the exact budget
@@ -86,18 +88,30 @@ no gate-level squeeze covers that plateau (39->38 "NO CHILD"). So cap 37/36 is
 reachable only by re-engineering (1) and (4) — not by any (MT_MIN, cap, cfg)
 combination.
 
-## 4. Next step (precisely specified, ~2 min)
+## 3b. `ep_cap` follow-up: the lane budget is the spare-wire count (inert knob)
 
-With the exp-2 patch set, **cap=37 + `ep_cap=4`** is the next single knob: it
-gives `Lanes` cap 2 instead of 1, so the END stage can hold its 2 lanes. If the
-emit then completes, measure the busy width after xpair+relabel:
-* busy 37 and `toffolis_exp` <= ~1,631 -> run the tail (P1 + post-chain + R91
-  ~9 min) and the official 1-pass (~2.5 min); a candidate at 37 wires and
-  C <= 1,646.6 beats 60,927 and earns the 2-salt 200M run;
-* busy 38 -> needs C <= 1,603.3 (the current plan is 1,617.3, so it must also
-  get 14 C cheaper; not expected);
-* any further assert -> record it; the chain has two more known stops
-  (`fc_s8m3` merge, R55 `held -1`).
+`multitemp-ep` v1 swept `ep_cap` in {3,4,5} at cap 37 and 36 with the exp-2
+patches. All four non-control variants still die at
+`('endpoint lanes', 2, 1)` (cap 37) / `('endpoint lanes', 1, 0)` (cap 36) — the
+same numbers as with `ep_cap=3`, so `ep_cap` is inert here. Reading
+`src_dq18c/invsqrt_fc2_patch_w26.py:58-60`: with `ep_auto=1`,
+`cap = min(ep_max=9, c.cap - c.live)` (+ `len(retire)`), i.e. **the END lane
+budget *is* the spare-wire count at that point**. At cap 39 that is 1 and the
+stage fits in 1 lane; a narrower plan removes exactly the wire the stage needs
+for its second lane. This is mechanism (4) from the list, stated exactly: the
+END stage's budget is not a configurable cap, it is the slack we are trying to
+remove.
+
+## 4. Next step
+
+No knob remains. The chain of hard-wired 39-wire assumptions is now enumerated
+(1)-(5) in §3, and each is a *different* mechanism; a 37-wire plan needs all of
+them re-engineered, starting with the row-23/24 block (which alone reaches 39
+live at `cap 38`) and the END lane (`feature` allocates a lane per active
+feature; it needs 2 at cap 37 and can only get 1). Both are days of work, and
+the payoff is bounded: 37 wires wins only if C stays under 1,646.6 (+29.4);
+38 wires needs C under 1,603.3 (the current plan is 1,617.3, so 38 wires also
+needs 14.3 C cheaper), and 36 wires allows +75.1.
 
 ## 5. Verification level
 
