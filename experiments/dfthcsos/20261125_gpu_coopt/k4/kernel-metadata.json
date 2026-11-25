@@ -1,0 +1,15 @@
+{
+  "id": "qingyu1232/qcc-chem-coopt-tier-20261125",
+  "title": "QCC Chem Coopt Tier 20261125",
+  "code_file": "main.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "competition_sources": ["google-verifiable-quantum-circuit-compilation"],
+  "kernel_sources": ["aslan007x/qcc-v4-portfolio"],
+  "dataset_sources": ["sohier/verifiable-circuit-compilation-starter-kit",
+                      "leotang09/vqcc-t7421-eligible-generators"]
+}
