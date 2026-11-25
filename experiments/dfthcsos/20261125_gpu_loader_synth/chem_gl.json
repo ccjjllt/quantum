@@ -1,0 +1,19 @@
+{
+  "part_b": {
+    "0": {"base_mass": 35586, "outmix_mass": 28996, "gl_mass": 28866, "reduction_pct": 18.88},
+    "1": {"base_mass": 35806, "outmix_mass": 29152, "gl_mass": 29152, "reduction_pct": 18.58},
+    "2": {"base_mass": 31680, "outmix_mass": 24768, "gl_mass": 24512, "reduction_pct": 22.63},
+    "5": {"base_mass": 35648, "outmix_mass": 29160, "gl_mass": 29100, "reduction_pct": 18.37},
+    "7": {"base_mass": 35880, "outmix_mass": 29104, "gl_mass": 29104, "reduction_pct": 18.89},
+    "11": {"base_mass": 35796, "outmix_mass": 29064, "gl_mass": 28951, "reduction_pct": 19.12}
+  },
+  "rank30_basis": {
+    "0": {"rank": 35, "mass": 35586, "mass_mixed": 28996, "new_reduction_pct": 18.52},
+    "1": {"rank": 30, "mass": 30692, "mass_mixed": 29152, "new_reduction_pct": 5.02},
+    "2": {"rank": 30, "mass": 26598, "mass_mixed": 24768, "new_reduction_pct": 6.88},
+    "5": {"rank": 30, "mass": 30554, "mass_mixed": 29160, "new_reduction_pct": 4.56},
+    "7": {"rank": 30, "mass": 30724, "mass_mixed": 29104, "new_reduction_pct": 5.27},
+    "11": {"rank": 30, "mass": 30706, "mass_mixed": 29064, "new_reduction_pct": 5.35}
+  },
+  "note": "masses are TRUE ANF monomial counts (standard Mobius set^=clear). The prior audit's 87.4 monomials/CCX used the non-ANF transform clear^=set; see README 3."
+}
