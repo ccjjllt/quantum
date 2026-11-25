@@ -1,0 +1,47 @@
+{
+ "0": {
+  "T": 245,
+  "dimU": 35,
+  "live_caches": 0,
+  "all_caches": 147,
+  "products": 98,
+  "covered": false,
+  "essential": 98,
+  "cache_reducers": 5,
+  "best_dim": 34,
+  "examples": [
+   [
+    "low",
+    34
+   ],
+   [
+    "low",
+    34
+   ],
+   [
+    "low",
+    34
+   ],
+   [
+    "low",
+    34
+   ],
+   [
+    "low",
+    34
+   ]
+  ]
+ },
+ "1": {
+  "T": 240,
+  "dimU": 30,
+  "live_caches": 81,
+  "all_caches": 144,
+  "products": 96,
+  "covered": false,
+  "essential": 96,
+  "cache_reducers": 0,
+  "best_dim": 30,
+  "examples": []
+ }
+}
