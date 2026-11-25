@@ -1,0 +1,16 @@
+{
+ "shots": 256,
+ "seed": 5906470,
+ "tags": [
+  "@enter:finish",
+  "@enter:scan",
+  "@enter:unfinish",
+  "@enter:unouter"
+ ],
+ "lines": {
+  "@enter:finish": 73594579,
+  "@enter:scan": 74014236,
+  "@enter:unfinish": 79480528,
+  "@enter:unouter": 80155606
+ }
+}
