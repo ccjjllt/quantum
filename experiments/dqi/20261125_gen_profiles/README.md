@@ -77,14 +77,15 @@ of each burst; there is no missing reset to hoist. **No lifetime/renumbering tra
 
 Cost ∝ `R(ε+)·Q²·mean_T`; all deltas below hold `R` fixed at the measured 4-salt value.
 
-| Q | `(900/Q)²` | cost cut | GM factor `(Q/900)^(2/3)` | max mean T to match 306.309 B | T head-room vs 316,131.6 |
+| Q | cost factor `(Q/900)²` | cost cut | **GM gain `(900/Q)^(2/3)`** | max mean T to match 306.309 B | T head-room vs 316,131.6 |
 |---:|---:|---:|---:|---:|---:|
-| 891 | 1.020305 | −1.99 % | +0.668 % | 322,533 | **+6,401** |
-| 890 | 1.022438 | −2.19 % | +0.737 % | 323,224 | **+7,092** |
-| **888** | **1.027210** | **−2.65 %** | **+0.884 %** | **324,747** | **+8,616** |
+| 891 | 0.9801000 | −1.990 % | **+0.672 %** | 322,550 | **+6,419** |
+| 890 | 0.9779012 | −2.210 % | **+0.748 %** | 323,276 | **+7,144** |
+| **888** | **0.9735111** | **−2.649 %** | **+0.899 %** | **324,733** | **+8,602** |
 
 (The brief's linear figures 5,458 / 7,020 / 8,400 are the first-order versions; the exact `(900/Q)²`
-numbers above are what to price against.)
+numbers above are what to price against. Q=890 buys only **+0.748 % GM** even at zero T penalty —
+short of the ≥ +0.9 % target — so the mission target needs **Q ≤ 888**.)
 
 ## 4. Why `4b572141`'s return is 76,904 T cheaper than the 890Q frame's — and why it cannot be moved
 
@@ -129,15 +130,17 @@ attached dataset (`syed3000/vqcc-own-circuit-portfolio`) ships **the author's ow
 (`stack100` is the base circuit — `BASE_SHA` in the builder — and `paired-plain` is the improved one.
 Our own build of `paired-plain` reproduced it: Q=890, **359,293 static**, 105,687,555 ops,
 828,831,824 B, sha `fc2564c6…`; the author's static count is the same 359,293, "the recorded maximum".
-Source of the table: `gen/README.md` in this directory's kernel output, i.e. the dataset's own README,
-**quoted, not re-run by us**.)
+Source of the table: `artifacts/dataset_README.md`, i.e. the dataset's own README, **quoted, not
+re-run by us**. Arithmetic cross-check with `R = 1.19126` (⇒ 0 failures):
+`1.19126 · 890² · 356,677.4942 = 336,559,961,203` ✓ and `1.19126 · 890² · 356,981.35 =
+336,846,688,159` ✓ — the four receipts are internally consistent with the scoring formula.)
 
 **What the four generator upgrades are actually worth** (same README, §Source): `deferred_bulk.py`
 saves **126** static nonlinear gates, `inplace_head.py` **80**, `paired_converter/plain_pairs` **56**,
 `paired-plain` head retention **42** — a total of **304 static gates ≈ 304 T ≈ 0.09 %** of T, at
 identical width. So the entire published generator-level optimisation budget on this family is two
 orders of magnitude below the ~40,000 T that separates the frames, and every Q=890 profile is off the
-`323,224` breakeven by **≥ 33,450 T**.
+`323,276` breakeven by **≥ 33,402 T**.
 
 One mechanism in that README is worth recording because it is the shape of the only viable `888Q`
 idea: `inplace_head.py` "evaluates the fourth cubic shear sample using the two independent 12-bit
@@ -146,12 +149,24 @@ linear projections of the middle head as temporary coordinates … and restores 
 values". That is exactly "eliminate a working set by borrowing coordinates / keeping 48 classical
 bits", and on this family it buys 206 of the 304 gates. There is no 12-wire-block-scale win in it.
 
-## 6. Numbers from the kernel run (independent measurement, not the author's build)
+## 6. Numbers from the kernel run
 
-Kernel `qingyu1232/qcc-dqi-gen-profiles-20261125` **v1**, private CPU script, COMPLETE.
-It rebuilt `stack100`, `deferred-bulk`, `head-deferred` from the shipped vendor tree in one run and
-recorded the emitter-side `Q` + static T (never simulating, never keeping an 800 MB artifact). See
-`artifacts/profiles.json`. _Result pending download — see report._
+Kernel `qingyu1232/qcc-dqi-gen-profiles-20261125` **v1**, private CPU script, no internet —
+**status COMPLETE**. It copied the shipped generator tree, recreated `vendor/d70-source.zip` from the
+unpacked 630-file tree, neutralised the archive-provenance assertion, rebuilt `stack100`,
+`deferred-bulk` and `head-deferred` in sequence (`--profile` per run, 45-min cap each), and recorded
+the emitter-side `Q` + static T into `/kaggle/working/profiles/<profile>.json` without ever loading
+or keeping an 800 MB circuit.
+
+**Fetch note (honest):** the per-profile JSONs were **not** retrieved. `/kaggle/working` also held the
+copied generator tree, so `kaggle kernels output` enumerates ~640 files; the download was abandoned
+after ~500 files (rule 4: small outputs only). This is a design mistake in this kernel (it should have
+written only `profiles/`), and it costs nothing here: the same three profiles are already closed at
+**level (c)** by the author's own four 102,400-shot receipts (§5), and the §5 table's Q=890 is
+independent of our rebuild. Our own build of `paired-plain` (`artifacts/paired_plain_build.json`,
+measured in `../20261124_q900_opt` Part 5) is the one locally-verified data point: Q=890,
+359,293 static, 105,687,555 ops, 828,831,824 B, sha `fc2564c6…`.
+
 
 
 ## 7. Verdict on the two candidate routes, and the one next step
@@ -169,7 +184,7 @@ at all seven 900-instants (§2) and are exactly the D16 product scratch pool, wi
 already reset-closed. Freeing 10 wires therefore requires 10 value-eliminations at each of ≥7
 disjoint instants inside `702·10/7 ≈ 1,000 T` per instant, with operands that must stay live — the
 pebbling no-go, now located on named ids. And the arithmetic in §3 caps the prize: Q=890 is worth
-**+0.737 % GM** even at zero T penalty, so the mission's ≥ +0.9 % GM requires **Q ≤ 888**.
+**+0.748 % GM** even at zero T penalty, so the mission's ≥ +0.9 % GM requires **Q ≤ 888**.
 
 **(3) Khattar/syed generator parameters — CLOSED at level (c) by the author's receipts.** All four
 profiles are Q=890 and 336.6–336.8e9 (+9.9 %); their combined published gate savings are 304 T.
@@ -188,7 +203,8 @@ leotang09/rithvik generator source.
 | file | content |
 |---|---|
 | `main.py`, `kernel-metadata.json` | the profile-sweep kernel (`qcc-dqi-gen-profiles-20261125`) |
-| `artifacts/profiles.json` | per-profile `Q`, static T, ops, bytes, promising flag, kernel timings |
+| `artifacts/paired_plain_build.json` | our measured `paired-plain` build (Q=890, 359,293 static) |
+| `artifacts/dataset_README.md`, `dataset_manifest.json`, `dataset_build.py` | the attached dataset's own four profile receipts, `outputs` sha map, and builder (quoted evidence for §5) |
 | `README.md` | this record |
 
 Local analysis inputs (read-only, already in the worktree):
