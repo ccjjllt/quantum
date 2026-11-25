@@ -1,0 +1,19 @@
+{
+  "id": "qingyu1232/qcc-dqi-algo-failattr-20261125",
+  "title": "QCC DQI Algo Failattr 20261125",
+  "code_file": "main.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "dataset_sources": [],
+  "kernel_sources": [
+    "tonylica/quantum-ai-32-85306-ready",
+    "aslan007x/qcc-v4-portfolio"
+  ]
+}
