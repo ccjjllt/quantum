@@ -57,3 +57,11 @@ git -C .worktree/invsqrt sparse-checkout disable
 
 使用 Python 3.12 与 `uv`。依赖由 `pyproject.toml` 和 `uv.lock` 管理；环境初始化使用 `uv sync`。
 macOS 使用 PyPI 的原生 `kickmix`，不要导入比赛数据包内为 Kaggle Linux 镜像编译的 `kickmix.so`。
+
+## GPU 与 Colab 算力约定
+
+- **代理**：本机直连 Colab TLS 会被重置，所有 `colabx` 命令必须设置 `export COLAB_PROXY=http://127.0.0.1:7897`（切勿使用 `7900`，会导致 `SSLEOF`）。
+- **多账号与免费 T4**：使用 `colab-accounts` / `colab-use <label>`（或 `colabx` 账号隔离包装）切换账号；默认仅使用免费账号（`ccjjllt0`、`krdpo`、`smshiliangyao`、`z1738597`）分配免费 T4 GPU。**`rainer` 为 Google AI Ultra 账号（2000 credits，用于更大显存 GPU），未经用户明确批准严禁使用或开启非 T4 GPU。**
+- **Google Drive 挂载**：桌面版 Google Drive 位于 `~/Library/CloudStorage/GoogleDrive-smshiliangyao@gmail.com/我的云端硬盘/`，可存放共享数据与训练检查点；在 Colab 会话内通过 `colabx drivemount -s <sess> /content/drive` 挂载至 `/content/drive/MyDrive/`。
+- **生命周期与断点续训**：免费 T4 会话回收周期约 2–7 小时，所有长时 GPU 搜索/训练脚本必须定期保存可恢复检查点。常用生命周期命令：`colabx new -s <sess> --gpu T4`、`colabx exec -s <sess> -f <script.py> --timeout <sec>`、`colabx status -s <sess>`、`colabx stop -s <sess>`。
+- **算力分工**：GPU 搜索、因子分解与连续重拟合在 Colab 免费 T4 上运行；`kickmix` 电路仿真与官方验证在 Kaggle CPU（`qingyu1232`）上运行；禁止在本机运行重计算。
