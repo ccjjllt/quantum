@@ -1,0 +1,16 @@
+{
+ "shots": 256,
+ "work_n": 60,
+ "distinct_work_signatures": 60,
+ "duplicate_signature_groups": [],
+ "complement_equal_pairs": [],
+ "constant_work_wires": [],
+ "gf2_rank_work": 60,
+ "gf2_rank_all900": 256,
+ "ones_min": 113,
+ "ones_max": 144,
+ "checkpoint": {
+  "prefix_lines": 44000000,
+  "num_ops": 43945856
+ }
+}
