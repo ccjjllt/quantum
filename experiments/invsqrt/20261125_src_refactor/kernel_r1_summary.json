@@ -1,0 +1,155 @@
+{
+  "steps": {
+    "genpatch": {
+      "rc": 0,
+      "tail": "patched /tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1c.py\n"
+    },
+    "emit_cap39": {
+      "rc": 0,
+      "tail": "fx xc applied: XC='DIV1' XT='MAIN' XTK=''\nm3: merged blocks [27][28, 29, 30] (n 11): forward 44.0 -> 42.0, 3 carries renamed, peak carries 4 + held\nm3: merged blocks [27][28, 29, 30] (n 11): forward 44.0 -> 42.0, 3 carries renamed, peak carries 4 + held\nR55 net: pairs 59, cap 6, model cost 87, held 31\nemit /tmp/tbhome/probe/cap39: sha 3d15f094ee402f78dfa2 toffolis_exp 1392.50 static 1491 wires 42 peak 42 kmb qubits 42; w24 log [{'w22_lend': 28, 'dlow': 32, 'ands': 6}, {'w22_lend': 28, 'dlow': 32, 'ands': 6}]\n\nSTDERR:\nFC17 r24 undo: cap 39 live 37 C 2\nFC17 skipE row 24: undo kind mixed k=1 C 2 xccz 8\nFC17 r24 undo: cap 39 live 37 C 2\nFC17 skipE row 24: undo kind mixed k=1 C 2 xccz 8\n"
+    },
+    "early_cap39": {
+      "rc": 0,
+      "tail": "HMR q18: moved back over 10 ops; now right after: CX q18 q21\nHMR q19: moved back over 9 ops; now right after: CX q19 q21\nHMR q20: moved back over 3 ops; now right after: CCX q20 q36 q37\nHMR q21: moved back over 5 ops; now right after: CX q21 q37\n"
+    },
+    "xpair_cap39": {
+      "rc": 0,
+      "tail": "removed 666 X pairs: [(595, 598, 'q20'), (594, 599, 'q21'), (614, 615, 'q18'), (756, 787, 'q21'), (860, 896, 'q20'), (861, 897, 'q21'), (985, 1026, 'q19'), (986, 1027, 'q20'), (987, 1028, 'q21'), (1131, 1177, 'q18'), (1132, 1178, 'q19'), (1133, 1179, 'q20')]\n"
+    },
+    "relabel_cap39": {
+      "rc": 0,
+      "tail": "/tmp/tbhome/w/cap39_xpair.kmx: wires before 42, peak busy 42, labels after 42 (23 s) -> /tmp/tbhome/w/cap39_rel.kmx\n"
+    },
+    "emit_cap38": {
+      "rc": 0,
+      "tail": "fx xc applied: XC='DIV1' XT='MAIN' XTK=''\nm3: merged blocks [30][31, 32, 33] (n 11): forward 44.0 -> 42.0, 3 carries renamed, peak carries 4 + held\nm3: merged blocks [30][31, 32, 33] (n 11): forward 44.0 -> 42.0, 3 carries renamed, peak carries 4 + held\nR55 net: pairs 59, cap 6, model cost 87, held 31\nemit /tmp/tbhome/probe/cap38: sha 012bbbe52103e6e9a671 toffolis_exp 1601.62 static 1665 wires 42 peak 42 kmb qubits 42; w24 log [{'w22_lend': 39, 'dlow': 28, 'ands': 6}, {'w22_lend': 38, 'dlow': 28, 'ands': 6}]\n\nSTDERR:\nFC17 r24 undo: cap 38 live 37 C 2\nFC17 skipE row 24: undo kind mixed k=1 C 2 xccz 8\nFC17 r24 undo: cap 38 live 37 C 2\nFC17 skipE row 24: undo kind mixed k=1 C 2 xccz 8\n"
+    },
+    "early_cap38": {
+      "rc": 0,
+      "tail": "HMR q18: moved back over 10 ops; now right after: CX q18 q21\nHMR q19: moved back over 9 ops; now right after: CX q19 q21\nHMR q20: moved back over 3 ops; now right after: CCX q20 q32 q36\nHMR q21: moved back over 5 ops; now right after: CX q21 q36\n"
+    },
+    "xpair_cap38": {
+      "rc": 0,
+      "tail": "removed 472 X pairs: [(595, 598, 'q20'), (594, 599, 'q21'), (614, 615, 'q18'), (756, 787, 'q21'), (860, 896, 'q20'), (861, 897, 'q21'), (985, 1026, 'q19'), (986, 1027, 'q20'), (987, 1028, 'q21'), (1131, 1177, 'q18'), (1132, 1178, 'q19'), (1133, 1179, 'q20')]\n"
+    },
+    "relabel_cap38": {
+      "rc": 0,
+      "tail": "/tmp/tbhome/w/cap38_xpair.kmx: wires before 42, peak busy 42, labels after 42 (20 s) -> /tmp/tbhome/w/cap38_rel.kmx\n"
+    },
+    "emit_cap37": {
+      "rc": 0,
+      "tail": "fx xc applied: XC='DIV1' XT='MAIN' XTK=''\nm3: merged blocks [32][33, 34, 35] (n 11): forward 44.0 -> 42.0, 3 carries renamed, peak carries 4 + held\nm3: merged blocks [32][33, 34, 35] (n 11): forward 44.0 -> 42.0, 3 carries renamed, peak carries 4 + held\nR55 net: pairs 59, cap 6, model cost 87, held 31\nemit /tmp/tbhome/probe/cap37: sha d5c7dc9b85ee13524e84 toffolis_exp 1762.50 static 1831 wires 42 peak 42 kmb qubits 42; w24 log [{'w22_lend': 28, 'dlow': 34, 'ands': 6}, {'w22_lend': 28, 'dlow': 34, 'ands': 6}]\n\nSTDERR:\nFC17 r24 undo: cap 37 live 37 C 2\nFC17 skipE row 24: undo kind mixed k=1 C 2 xccz 8\nFC17 r24 undo: cap 37 live 37 C 2\nFC17 skipE row 24: undo kind mixed k=1 C 2 xccz 8\n"
+    },
+    "early_cap37": {
+      "rc": 0,
+      "tail": "HMR q18: moved back over 10 ops; now right after: CX q18 q21\nHMR q19: moved back over 9 ops; now right after: CX q19 q21\nHMR q20: moved back over 3 ops; now right after: CCX q20 q37 q39\nHMR q21: moved back over 5 ops; now right after: CX q21 q39\n"
+    },
+    "xpair_cap37": {
+      "rc": 0,
+      "tail": "removed 553 X pairs: [(595, 598, 'q20'), (594, 599, 'q21'), (614, 615, 'q18'), (756, 787, 'q21'), (860, 896, 'q20'), (861, 897, 'q21'), (985, 1026, 'q19'), (986, 1027, 'q20'), (987, 1028, 'q21'), (1131, 1177, 'q18'), (1132, 1178, 'q19'), (1133, 1179, 'q20')]\n"
+    },
+    "relabel_cap37": {
+      "rc": 0,
+      "tail": "/tmp/tbhome/w/cap37_xpair.kmx: wires before 42, peak busy 42, labels after 42 (20 s) -> /tmp/tbhome/w/cap37_rel.kmx\n"
+    },
+    "emit_cap36": {
+      "rc": 1,
+      "tail": "derive_relations(dict(cfg, _rel1=r1, _rel2=r2), \"main\")\n            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1430, in derive_relations\n    c, regs = build(cfg, [\"root\", \"centre\", \"div1\", \"div2\", \"main\"], relations=rel12)\n              ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fk_w24ret.py\", line 395, in build\n    return obuild(*a, **kw)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\", line 1564, in build\n    regs[\"word\"], regs[\"rest\"] = st_main(c, regs[\"U\"], v, cfg)\n                                 ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1c.py\", line 2017, in st_main_h1c\n    c0 = stage(F8, c, U, cfg_)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1c.py\", line 1942, in stage\n    emit_chi(c, T[nb - 4:nb], L[7], L[8], c0, c1, c2)\n    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1c.py\", line 343, in emit_chi\n    CP.emit_chi6(c, z, l0, l1, c0, out1, out2, outs_zero=bool(_CHI.get(\"zero\", True)))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fw_chiprog.py\", line 595, in emit_chi6\n    return emit_staged(c, ins, out1, out2, budget, spec=\"six_a\")\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fw_chiprog.py\", line 70, in emit_staged\n    k = emit(c, p2, ins7, [out2], budget)\n  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fw_chiprog.py\", line 499, in emit\n    assert sched is not None, \"no schedule within %d temporaries\" % budget\n           ^^^^^^^^^^^^^^^^^\nAssertionError: no schedule within 2 temporaries\n"
+    }
+  },
+  "patched": {
+    "/qcc/ws/f9_i1/src/el/invsqrt_fc16_r24n.py": 4,
+    "/qcc/ws/f9_i1/src/el/invsqrt_fc17_skipe.py": 3,
+    "/qcc/ws/f9_i1/src/el/invsqrt_fc2_k4fuse.py": 5,
+    "/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1b.py": 1,
+    "/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1c.py": 9,
+    "/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_w26.py": 1,
+    "/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py": 1,
+    "/qcc/ws/f9_i1/src/el/invsqrt_fc_narrow.py": 1,
+    "/qcc/ws/f9_i1/src/el/invsqrt_fk_epkit.py": 1,
+    "/qcc/ws/f9_i1/src/el/invsqrt_fk_w24ret.py": 4,
+    "/qcc/ws/f9_i1/src/el/invsqrt_fw_c1add.py": 1,
+    "/qcc/ws/f9_i1/src/el/invsqrt_fw_chiprog.py": 4,
+    "/Quantum/tools/inv_i39_patch_slot4.py": 1,
+    "/Quantum/tools/invsqrt_fc17_skipe.py": 3,
+    "/Quantum/tools/invsqrt_fc2_k4fuse.py": 3,
+    "/Quantum/tools/invsqrt_fc2_patch_h1b.py": 1,
+    "/Quantum/tools/invsqrt_fc2_patch_h1c.py": 3,
+    "/Quantum/tools/invsqrt_fc2_patch_w26.py": 1,
+    "/Quantum/tools/invsqrt_fc_g8.py": 1,
+    "/Quantum/tools/invsqrt_fc_narrow.py": 1,
+    "/Quantum/tools/invsqrt_fk_epkit.py": 1,
+    "/Quantum/tools/invsqrt_fk_nwret.py": 1,
+    "/Quantum/tools/invsqrt_fk_w24ret.py": 4,
+    "/Quantum/tools/invsqrt_fw_c1add.py": 1,
+    "/Quantum/tools/invsqrt_fw_chiprog.py": 3
+  },
+  "probes": {
+    "cap39": {
+      "cap": 39,
+      "_fc16r23n": 39,
+      "emit_rc": 0,
+      "emit_line": "emit /tmp/tbhome/probe/cap39: sha 3d15f094ee402f78dfa2 toffolis_exp 1392.50 static 1491 wires 42 peak 42 kmb qubits 42; w24 log [{'w22_lend': 28, 'dlow': 32, 'ands': 6}, {'w22_lend': 28, 'dlow': 32, 'ands': 6}]",
+      "toffolis_exp": 1392.5,
+      "static": 1491,
+      "wires_emit": 42,
+      "peak_emit": 42,
+      "width": [
+        42,
+        42,
+        42
+      ],
+      "ok": true,
+      "rel_kmx": "/tmp/tbhome/w/cap39_rel.kmx"
+    },
+    "cap38": {
+      "cap": 38,
+      "_fc16r23n": 38,
+      "emit_rc": 0,
+      "emit_line": "emit /tmp/tbhome/probe/cap38: sha 012bbbe52103e6e9a671 toffolis_exp 1601.62 static 1665 wires 42 peak 42 kmb qubits 42; w24 log [{'w22_lend': 39, 'dlow': 28, 'ands': 6}, {'w22_lend': 38, 'dlow': 28, 'ands': 6}]",
+      "toffolis_exp": 1601.62,
+      "static": 1665,
+      "wires_emit": 42,
+      "peak_emit": 42,
+      "width": [
+        42,
+        42,
+        42
+      ],
+      "ok": true,
+      "rel_kmx": "/tmp/tbhome/w/cap38_rel.kmx"
+    },
+    "cap37": {
+      "cap": 37,
+      "_fc16r23n": 37,
+      "emit_rc": 0,
+      "emit_line": "emit /tmp/tbhome/probe/cap37: sha d5c7dc9b85ee13524e84 toffolis_exp 1762.50 static 1831 wires 42 peak 42 kmb qubits 42; w24 log [{'w22_lend': 28, 'dlow': 34, 'ands': 6}, {'w22_lend': 28, 'dlow': 34, 'ands': 6}]",
+      "toffolis_exp": 1762.5,
+      "static": 1831,
+      "wires_emit": 42,
+      "peak_emit": 42,
+      "width": [
+        42,
+        42,
+        42
+      ],
+      "ok": true,
+      "rel_kmx": "/tmp/tbhome/w/cap37_rel.kmx"
+    },
+    "cap36": {
+      "cap": 36,
+      "_fc16r23n": 36,
+      "emit_rc": 1,
+      "emit_line": "",
+      "ok": false,
+      "error": [
+        "  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fw_chiprog.py\", line 499, in emit",
+        "    assert sched is not None, \"no schedule within %d temporaries\" % budget",
+        "           ^^^^^^^^^^^^^^^^^",
+        "AssertionError: no schedule within 2 temporaries"
+      ]
+    }
+  },
+  "best": null,
+  "elapsed_s": 120.8
+}

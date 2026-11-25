@@ -1,0 +1,29 @@
+[{"stream_name":"stdout","time":33.506917542,"data":"[   32.2s] [genpatch] rc=0 0.1s\n"}
+,{"stream_name":"stdout","time":33.543594542,"data":"[   32.3s] cfg ready: cap 39 _fc16r23n 39 ep_auto 1 ep_cap 3\n"}
+,{"stream_name":"stdout","time":33.727608877,"data":"[   32.4s] patched files: {\"/qcc/ws/f9_i1/src/el/invsqrt_fc16_r24n.py\": 4, \"/qcc/ws/f9_i1/src/el/invsqrt_fc17_skipe.py\": 3, \"/qcc/ws/f9_i1/src/el/invsqrt_fc2_k4fuse.py\": 5, \"/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1b.py\": 1, \"/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_h1c.py\": 9, \"/qcc/ws/f9_i1/src/el/invsqrt_fc2_patch_w26.py\": 1, \"/qcc/ws/f9_i1/src/el/invsqrt_fc_g8.py\": 1, \"/qcc/ws/f9_i1/src/el/invsqrt_fc_narrow.py\": 1, \"/qcc/ws/f9_i1/src/el/invsqrt_fk_epkit.py\": 1, \"/qcc/ws/f9_i1/src/el/invsqrt_fk_w24ret.py\": 4, \"/qcc/ws/f9_i1/src/el/invsqrt_fw_c1add.py\": 1, \"/qcc/ws/f9_i1/src/el/invsqrt_fw_chiprog.py\": 4, \"/Quantum/tools/inv_i39_patch_slot4.py\": 1, \"/Quantum/tools/invsqrt_fc17_skipe.py\": 3, \"/Quantum/tools/invsqrt_fc2_k4fuse.py\": 3, \"/Quantum/tools/invsqrt_fc2_patch_h1b.py\": 1, \"/Quantum/tools/invsqrt_fc2_patch_h1c.py\": 3, \"/Quantum/tools/invsqrt_fc2_patch_w26.py\": 1, \"/Quantum/tools/invsqrt_fc_g8.py\": 1, \"/Quantum/tools/invsqrt_fc_narrow.py\": 1, \"/Quantum/tools/invsqrt_fk_epkit.py\": 1, \"/Quantum/tools/invsqrt_fk_nwret.py\": 1, \"/Quantum/tools/invsqrt_fk_w24ret.py\": 4, \"/Quantum/tools/invsqrt_fw_c1add.py\": 1, \"/Quantum/tools/invsqrt_fw_chiprog.py\": 3}\n"}
+,{"stream_name":"stdout","time":46.46197556,"data":"[   45.2s] [emit_cap39] rc=0 12.7s\n"}
+,{"stream_name":"stdout","time":46.64324181,"data":"[   45.4s] [early_cap39] rc=0 0.2s\n"}
+,{"stream_name":"stdout","time":46.827991132,"data":"[   45.5s] [xpair_cap39] rc=0 0.2s\n"}
+,{"stream_name":"stdout","time":70.449565249,"data":"[   69.2s] [relabel_cap39] rc=0 23.6s\n"}
+,{"stream_name":"stdout","time":70.450463492,"data":"[   69.2s] probe cap39: (42, 42, 42) toffolis_exp=1392.5\n"}
+,{"stream_name":"stdout","time":74.624548415,"data":"[   73.3s] [emit_cap38] rc=0 4.2s\n"}
+,{"stream_name":"stdout","time":74.806876796,"data":"[   73.5s] [early_cap38] rc=0 0.2s\n"}
+,{"stream_name":"stdout","time":74.996714369,"data":"[   73.7s] [xpair_cap38] rc=0 0.2s\n"}
+,{"stream_name":"stdout","time":95.627280844,"data":"[   94.3s] [relabel_cap38] rc=0 20.6s\n"}
+,{"stream_name":"stdout","time":95.627987261,"data":"[   94.3s] probe cap38: (42, 42, 42) toffolis_exp=1601.62\n"}
+,{"stream_name":"stdout","time":99.607326212,"data":"[   98.3s] [emit_cap37] rc=0 4.0s\n"}
+,{"stream_name":"stdout","time":99.78701486,"data":"[   98.5s] [early_cap37] rc=0 0.2s\n"}
+,{"stream_name":"stdout","time":99.967935911,"data":"[   98.7s] [xpair_cap37] rc=0 0.2s\n"}
+,{"stream_name":"stdout","time":120.728185584,"data":"[  119.4s] [relabel_cap37] rc=0 20.8s\n"}
+,{"stream_name":"stdout","time":120.72936327,"data":"[  119.4s] probe cap37: (42, 42, 42) toffolis_exp=1762.5\n"}
+,{"stream_name":"stdout","time":122.062426645,"data":"[  120.8s] [emit_cap36] rc=1 1.3s\n"}
+,{"stream_name":"stdout","time":122.063293226,"data":"[  120.8s] probe cap36: EMIT FAILED ['  File \"/tmp/tbhome/qcc/ws/f9_i1/src/el/invsqrt_fw_chiprog.py\", line 499, in emit', '    assert sched is not None, \"no schedule within %d temporaries\" % budget', '           ^^^^^^^^^^^^^^^^^', 'AssertionError: no schedule within 2 temporaries']\n"}
+,{"stream_name":"stdout","time":122.063797489,"data":"[  120.8s] best probe: None\n"}
+,{"stream_name":"stdout","time":122.064175825,"data":"[  120.8s] ALL DONE\n"}
+,{"stream_name":"stderr","time":125.094660636,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":125.094697903,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":125.494392863,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":125.494427738,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":126.602262873,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":128.053321459,"data":"[NbConvertApp] Writing 356051 bytes to __results__.html\n"}
+]
