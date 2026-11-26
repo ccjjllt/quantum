@@ -1,0 +1,52 @@
+[
+ {
+  "name": "4b572141 tonylica",
+  "Q": 900,
+  "cost_e9": 305.0416470113978,
+  "mean_T": 316131.6,
+  "break_even_T_vs_4b572141": 316131.22156249994,
+  "gap_T": 0.3784375000395812,
+  "gap_pct": 0.0,
+  "note": "verified default, 0/0"
+ },
+ {
+  "name": "SomeJoint 900Q 38f0ac17",
+  "Q": 900,
+  "cost_e9": 393.9445548280952,
+  "mean_T": 408266.0,
+  "break_even_T_vs_4b572141": 316131.22156249994,
+  "gap_T": 92134.77843750006,
+  "gap_pct": 29.14451475321844,
+  "note": "manifest local official verifier"
+ },
+ {
+  "name": "SomeJoint 889Q 6349d2bc",
+  "Q": 889,
+  "cost_e9": 414.7813427707355,
+  "mean_T": 440563.9552734375,
+  "break_even_T_vs_4b572141": 324002.89181943156,
+  "gap_T": 116561.06345400593,
+  "gap_pct": 35.97531577556596,
+  "note": "manifest local official verifier"
+ },
+ {
+  "name": "SomeJoint/Ozer v9 877Q",
+  "Q": 877,
+  "cost_e9": 442.1214695074847,
+  "mean_T": 482542.63267578126,
+  "break_even_T_vs_4b572141": 332930.2229738119,
+  "gap_T": 149612.40970196936,
+  "gap_pct": 44.9380679127283,
+  "note": "official PASS 102400 0/0"
+ },
+ {
+  "name": "H171 own double-node Q890",
+  "Q": 890,
+  "cost_e9": 316.206171292015,
+  "mean_T": 335107.0769600642,
+  "break_even_T_vs_4b572141": 323275.20447623404,
+  "gap_T": 11831.872483830142,
+  "gap_pct": 3.6599999999999966,
+  "note": "atlas: 3.66% above public best, static 374780"
+ }
+]
