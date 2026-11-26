@@ -1,0 +1,40 @@
+{
+  "sha12": "dbb2ada3a4da",
+  "source": "manwithacat/the-real-150k-was-the-friends-we-made",
+  "draws": [
+    {
+      "salt": "sweep-0",
+      "cost": 306432579969.2104,
+      "toffoli_mean": 316120.8904296875,
+      "value_errors": 1,
+      "phase_errors": 0,
+      "status": "PASS"
+    },
+    {
+      "salt": "sweep-1",
+      "cost": 306432624650.3028,
+      "toffoli_mean": 316120.9365234375,
+      "value_errors": 1,
+      "phase_errors": 0,
+      "status": "PASS"
+    },
+    {
+      "salt": "sweep-2",
+      "cost": 306432070955.0106,
+      "toffoli_mean": 316120.3653222656,
+      "value_errors": 1,
+      "phase_errors": 0,
+      "status": "PASS"
+    },
+    {
+      "salt": "sweep-3",
+      "cost": 306431260854.6189,
+      "toffoli_mean": 316119.529609375,
+      "value_errors": 1,
+      "phase_errors": 0,
+      "status": "PASS"
+    }
+  ],
+  "mean_cost": 306432134107.28564,
+  "fail_mean": 1.0
+}
