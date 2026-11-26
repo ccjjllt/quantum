@@ -1,0 +1,1370 @@
+{
+ "n": 141,
+ "status": {
+  "refuted": 79,
+  "confirmed": 19,
+  "open": 35,
+  "on_hold": 6,
+  "superseded": 2
+ },
+ "family": {
+  "arithmetic redesign": 14,
+  "rotation budget": 7,
+  "qubit reduction": 30,
+  "uncompute/MBU": 8,
+  "loader synthesis": 15,
+  "peephole/local rewrite": 12,
+  "own generator": 4,
+  "error budget": 9,
+  "decoder architecture": 19,
+  "multiplier rank": 8,
+  "table shape/precision": 8,
+  "verifier semantics": 4,
+  "refit/rounding": 3
+ },
+ "high_payoff_open": [
+  {
+   "id": "H005",
+   "idea": "Cut dqi scratch from 52 to ~15 qubits",
+   "family": "qubit reduction",
+   "status": "open",
+   "stage": "paper",
+   "outcome": "Never tested as stated; later width ledgers (H021, H075, H191) found the scratch plateau structural.",
+   "lesson": "Because dqi cost scales with Q^2, one qubit is worth ~860 Toffolis; price every qubit idea against that number first."
+  },
+  {
+   "id": "H045",
+   "idea": "A decoder architecture at x0.8 of the frontier",
+   "family": "decoder architecture",
+   "status": "open",
+   "stage": "paper",
+   "outcome": "Ranking derived: no architecture reaches x0.8; the one open row (lean in-place Euclid) was later corrected and refuted (H046: 3,570 multiplications, more than the lineage).",
+   "lesson": "First-principles rankings omit terms (Bezout updates, half-Euclid); recount every row before trusting the only survivor."
+  },
+  {
+   "id": "H063",
+   "idea": "Own dqi generator: lean layout to Q <= 896",
+   "family": "qubit reduction",
+   "status": "open",
+   "stage": "official",
+   "outcome": "Partly built: three of seven steps took Q 1,016 -> 968 with mean T -5k and an official PASS; the remaining steps were not built.",
+   "lesson": "Own-generator qubit parity is a multi-step layout job; each stage has its own peak."
+  },
+  {
+   "id": "H066",
+   "idea": "Double-node homogeneous extraction",
+   "family": "decoder architecture",
+   "status": "open",
+   "stage": "model",
+   "outcome": "Gate passed on paper: the frontier 281 = 182 + 99 is two one-way chains with no return chain (0 mismatches / 28,925 chains); gain revised to -28k..-46k mean T; not built.",
+   "lesson": "The saving in the frontier reverse pass is the missing return trip of the scale chain, not per-step measurement."
+  },
+  {
+   "id": "H124",
+   "idea": "Extractor with one 24-bit scratch word (Q <= 866)",
+   "family": "qubit reduction",
+   "status": "open",
+   "stage": "paper",
+   "outcome": "Paper only: the best scale-free variant found costs +59k T (x1.099) against a break-even of +19.6k.",
+   "lesson": "A 24-qubit saving in dqi is worth ~19.6k Toffolis; scale-free chains cost three times that."
+  },
+  {
+   "id": "H170",
+   "idea": "Address retirement with live-wire loaders",
+   "family": "loader synthesis",
+   "status": "open",
+   "stage": "built",
+   "outcome": "Q 46 proof and quick verify pass with cheaper loaders (e.g. 23 ANDs vs 41), but quick Q*C 80,575 is 0.5% above stock.",
+   "lesson": "Loaders expressed in live table wires are roughly half the price of raw-address loaders."
+  },
+  {
+   "id": "H171",
+   "idea": "Own dqi generator with a double-node step",
+   "family": "decoder architecture",
+   "status": "open",
+   "stage": "official",
+   "outcome": "Own circuit passes verification at Q 890 with static 374,780; the <= 369,570 claim is not reached; official cost 0.46% below stock v12 and 3.66% above the public best.",
+   "lesson": "Reproducing a public step from its gates gets within a few percent; the tail logic holds the rest."
+  },
+  {
+   "id": "H184",
+   "idea": "14-bit dividend frees a divider wire",
+   "family": "qubit reduction",
+   "status": "open",
+   "stage": "official",
+   "outcome": "Precision half confirmed in a circuit with no table refit (0 failing x, price ~+2.9 Toffoli-like via the margin); wire half refuted for this product architecture (the bit has no degree <= 2 rebuild).",
+   "lesson": "The verifier prices a thin margin instead of failing it, so a dropped bit can be paid in rotation cost."
+  }
+ ],
+ "all": {
+  "H030": {
+   "id": "H030",
+   "idea": "An architecture >= 15% cheaper than table+Horner (62-qubit era)",
+   "family": "arithmetic redesign",
+   "status": "refuted",
+   "stage": "model",
+   "outcome": "A model calibrated on measured stage costs finds no alternative below 0.85; the best stack is ~0.963 (optimistic).",
+   "lesson": "Calibrate an architecture model on measured stage costs before building; here it capped the family at ~-4%."
+  },
+  "H050": {
+   "id": "H050",
+   "idea": "Drop the small-x overlap rotations",
+   "family": "rotation budget",
+   "status": "refuted",
+   "stage": "model",
+   "outcome": "Ceiling 21.6-60 Toffoli-eq against >= 25.4 for one held qubit and a width-infeasible recompute; no construction at 62 qubits.",
+   "lesson": "Rotations that fire only for small x are still charged every shot, and removing them costs a qubit."
+  },
+  "H051": {
+   "id": "H051",
+   "idea": "Q 62 -> 61 by parking one idle value",
+   "family": "qubit reduction",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "Only 1 of 80 windows has a 0-Toffoli (affine) park; the lookup window alone needs >= ~117 Toffolis against a break-even of 24.4.",
+   "lesson": "A wire is only parkable if its value is recomputable from other live wires; at the peak the idle wires hold the only copy."
+  },
+  "H052": {
+   "id": "H052",
+   "idea": "A different invsqrt architecture at x0.8",
+   "family": "arithmetic redesign",
+   "status": "refuted",
+   "stage": "paper",
+   "outcome": "Refuted for every family examined: the gate set has no H/superposition (no phase-gradient addition) and no data-dependent classical branch; best credible bound ~x0.87-0.94, CORDIC/Newton x2-8.",
+   "lesson": "Probe the accepted instruction set first: no Hadamard means no phase kickback adders, and every classical bit is a uniform HMR outcome."
+  },
+  "H070": {
+   "id": "H070",
+   "idea": "46-qubit invsqrt: cheaper cleanups",
+   "family": "uncompute/MBU",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "The asymmetry is an artefact of the stage table: the true excess over a plain mirror is ~70 mean Toffolis (not 173), all in half-price measurement fix-ups that no held copy removes.",
+   "lesson": "Check what a stage label actually contains before treating forward/cleanup asymmetry as waste."
+  },
+  "H071": {
+   "id": "H071",
+   "idea": "Defer paid measurement fix-ups to a free point",
+   "family": "uncompute/MBU",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "0 of 82 as a single wire, 0 of 82 affine, 0 of 82 quadratic at any later boundary.",
+   "lesson": "Erased carries never reappear as low-degree functions of live wires; MBU fix-ups there are already at their price."
+  },
+  "H072": {
+   "id": "H072",
+   "idea": "Q 46 -> 45 by parking one flag",
+   "family": "qubit reduction",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "The common wire is the [x < 64] normalisation flag, live at the 7,967 width-46 boundaries, and it is information held nowhere else (x and 65,536x collide on all other wires).",
+   "lesson": "The wire that blocks a qubit cut is often a rare-case flag; removing it needs the rare case redesigned, not surgery."
+  },
+  "H073": {
+   "id": "H073",
+   "idea": "Refit the rotation angles to enlarge the margin",
+   "family": "rotation budget",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "Angles are already Chebyshev-optimal: margin 0.2002 -> 0.2003 of tolerance, C 1,742.668 -> 1,742.667; the binding error is arithmetic.",
+   "lesson": "An angle-only LP has nothing left on public files; the constant offset (H107) is the freedom it misses."
+  },
+  "H085": {
+   "id": "H085",
+   "idea": "Pack a data wire into unused exponent-flag codes",
+   "family": "qubit reduction",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "A flag-packable wire exists at 53 of 7,967 boundaries (317 with affine combinations); the generator at cap 45 fails in the product, and 7 more stages reach 46.",
+   "lesson": "Spare code space is only useful if the packed value is zero outside the spare codes on every input."
+  },
+  "H086": {
+   "id": "H086",
+   "idea": "Q 45 by measure-and-rebuild retirements",
+   "family": "qubit reduction",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "Cheap (0/1-Toffoli) rebuilds cover 291 of 485 runs at >= 43 Toffolis (> 38.7); long-span wires are non-functions or degree >= 10 table functions.",
+   "lesson": "Compute the break-even Toffolis per qubit (C/Q) first; here the cover exceeded it before half the peaks were handled."
+  },
+  "H087": {
+   "id": "H087",
+   "idea": "Rebuild the 64-row cleanup tail cheaper",
+   "family": "loader synthesis",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "The tail (292.56 mean Toffolis) is not a re-optimisable table erasure; best case ~5.5 if every bound were met, none realised; AND reuse anywhere in the circuit is 0.",
+   "lesson": "The 64-row table trades cheaper loaders for a longer interpolation; the tail excess is the price of that trade."
+  },
+  "H088": {
+   "id": "H088",
+   "idea": "Redesigned small-x path for Q 45",
+   "family": "qubit reduction",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "Refuted for the current body: non-normalised inputs leave it unclean, small x collide with 65,536x on every other wire, and a separate phase source costs >= 124 against a break-even of ~83.",
+   "lesson": "Inject the proposed states into the existing body before designing around it."
+  },
+  "H089": {
+   "id": "H089",
+   "idea": "New 64-row body exact on small-x inputs",
+   "family": "qubit reduction",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "Design premise false: all 64 rows are used by legal x (min 19,026 inputs per row), and the root top bit is hard-wired to 1 in all 27 divider steps.",
+   "lesson": "Verify \"unused table rows\" against the real address function, not an assumed one."
+  },
+  "H100": {
+   "id": "H100",
+   "idea": "New divider without the hard-wired root bit",
+   "family": "qubit reduction",
+   "status": "refuted",
+   "stage": "model",
+   "outcome": "Making the bit data only moves it from a flag to an operand (width gain 0); holding it off-wire costs >= 160 Toffoli-eq against a break-even of 83.",
+   "lesson": "A bit of information has to live somewhere: moving it between a flag and an operand does not change the width."
+  },
+  "H109": {
+   "id": "H109",
+   "idea": "Write-only tails erased by an early HMR",
+   "family": "uncompute/MBU",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "12 zero-ending write stretches exist and 0 contain a CCX.",
+   "lesson": "Every wire is read between its last Toffoli write and its measurement; generalised dead-write finds nothing."
+  },
+  "H110": {
+   "id": "H110",
+   "idea": "AND products in the affine span of live wires",
+   "family": "peephole/local rewrite",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "0 of 1,377 products are in the affine span.",
+   "lesson": "The full-domain affine-span test is cheap for invsqrt and settles the question exactly."
+  },
+  "H111": {
+   "id": "H111",
+   "idea": "Hold values instead of recomputing them",
+   "family": "qubit reduction",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "0 holdable at Q 44 (453 of 458 gaps cross a full-width line); an extra qubit buys only 4 holds against a 37.9 break-even.",
+   "lesson": "Recomputation in the cleanup is chain recomputation across the full-width band, not single values."
+  },
+  "H130": {
+   "id": "H130",
+   "idea": "Segment table + low-degree polynomial",
+   "family": "arithmetic redesign",
+   "status": "refuted",
+   "stage": "paper",
+   "outcome": "Best variant (d = 3, 64 rows) costs >= 154,112 = x2.06 of the frontier 74,781; d = 2 >= 190,538; d = 1 >= 1,031,846.",
+   "lesson": "The root + divider lineage replaced the Horner tail because it is cheaper; table+polynomial is at least 2x."
+  },
+  "H131": {
+   "id": "H131",
+   "idea": "Direct phase polynomial in the x bits",
+   "family": "arithmetic redesign",
+   "status": "refuted",
+   "stage": "model",
+   "outcome": "The spectrum is dense: all ~4.19 million coefficients exceed 2^-36; the top octave alone needs 2,174 Walsh terms, cost >= 366,190 (x4.9 of the whole circuit).",
+   "lesson": "Phase linearity only pays when the phase word is assembled in a register first (one rotation per bit weight)."
+  },
+  "H132": {
+   "id": "H132",
+   "idea": "In-place digit-recurrence inverse square root",
+   "family": "arithmetic redesign",
+   "status": "refuted",
+   "stage": "paper",
+   "outcome": "Full model: Toffoli 5,919, Q 108, cost 665,150; bare lower bound Q >= 76, Toffoli >= 1,456 -> >= 128,896 (x1.72).",
+   "lesson": "The frontier already uses the x register as working space (7,258 writes); in-place reuse is not a new lever."
+  },
+  "H138": {
+   "id": "H138",
+   "idea": "Bipartite/multipartite table (no multiplier)",
+   "family": "arithmetic redesign",
+   "status": "refuted",
+   "stage": "paper",
+   "outcome": "By counting: 1,024 rows vs 64 + 64 at 15 bits (x8), 384/256 vs 32 + 49 at 13 bits, and 40,960 rows at full precision (x28 of the whole circuit).",
+   "lesson": "Multiplier-free tables lose badly once each table row costs a Toffoli."
+  },
+  "H142": {
+   "id": "H142",
+   "idea": "Non-dyadic angles with fewer than 33 rotations",
+   "family": "rotation budget",
+   "status": "refuted",
+   "stage": "paper",
+   "outcome": "The 33 fine rotations are within 2 of the uniform floor, and those 2 are the arithmetic error budget.",
+   "lesson": "The rotation count is set by the dynamic range of the phase word; only a precision rebalance can remove one or two."
+  },
+  "H148": {
+   "id": "H148",
+   "idea": "Hard qubit cap with automatic recompute (Q 43)",
+   "family": "qubit reduction",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "0 of 459 width-44 runs have a parkable single idle wire, 4 of 459 a parkable affine combination; the peak is active arithmetic state, not idle storage.",
+   "lesson": "When the peak is operands, accumulators and one AND temporary, only a different schedule from the generator can lower it."
+  },
+  "H153": {
+   "id": "H153",
+   "idea": "Garbage-free in-place evaluation (Q <= 34)",
+   "family": "arithmetic redesign",
+   "status": "refuted",
+   "stage": "paper",
+   "outcome": "One obstruction falls (digits of an exact odd-divisor division are erasable, H175) but the full chain prices >= x1.33-1.39.",
+   "lesson": "A bound that assumes no garbage is not a design; the slope term is bilinear and needs a word."
+  },
+  "H154": {
+   "id": "H154",
+   "idea": "Truncated divisor in the late divider rows",
+   "family": "arithmetic redesign",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "The public rows are already truncated (K ~15) and the error budget is spent (worst error/tolerance 0.99946); one more bit overflows.",
+   "lesson": "Public invsqrt files run at 99.9% of the tolerance; assume precision slack has already been spent."
+  },
+  "H165": {
+   "id": "H165",
+   "idea": "Reschedule the public file to Q 43",
+   "family": "qubit reduction",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "44 segments are live in every topological order at 2,931 of 15,509 units; 337 of 459 peak runs are ripple-carry steps whose minimum is 4 wires.",
+   "lesson": "Compute the forced width over all topological orders before trying to reschedule."
+  },
+  "H176": {
+   "id": "H176",
+   "idea": "Erase the last remainder by a phase lookup",
+   "family": "uncompute/MBU",
+   "status": "refuted",
+   "stage": "paper",
+   "outcome": "The remainder depends on (r, j), not r alone: best option 190-376 against 407 for the reverse pass.",
+   "lesson": "Check which variables a to-be-erased value really depends on before pricing its lookup."
+  },
+  "H177": {
+   "id": "H177",
+   "idea": "Exact serial reciprocal + slope word family",
+   "family": "arithmetic redesign",
+   "status": "refuted",
+   "stage": "model",
+   "outcome": "Numerics pass on all x but the derived cost is >= 103,500 (x1.39; x1.33 at the most optimistic), realistic x1.6-2.2; five sibling routes all price above 1,900 Toffoli-eq before width.",
+   "lesson": "Getting the numerics to pass is the easy half; the bilinear slope term and its alignment set the cost."
+  },
+  "H178": {
+   "id": "H178",
+   "idea": "Parity erase inside the public divider",
+   "family": "uncompute/MBU",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "The public divider is in place and never recomputes digits; live wires are linearly independent at all 45 row boundaries; 0 removable Toffolis.",
+   "lesson": "Read how the public circuit actually stores the quotient before applying a new primitive to it."
+  },
+  "H198": {
+   "id": "H198",
+   "idea": "Q 39 -> 38 by lowering the generator stage caps",
+   "family": "qubit reduction",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "At least +209 measured (main forward stage alone +197) with three stages not building at 38 at all.",
+   "lesson": "On the Q 39 line one wire is worth 42.5 Toffolis; the generator pays five times that in one stage."
+  },
+  "H200": {
+   "id": "H200",
+   "idea": "One more taper step in a divider tail",
+   "family": "arithmetic redesign",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "The stack builds (-2.00 Toffolis) and is clean on all inputs, but the margin is -1.897e9 (baseline +51.9M) where the model predicted -8.4M.",
+   "lesson": "A model margin does not transfer when other stages are tuned to the exact arithmetic of the one you change."
+  },
+  "H004": {
+   "id": "H004",
+   "idea": "Rotation budget is ~19% of invsqrt cost",
+   "family": "rotation budget",
+   "status": "confirmed",
+   "stage": "official",
+   "outcome": "Confirmed on the 62-qubit frontier: 41 rotations at 28.76 T each = 294.8 Toffoli-eq = 19.3% of C, with worst error/tolerance 0.9993.",
+   "lesson": "Every rotation is charged on every shot at ~0.56*log2(1/eps)+5.3 T; doubling the margin saves only ~0.14 Toffoli-eq per rotation."
+  },
+  "H107": {
+   "id": "H107",
+   "idea": "Free constant phase offset raises the margin",
+   "family": "rotation budget",
+   "status": "confirmed",
+   "stage": "official",
+   "outcome": "Official PASS on three salts: margin x1.0567, cost 75,006.38 -> 74,990.25 (-0.0216%) on the public 44-qubit file.",
+   "lesson": "An angle LP that is \"already optimal\" may still lack a free global constant; check which symmetries the cost model does not charge."
+  },
+  "H118": {
+   "id": "H118",
+   "idea": "Provenance: the public 44-qubit file is v12 arithmetic",
+   "family": "own generator",
+   "status": "confirmed",
+   "stage": "built",
+   "outcome": "Confirmed on all 3,133,452 x: Clifford/T part identical, high bits identical, the integer word differs only by 0 or +-2^j.",
+   "lesson": "Comparing rotation-control bit functions over the full domain identifies which source describes a sourceless public file."
+  },
+  "H175": {
+   "id": "H175",
+   "idea": "Parity-erased digits in an exact odd-divisor division",
+   "family": "arithmetic redesign",
+   "status": "confirmed",
+   "stage": "built",
+   "outcome": "Confirmed as a primitive on the simulator: 11.0 Toffolis per row, digits erased with 2 CNOTs, phase error < 2^-37 turns; not a candidate on its own.",
+   "lesson": "A clean primitive does not make a cheaper circuit by itself (see H177)."
+  },
+  "H179": {
+   "id": "H179",
+   "idea": "Nested deferred overflow in coefficient rows",
+   "family": "arithmetic redesign",
+   "status": "confirmed",
+   "stage": "official",
+   "outcome": "Confirmed in the own generator: -15 Toffolis over both passes, official cost 81,240.4 -> 80,596.4.",
+   "lesson": "Rows that only need a growing window can skip the high carries and fold the wrap in once."
+  },
+  "H180": {
+   "id": "H180",
+   "idea": "Forward divider row needs two scratch wires, not three",
+   "family": "qubit reduction",
+   "status": "confirmed",
+   "stage": "built",
+   "outcome": "Confirmed: Toffoli count unchanged, forward divider live peak 45 -> 44, full-domain proof PASS; Q 45 itself still blocked by other stages.",
+   "lesson": "Removing one width wall does not lower Q until every stage is below the cap."
+  },
+  "H181": {
+   "id": "H181",
+   "idea": "A retired root bit rebuilt by a 2-AND program",
+   "family": "qubit reduction",
+   "status": "confirmed",
+   "stage": "built",
+   "outcome": "Confirmed for one bit (proof PASS at Q 46, +2 Toffolis); removes the pass-1 product wall, the generator then stops at the next wall.",
+   "lesson": "Truth-table search over the live wires finds small rebuild programs for individual retired bits."
+  },
+  "H182": {
+   "id": "H182",
+   "idea": "One 17-wire table load with in-place slope bits",
+   "family": "loader synthesis",
+   "status": "confirmed",
+   "stage": "official",
+   "outcome": "Confirmed for pass 1: official 80,596.4 -> 80,274.4 (-322); the pass-2 form did not fit as is.",
+   "lesson": "Outputs that are cheap functions of other outputs can be made in place instead of loaded."
+  },
+  "H183": {
+   "id": "H183",
+   "idea": "Retire three address wires after the first load",
+   "family": "qubit reduction",
+   "status": "confirmed",
+   "stage": "built",
+   "outcome": "Confirmed at Q 45 with an exact proof (+6 Toffolis), but the whole Q 45 circuit costs +48.5 against a break-even of ~38 (the divider at cap 45 is +25).",
+   "lesson": "A qubit cut is the sum of all stage prices; one stage (here the divider) can sink it."
+  },
+  "H199": {
+   "id": "H199",
+   "idea": "Root split m = 6 passes the tolerance (one root wire less)",
+   "family": "qubit reduction",
+   "status": "confirmed",
+   "stage": "model",
+   "outcome": "Confirmed at model level (margin 185.7M units with a 13-bit stage table and one taper less), but the Toffoli budget estimate is net +24 (range -17..+100) against a break-even of +42.5; build not started.",
+   "lesson": "A positive model margin is necessary, not sufficient; price the compensating changes before building."
+  },
+  "H007": {
+   "id": "H007",
+   "idea": "Fine piecewise-polynomial table instead of a Newton step",
+   "family": "arithmetic redesign",
+   "status": "open",
+   "stage": "paper",
+   "outcome": "Never built in this form; the table+polynomial family was later priced far above the frontier (H130: x2.06).",
+   "lesson": "Table-plus-polynomial designs must be priced with the uncompute and the width, not just the forward multiplications."
+  },
+  "H008": {
+   "id": "H008",
+   "idea": "Merge the 8 duplicated rotations",
+   "family": "rotation budget",
+   "status": "open",
+   "stage": "paper",
+   "outcome": "Not built; the same family was refuted for the 62-qubit design in H050 (no construction without an extra qubit or a width-infeasible recompute).",
+   "lesson": "Duplicate rotations usually exist because merging them needs a value kept alive, which costs a qubit."
+  },
+  "H031": {
+   "id": "H031",
+   "idea": "Single phase word + double-step normalise",
+   "family": "rotation budget",
+   "status": "open",
+   "stage": "model",
+   "outcome": "Left open at low priority: scratch in the late phase block is already full, so the expected gain is <= 1%.",
+   "lesson": "Rotation merges are width-limited: check live scratch at the point where the merged word must exist."
+  },
+  "H047": {
+   "id": "H047",
+   "idea": "Normalising shifter with fewer than 46 CSWAPs",
+   "family": "peephole/local rewrite",
+   "status": "open",
+   "stage": "model",
+   "outcome": "No reduction: all 46 single deletions infeasible, every 4- and 5-swap window UNSAT for one fewer swap; 6- and 8-swap windows time out.",
+   "lesson": "The 46-CSWAP shifter is locally optimal at radius 5; a global answer needs cube-and-conquer scale."
+  },
+  "H048": {
+   "id": "H048",
+   "idea": "Own 62-qubit-family generator reaches parity",
+   "family": "own generator",
+   "status": "open",
+   "stage": "built",
+   "outcome": "After ten rounds the projection is Q ~96, C ~1,880, Q*C ~180k = 1.9x the public file (first version 7.9x, v1 4.6x); Q <= 70 stays out of reach in the Horner family.",
+   "lesson": "Re-deriving a frontier design from first principles can stall at 2x; the missing piece was a row structure, not tuning."
+  },
+  "H167": {
+   "id": "H167",
+   "idea": "The Q 44 file is the v12 generator with a 64-row table",
+   "family": "own generator",
+   "status": "open",
+   "stage": "built",
+   "outcome": "Table part confirmed, but the claim is incomplete: the public generator also changed the product; own 64-row body proven exact only at Q 55 (quick Q*C 95,940).",
+   "lesson": "A sourceless public file may differ from its ancestor in more than the component you decoded."
+  },
+  "H168": {
+   "id": "H168",
+   "idea": "Own 64-row coefficient table with unchanged arithmetic",
+   "family": "own generator",
+   "status": "open",
+   "stage": "model",
+   "outcome": "Model-level pass on the full domain: 0 failing x, worst error/tolerance 0.9098 (stock 0.9488); loader cost on par (29 vs 28 ANDs under the same search); no circuit yet.",
+   "lesson": "A table refit can buy margin at model level; the loaders decide whether it pays."
+  },
+  "H169": {
+   "id": "H169",
+   "idea": "Chart loaders and a loader-aware table",
+   "family": "loader synthesis",
+   "status": "open",
+   "stage": "built",
+   "outcome": "Chart loaders work at circuit level (exact builds at Q 51 and Q 50, quick Q*C 90,492 / 88,995, above stock 80,163); the loader-aware table is close to refuted (feasible pairs per row median 6).",
+   "lesson": "Narrow loaders trade ANDs for wires; the per-row feasible set is too small to code the table for the loader."
+  },
+  "H170": {
+   "id": "H170",
+   "idea": "Address retirement with live-wire loaders",
+   "family": "loader synthesis",
+   "status": "open",
+   "stage": "built",
+   "outcome": "Q 46 proof and quick verify pass with cheaper loaders (e.g. 23 ANDs vs 41), but quick Q*C 80,575 is 0.5% above stock.",
+   "lesson": "Loaders expressed in live table wires are roughly half the price of raw-address loaders."
+  },
+  "H184": {
+   "id": "H184",
+   "idea": "14-bit dividend frees a divider wire",
+   "family": "qubit reduction",
+   "status": "open",
+   "stage": "official",
+   "outcome": "Precision half confirmed in a circuit with no table refit (0 failing x, price ~+2.9 Toffoli-like via the margin); wire half refuted for this product architecture (the bit has no degree <= 2 rebuild).",
+   "lesson": "The verifier prices a thin margin instead of failing it, so a dropped bit can be paid in rotation cost."
+  },
+  "H119": {
+   "id": "H119",
+   "idea": "Precision rebalance inside the builder",
+   "family": "arithmetic redesign",
+   "status": "on_hold",
+   "stage": "paper",
+   "outcome": "Not tested: blocked because no runnable generator existed for the 44-qubit schedule.",
+   "lesson": "Precision rebalancing needs a generator; it cannot be done as surgery on a compiled file."
+  },
+  "H166": {
+   "id": "H166",
+   "idea": "Retire/rebuild redundant idle wires for Q 43",
+   "family": "qubit reduction",
+   "status": "on_hold",
+   "stage": "built",
+   "outcome": "Paused on course for refuted: partial prices already >= 18 with 19 pieces unpriced (>= 37 expected); the rigorous lower bound is only 17.",
+   "lesson": "Wires that are redundant only by injectivity have no small support; their rebuild is not cheap."
+  },
+  "H020": {
+   "id": "H020",
+   "idea": "Fix the frontier dqi counterexamples at no cost",
+   "family": "error budget",
+   "status": "refuted",
+   "stage": "official",
+   "outcome": "Two separate failure modes found; one is a low-weight cutoff (100% failure at weight <= 17, probability 7.71e-7, apparently deliberate); the cheapest zero-failure candidate was ~13.6% more expensive.",
+   "lesson": "Rare failures in frontier circuits are often distribution cut-offs; fixing them costs more than the expected penalty."
+  },
+  "H021": {
+   "id": "H021",
+   "idea": "Uncompute + qubit + failure-budget bet reaches >= 10%",
+   "family": "decoder architecture",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "Measured ceilings: uncompute asymmetry realistic <= ~2.5%, qubit plateau ~0, and pruning 1,698 never-fired guard Toffolis is negative (each guard removed costs ~25 failures, +6% cost).",
+   "lesson": "\"Never fired in my sample\" is not \"never fires\": guards on 2^-12 events fire dozens of times in an official run."
+  },
+  "H042": {
+   "id": "H042",
+   "idea": "Pay the scale ghost in the forward pass",
+   "family": "uncompute/MBU",
+   "status": "refuted",
+   "stage": "paper",
+   "outcome": "Per-node saving is exactly 0 Toffolis: the forward gauge enters the reverse pass only through CZ; the 27.4k band is the reverse pass normalised-frame garbage.",
+   "lesson": "Before building, count the Toffolis that actually depend on the value you plan to remove."
+  },
+  "H043": {
+   "id": "H043",
+   "idea": "Algebraically trivial Toffolis in the frontier dqi",
+   "family": "peephole/local rewrite",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "0 of 403,125 Toffoli-like gates qualify under a sound symbolic pass.",
+   "lesson": "Frontier dqi circuits contain no free gate deletions; every Toffoli does work on some input."
+  },
+  "H046": {
+   "id": "H046",
+   "idea": "Lean in-place Euclid / continued-fraction decoder",
+   "family": "decoder architecture",
+   "status": "refuted",
+   "stage": "model",
+   "outcome": "Forward alone is 154,828 T (lineage 139,862); a symmetric reverse reaches T x0.90 only with ~840 extra qubits, and the truly in-place form is x1.54.",
+   "lesson": "The lineage projective chains are not waste: they buy a forward pass below the textbook count, and the scale ghost is their price."
+  },
+  "H060": {
+   "id": "H060",
+   "idea": "Structural redesign reaches x0.85",
+   "family": "decoder architecture",
+   "status": "refuted",
+   "stage": "paper",
+   "outcome": "No direction passes the gate at its ceiling: output-side >= x1.0 (x3.8 out of place), stage-level MBU >= x0.879, reverse-friendly x1.18 or x0.91-0.93.",
+   "lesson": "The forward pass (~3,600 multiplication-equivalents) is the binding term: even a perfectly symmetric reverse stops at x0.879."
+  },
+  "H061": {
+   "id": "H061",
+   "idea": "Ghost-free hybrid reverse pass",
+   "family": "decoder architecture",
+   "status": "refuted",
+   "stage": "paper",
+   "outcome": "A floor argument shows the reverse needs 3 products per head where a ghost-free build would need 2; no implementable construction, modelled x1.00 or worse.",
+   "lesson": "A ceiling in a design note is not a construction; ask for the smallest unit that would show the claimed product count."
+  },
+  "H075": {
+   "id": "H075",
+   "idea": "889-qubit dqi: scratch reallocation",
+   "family": "qubit reduction",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "Value-level simulation of all 52,984,325 lines gives a live-scratch peak of exactly 49, in 509 separate stretches over three bands.",
+   "lesson": "The author audit was right: the qubit peak is structural and spread across the circuit, not one local spike."
+  },
+  "H076": {
+   "id": "H076",
+   "idea": "889-qubit dqi: free parks of idle scratch",
+   "family": "qubit reduction",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "0 of 22 are linear in other wires and 0 of 22 are an AND of two wires; one flag-chain trick works on paper for 2 of 3 bands but the middle band blocks Q 888.",
+   "lesson": "Live wires at a dqi peak are linearly independent; parking needs real recomputation."
+  },
+  "H077": {
+   "id": "H077",
+   "idea": "Host repeated Toffoli control pairs on idle scratch",
+   "family": "peephole/local rewrite",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "Only 240 repeats have unchanged controls (max -0.06%) and 0 are hostable: none of 119,629 idle windows spans a repeat window.",
+   "lesson": "Repeated control pairs in a static audit mostly have controls that change in between; verify at value level."
+  },
+  "H078": {
+   "id": "H078",
+   "idea": "Cancel conditional word swaps out and back",
+   "family": "peephole/local rewrite",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "0 cancellable pairs: the swap control is recomputed from the word itself (11-Toffoli zero test) before every swap-back.",
+   "lesson": "The decoder rotation is \"if the word is zero, rotate\", so apparent swap pairs are not no-ops."
+  },
+  "H081": {
+   "id": "H081",
+   "idea": "Raise the extractor cutoff beyond 18",
+   "family": "error budget",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "Each step saves 116 T (0.030%) while cutoff 19 adds 0.276 expected failures (+0.13%) and 20 adds 1.39 (+0.6%); even 17->18 is a wash.",
+   "lesson": "The public cutoff is at the break-even; going further is a bet on the hidden draw, not a gain."
+  },
+  "H082": {
+   "id": "H082",
+   "idea": "More free gauge parameters in the scan",
+   "family": "decoder architecture",
+   "status": "refuted",
+   "stage": "paper",
+   "outcome": "The certified adaptive saving is 21.65 T/shot (0.0057%); 4,096 labels would add ~25 T, two parameters ~90 T (0.023%) at a 2^24 classical search per shot.",
+   "lesson": "Free classical preprocessing is already used by the public scan; the remaining gauge freedom is worth < 0.03%."
+  },
+  "H083": {
+   "id": "H083",
+   "idea": "Trade qubits for MBU phase fix-ups",
+   "family": "uncompute/MBU",
+   "status": "refuted",
+   "stage": "paper",
+   "outcome": "The largest single fix-up is 27 T and needs 12 qubits kept alive (~10k T of Q^2 cost); every fix-up is 1-2 orders of magnitude below its qubit price.",
+   "lesson": "In dqi, measurement-based uncompute always beats holding the value: a qubit costs ~860 Toffolis."
+  },
+  "H090": {
+   "id": "H090",
+   "idea": "Redesigned extractor or window stage",
+   "family": "decoder architecture",
+   "status": "refuted",
+   "stage": "paper",
+   "outcome": "Nine candidate constructions priced from a full per-primitive ledger (products are 87.4% of T): blocked/convergent returns need +192..+816 qubits, synthesis and preimage sit at their algorithmic product counts.",
+   "lesson": "Build a per-primitive ledger first; in dqi 87% of T is field products, so only fewer or cheaper products matter."
+  },
+  "H091": {
+   "id": "H091",
+   "idea": "Split quadratic nodes in the extractor",
+   "family": "decoder architecture",
+   "status": "refuted",
+   "stage": "model",
+   "outcome": "68 of 70 split roots are code positions, so 41.2% of shots have an error on a node root; repairs cost more than the gain, net >= +12k T.",
+   "lesson": "Cheaper evaluation points that coincide with code positions turn a rare degenerate case into a 41% case."
+  },
+  "H105": {
+   "id": "H105",
+   "idea": "Extra qubits to host shared ANDs",
+   "family": "peephole/local rewrite",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "Exact interval scheduling: one host saves 118 Toffolis (net +0.194% dqi), two 236, three 346; each host is ~7x short.",
+   "lesson": "Equal-value repeats are Bennett-style recomputation of ~42-AND blocks; a single host serves one AND per block."
+  },
+  "H108": {
+   "id": "H108",
+   "idea": "Exact local rewrites on the public dqi",
+   "family": "peephole/local rewrite",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "All eight censuses return 0 on the public file, statically and at value level.",
+   "lesson": "Once several teams have run peephole passes on a public file, the local-identity family is exhausted."
+  },
+  "H112": {
+   "id": "H112",
+   "idea": "Drop or cheapen rare-event routing",
+   "family": "error budget",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "Guarded gates are 19,139 mean T (5.2%) but each big group fires ~30 times per run; the best single group saves 0.095% for ~25 failures; the risk-free ceiling is ~0.04%.",
+   "lesson": "One failed shot costs +0.46%; rare-event guards are priced far below that per failure."
+  },
+  "H113": {
+   "id": "H113",
+   "idea": "Zero-ancilla multipliers at the qubit peak",
+   "family": "qubit reduction",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "Only 2 of 859 peak segments have a short CCX-opened ancilla; all 50 scratch wires at the peak hold data words.",
+   "lesson": "The dqi qubit peak is data words, not multiplier workspace."
+  },
+  "H114": {
+   "id": "H114",
+   "idea": "Restructure the root scan or the rank-126 region",
+   "family": "decoder architecture",
+   "status": "refuted",
+   "stage": "paper",
+   "outcome": "Row spaces of distinct evaluation maps intersect trivially, so no shared sub-AND exists in any basis; the region ceiling is 126 T = 0.03%.",
+   "lesson": "Each scan cell is an independent 12-bit zero test; fewer tests would need root finding at ~4,095 T per root."
+  },
+  "H122": {
+   "id": "H122",
+   "idea": "Evaluation-blocked (Toom) preimage frames",
+   "family": "decoder architecture",
+   "status": "refuted",
+   "stage": "model",
+   "outcome": "Refuted twice: the streams are one-scalar-per-pass at one product per word; every blocked plan loses 184-728 products per frame-set and needs >= 60 scratch qubits.",
+   "lesson": "With one data scalar per step the evaluation trick has nothing to save; make sure the baseline you compare against is what the circuit really does."
+  },
+  "H129": {
+   "id": "H129",
+   "idea": "Preimage-free (inverse-value) scan",
+   "family": "decoder architecture",
+   "status": "refuted",
+   "stage": "model",
+   "outcome": "Best realisable variant 4.76e11 (+37%); even the unrealisable ceiling is +10.3%; deleting the preimage frees 0 qubits because the width peak is elsewhere.",
+   "lesson": "Replacing 99k Toffolis of preimage by a +34..64 AND surcharge on 4,026 scan cells loses; multiply the per-cell cost by the cell count first."
+  },
+  "H140": {
+   "id": "H140",
+   "idea": "Elide a pure copy at every qubit peak",
+   "family": "qubit reduction",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "0 of 885 peak segments have a removable duplicate; all 20,455 CX-opened scratch intervals are rewritten after the copy.",
+   "lesson": "Copy elision finds nothing: copies at the peak are immediately overwritten working registers."
+  },
+  "H143": {
+   "id": "H143",
+   "idea": "Inverse-value cell Tr(c*n/d) in <= 22 ANDs",
+   "family": "multiplier rank",
+   "status": "refuted",
+   "stage": "paper",
+   "outcome": "Refuted on paper: best known ~63, route bound ~45, far above 22.",
+   "lesson": "A 3x improvement over the best known field-inverse circuit is not a plan."
+  },
+  "H144": {
+   "id": "H144",
+   "idea": "Winograd-preconditioned scalar-pass products",
+   "family": "multiplier rank",
+   "status": "refuted",
+   "stage": "model",
+   "outcome": "GF(16): exact search finds no 8-product algorithm (rank 9); GF(64): proof via non-existence of a binary [14,6,6] code gives >= 15 = the bilinear rank.",
+   "lesson": "Preconditioning does not beat bilinear rank in small fields, and for GF(2^24) it opens no room the plain rank search lacks."
+  },
+  "H146": {
+   "id": "H146",
+   "idea": "Second helper wire in each GF(2^24) closing",
+   "family": "peephole/local rewrite",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "The 686 exist, but 0 of 686 have an idle zero wire over the span; the work between the two computations runs at the 890 peak.",
+   "lesson": "A published \"open item\" saving can be real on paper and still have no wire to live on."
+  },
+  "H147": {
+   "id": "H147",
+   "idea": "Cheap guard for the lost-shot input class",
+   "family": "error budget",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "Identified class (double zero pivot, ~0.10 per draw) has a break-even of ~170 Toffoli-eq while detection alone needs ~187 T plus controlled shifts; a second class was not characterised.",
+   "lesson": "A rare failure class is worth P(class) x 0.46% of T; a guard must cost less than that."
+  },
+  "H157": {
+   "id": "H157",
+   "idea": "Most of the dqi phase is a free linear function of the syndrome",
+   "family": "decoder architecture",
+   "status": "refuted",
+   "stage": "model",
+   "outcome": "Proof plus a toy measurement: only 70 of 4,095 cells are free (700 T = 0.19% of T) and the public line already takes 69 of them.",
+   "lesson": "The linear part of the phase is tiny; the residual functional is generic and needs an inverse per root."
+  },
+  "H172": {
+   "id": "H172",
+   "idea": "Release the closing-fix control for Q 889",
+   "family": "qubit reduction",
+   "status": "refuted",
+   "stage": "official",
+   "outcome": "Q 889 reached, but one error on 3 of 6 salts: mean cost 3.52324e11 against 3.51931e11 for the Q 890 sibling with 0 errors on all six.",
+   "lesson": "Judge a qubit cut over several salts: a 0.22% gain disappears with one failed shot (+0.46%)."
+  },
+  "H174": {
+   "id": "H174",
+   "idea": "Closing-fix control without the top-word test",
+   "family": "peephole/local rewrite",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "Refuted for the whole block: values stay correct but 418 of 2,560 quick-verify shots have phase errors (odd weights <= 31); it holds only for the part after the division.",
+   "lesson": "A control that is harmless for values can still break measurement-released phases; test phase errors per weight."
+  },
+  "H191": {
+   "id": "H191",
+   "idea": "A scratch budget below 49 wires pays through Q^2",
+   "family": "qubit reduction",
+   "status": "refuted",
+   "stage": "model",
+   "outcome": "Width ledger: one 24-wire carry is held while 99.4% of Toffolis run; 52% of Toffolis run above carry + 2 and 29% above carry + 13; net >= 0 for every priced mechanism.",
+   "lesson": "dqi has no big jump through Q: the work that needs the width is half the circuit, not a peak."
+  },
+  "H080": {
+   "id": "H080",
+   "idea": "Builder qubit budget is a hard ceiling",
+   "family": "qubit reduction",
+   "status": "confirmed",
+   "stage": "built",
+   "outcome": "Confirmed: the build fails after 96 s at the first extraction pivot; 889 is reached in nearly every stage, only the scan (875) and mask shear (864) have slack.",
+   "lesson": "A qubit-cap parameter in a public builder is an assertion, not a design knob."
+  },
+  "H084": {
+   "id": "H084",
+   "idea": "Q 888 needs a whole-decoder redesign",
+   "family": "qubit reduction",
+   "status": "confirmed",
+   "stage": "built",
+   "outcome": "Confirmed as a scope statement from the per-stage peak profile; the scan spare qubits cannot buy T either (each point test is an independent 12-bit zero test of 11 ANDs).",
+   "lesson": "When every stage peaks at the same width, a one-qubit cut is a redesign of all of them."
+  },
+  "H128": {
+   "id": "H128",
+   "idea": "Characteristic-2 Christoffel-Darboux identity for error values",
+   "family": "decoder architecture",
+   "status": "confirmed",
+   "stage": "model",
+   "outcome": "Confirmed on 20,480 of 20,480 official-sampler shots and 635,680 of 635,680 roots, but it does not remove the preimage stage (see H129).",
+   "lesson": "A verified identity is not yet a cheaper circuit; price the cell and the storage it implies."
+  },
+  "H186": {
+   "id": "H186",
+   "idea": "Zero-safe in-place inversion removes termination logic",
+   "family": "decoder architecture",
+   "status": "confirmed",
+   "stage": "official",
+   "outcome": "Confirmed: -2,509 static Toffolis, quick verify clean; official 3.49872e11 at 0 errors, with 0/1/2 errors per salt from a defect the previous circuit shares.",
+   "lesson": "Compare failing shots against the previous build before blaming the new change."
+  },
+  "H187": {
+   "id": "H187",
+   "idea": "Residual failures are chain poles and double degree drops",
+   "family": "error budget",
+   "status": "confirmed",
+   "stage": "built",
+   "outcome": "Confirmed for the located failures: constructed poles fail 13 of 13 at rows >= 3 (6 of 6 on the stock build); the degree-drop class also fails on every public file tested.",
+   "lesson": "Some rare failures are a floor of the whole public family; constructing the failing inputs proves it."
+  },
+  "H188": {
+   "id": "H188",
+   "idea": "The newer public build has no extra zero-pivot handling",
+   "family": "error budget",
+   "status": "confirmed",
+   "stage": "built",
+   "outcome": "Confirmed negative at gate level for rows 3-15 and by a counting argument for every row: nothing to port.",
+   "lesson": "Before porting \"their fix\", check at gate level that they have one."
+  },
+  "H002": {
+   "id": "H002",
+   "idea": "Deliberate failure budget in dqi",
+   "family": "error budget",
+   "status": "open",
+   "stage": "paper",
+   "outcome": "Only the cost curve was computed; never built (later measurements H021/H081/H112 priced every concrete cutoff as a loss or a wash).",
+   "lesson": "A failure budget is only worth it if the T saving per dropped input class beats +0.46% cost per failed shot."
+  },
+  "H005": {
+   "id": "H005",
+   "idea": "Cut dqi scratch from 52 to ~15 qubits",
+   "family": "qubit reduction",
+   "status": "open",
+   "stage": "paper",
+   "outcome": "Never tested as stated; later width ledgers (H021, H075, H191) found the scratch plateau structural.",
+   "lesson": "Because dqi cost scales with Q^2, one qubit is worth ~860 Toffolis; price every qubit idea against that number first."
+  },
+  "H009": {
+   "id": "H009",
+   "idea": "Asymmetric uncompute: unextract is 1.77x the forward extract",
+   "family": "uncompute/MBU",
+   "status": "open",
+   "stage": "built",
+   "outcome": "Asymmetry measured (about 1.55-1.65x per reverse step, spread over every round); the symmetric original decoder is 3.2x more expensive overall, so going back to symmetry is a loss.",
+   "lesson": "A forward/reverse asymmetry can be the residue of a forward-only speed-up, not waste; compare against the symmetric ancestor before chasing it."
+  },
+  "H044": {
+   "id": "H044",
+   "idea": "Cheaper 12-bit inverse or reverse per-head division",
+   "family": "multiplier rank",
+   "status": "open",
+   "stage": "model",
+   "outcome": "(b) reverse division is a no-go; (a) a flip search found nothing below the current 25/15 product ranks but is too weak to certify.",
+   "lesson": "Kernel-level gains need a proven lower rank; weak local searches neither find nor exclude one."
+  },
+  "H045": {
+   "id": "H045",
+   "idea": "A decoder architecture at x0.8 of the frontier",
+   "family": "decoder architecture",
+   "status": "open",
+   "stage": "paper",
+   "outcome": "Ranking derived: no architecture reaches x0.8; the one open row (lean in-place Euclid) was later corrected and refuted (H046: 3,570 multiplications, more than the lineage).",
+   "lesson": "First-principles rankings omit terms (Bezout updates, half-Euclid); recount every row before trusting the only survivor."
+  },
+  "H063": {
+   "id": "H063",
+   "idea": "Own dqi generator: lean layout to Q <= 896",
+   "family": "qubit reduction",
+   "status": "open",
+   "stage": "official",
+   "outcome": "Partly built: three of seven steps took Q 1,016 -> 968 with mean T -5k and an official PASS; the remaining steps were not built.",
+   "lesson": "Own-generator qubit parity is a multi-step layout job; each stage has its own peak."
+  },
+  "H064": {
+   "id": "H064",
+   "idea": "Rare value errors are not extraction zero pivots",
+   "family": "error budget",
+   "status": "open",
+   "stage": "built",
+   "outcome": "First half confirmed at small sizes (77 zero-pivot shots, 0 value errors); the L-inverse kernel is exhaustively clean over all 2^24 inputs, so that suspect is refuted and the cause stays open.",
+   "lesson": "Exhaustive kernel tests are cheap and remove suspects; rare full-size errors need stage bisection on failing shots."
+  },
+  "H065": {
+   "id": "H065",
+   "idea": "L inverse at 170 Toffolis instead of 192",
+   "family": "multiplier rank",
+   "status": "open",
+   "stage": "model",
+   "outcome": "Kernel costs measured in the public circuit; not built in the own generator.",
+   "lesson": "Tag trees of public circuits reveal kernel costs exactly; two scalings by the same value share a joint product."
+  },
+  "H066": {
+   "id": "H066",
+   "idea": "Double-node homogeneous extraction",
+   "family": "decoder architecture",
+   "status": "open",
+   "stage": "model",
+   "outcome": "Gate passed on paper: the frontier 281 = 182 + 99 is two one-way chains with no return chain (0 mismatches / 28,925 chains); gain revised to -28k..-46k mean T; not built.",
+   "lesson": "The saving in the frontier reverse pass is the missing return trip of the scale chain, not per-step measurement."
+  },
+  "H067": {
+   "id": "H067",
+   "idea": "Convert stage needs K-level sweeps",
+   "family": "decoder architecture",
+   "status": "open",
+   "stage": "model",
+   "outcome": "Frontier anatomy measured (60.7k/62.6k per direction), own model derived, not built; <= 60k is not reachable by kernel swaps.",
+   "lesson": "Kernel swaps close part of a stage gap; the rest needs a reformulation at the smaller field level."
+  },
+  "H095": {
+   "id": "H095",
+   "idea": "GF(2^24) multiplication of bilinear rank <= 97",
+   "family": "multiplier rank",
+   "status": "open",
+   "stage": "model",
+   "outcome": "No formula of rank <= 98 found; the public 99 = 11 x 9 tower matches the best in the literature and no term is removable.",
+   "lesson": "Improving mu_2(24) below 99 would be a new mathematical result, not an engineering task."
+  },
+  "H096": {
+   "id": "H096",
+   "idea": "GF(4^12) rank <= 32 (GF(2^24) rank <= 96)",
+   "family": "multiplier rank",
+   "status": "open",
+   "stage": "model",
+   "outcome": "Not found: exhaustive one-point completion over 5,592,405 points and flip-graph searches (4.97e10 and 2.4e11 flips) stay at 33 / 99; calibration shows the searches are too weak at this size.",
+   "lesson": "Calibrate a tensor search on a known smaller case before trusting a negative result."
+  },
+  "H103": {
+   "id": "H103",
+   "idea": "Q 888 rebuild plus a cheaper norm",
+   "family": "qubit reduction",
+   "status": "open",
+   "stage": "model",
+   "outcome": "Narrowed: the 6-bit norms cannot beat the bilinear count (no [12,5,5] or [14,6,6] binary code); the 12-bit norm at 36 is not excluded but has no construction; one reallocation covers 132 of 1,118 peak allocations.",
+   "lesson": "Coding-theory bounds decide quickly whether a quadratic program can beat a bilinear one."
+  },
+  "H124": {
+   "id": "H124",
+   "idea": "Extractor with one 24-bit scratch word (Q <= 866)",
+   "family": "qubit reduction",
+   "status": "open",
+   "stage": "paper",
+   "outcome": "Paper only: the best scale-free variant found costs +59k T (x1.099) against a break-even of +19.6k.",
+   "lesson": "A 24-qubit saving in dqi is worth ~19.6k Toffolis; scale-free chains cost three times that."
+  },
+  "H139": {
+   "id": "H139",
+   "idea": "Trace-of-inverse scan cell in <= 29 ANDs",
+   "family": "multiplier rank",
+   "status": "open",
+   "stage": "model",
+   "outcome": "Open with gap [10, 34]: best known route 34 ANDs (+19,961 T, a loss); the (D, N) form needs 64-70 and is refuted by count.",
+   "lesson": "The idea lives or dies on a multiplicative-complexity gap nobody has closed."
+  },
+  "H158": {
+   "id": "H158",
+   "idea": "Inverse-value scan on a stored (D, W) pair",
+   "family": "decoder architecture",
+   "status": "open",
+   "stage": "paper",
+   "outcome": "Paper only: break-even is 29.04 ANDs per cell; both gates are open (the first is H139).",
+   "lesson": "Write the two gates that must both pass before spending build time."
+  },
+  "H171": {
+   "id": "H171",
+   "idea": "Own dqi generator with a double-node step",
+   "family": "decoder architecture",
+   "status": "open",
+   "stage": "official",
+   "outcome": "Own circuit passes verification at Q 890 with static 374,780; the <= 369,570 claim is not reached; official cost 0.46% below stock v12 and 3.66% above the public best.",
+   "lesson": "Reproducing a public step from its gates gets within a few percent; the tail logic holds the rest."
+  },
+  "H192": {
+   "id": "H192",
+   "idea": "Closed form for the extractor final carry",
+   "family": "qubit reduction",
+   "status": "open",
+   "stage": "paper",
+   "outcome": "Not run; low priority because its enabling partner (narrow extractor closings) is missing; alone it gains 0 qubits.",
+   "lesson": "An enabler is worth nothing until its partner exists."
+  },
+  "H195": {
+   "id": "H195",
+   "idea": "Last two words are rational places x = 0 and x = infinity",
+   "family": "decoder architecture",
+   "status": "open",
+   "stage": "model",
+   "outcome": "Mechanism decoded at gate level; value model, port and build not done.",
+   "lesson": "Evaluating a continued fraction at 0 and infinity uses 12-bit instead of 24-bit arithmetic."
+  },
+  "H173": {
+   "id": "H173",
+   "idea": "Three shared GF(16) places in the joint kernel (186 -> 180)",
+   "family": "multiplier rank",
+   "status": "on_hold",
+   "stage": "paper",
+   "outcome": "Not searched: a parameter count predicts ~0.01 solutions per value.",
+   "lesson": "A parameter count is a cheap filter before a search."
+  },
+  "H123": {
+   "id": "H123",
+   "idea": "Two-ended pivoting repairs degree drops of a blocked frame",
+   "family": "error budget",
+   "status": "superseded",
+   "stage": "model",
+   "outcome": "Closed as moot when H122 was refuted; only the input rate was measured (31 of 8,000 shots have a degree drop, 0.39%).",
+   "lesson": "Do not design the repair before the thing it repairs has passed its gate."
+  },
+  "H006": {
+   "id": "H006",
+   "idea": "Loader-aware angle rounding and a Lambda penalty",
+   "family": "loader synthesis",
+   "status": "refuted",
+   "stage": "official",
+   "outcome": "(b) refuted: lambda_eff has a floor of 46.786 and the frontier is 0.22% above it; (a) stays an idea: the only exact freedom is one gauge bit per row, any other bit flip gives error_2 28-126 mHa against a 20 mHa gate.",
+   "lesson": "The public words are already loader-coded and sit exactly on the accuracy gates; post-hoc bit edits are not available, only retraining with code constraints."
+  },
+  "H040": {
+   "id": "H040",
+   "idea": "Redundant Toffolis in the public ANGLE loaders",
+   "family": "peephole/local rewrite",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "0 of 4,097 (maoxin v22) and 0 of 4,123 (s002) Toffolis are zero, affine or duplicate; every AND vector is linearly independent of the others and the inputs.",
+   "lesson": "Public chemistry loaders have zero GF(2)-redundant ANDs; savings need a different product decomposition, not a peephole."
+  },
+  "H098": {
+   "id": "H098",
+   "idea": "Word/loader co-design at refit level",
+   "family": "loader synthesis",
+   "status": "refuted",
+   "stage": "model",
+   "outcome": "Deleting one product changes >= 2,344 word bits including MSBs; zeroing even the lightest two-body row costs lambda_eff +0.40% against the ~0.7% a freed block could save.",
+   "lesson": "Every loader product is a dense rank-2 term over all rows; there is no local word/loader trade."
+  },
+  "H115": {
+   "id": "H115",
+   "idea": "Re-pair word columns to lower plane rank",
+   "family": "loader synthesis",
+   "status": "refuted",
+   "stage": "model",
+   "outcome": "Bits 1-7 are full rank (15) in every column, plain and XOR; only the LSB is coded, so re-pairing can recover at most ~0.2% of cost.",
+   "lesson": "Seven of eight bit planes of the public words are incompressible over GF(2)."
+  },
+  "H116": {
+   "id": "H116",
+   "idea": "Tensor decomposition solver for fewer loader products",
+   "family": "loader synthesis",
+   "status": "refuted",
+   "stage": "model",
+   "outcome": "Corrected counting floor is ~190, at or above the public 189; a search found no 188; remaining headroom by count is ~0.45% of cost in k1-k3 only.",
+   "lesson": "Public loaders for the generic angle circuits are already at the counting bound; fewer products need different words."
+  },
+  "H117": {
+   "id": "H117",
+   "idea": "Fixed-word slack: free low bits or dropped weight columns",
+   "family": "loader synthesis",
+   "status": "refuted",
+   "stage": "model",
+   "outcome": "Freeing 830 entries (lightest 2%) buys <= 0.08% cost while error_1 goes 20 -> 53.99 mHa and error_2 +1.5 mHa; about 7x worse than removing a whole leaf.",
+   "lesson": "error_1 is far more sensitive than error_2 to word edits because the one-body rows are fixed eigenvector encodings."
+  },
+  "H133": {
+   "id": "H133",
+   "idea": "A shape cell below 288 M with repairable words",
+   "family": "table shape/precision",
+   "status": "refuted",
+   "stage": "model",
+   "outcome": "Every cell below 288 M changes the word table: fixed-word floors for C/B/R drops are 28.9 / 84-163 / 106-132 mHa against the 20 mHa gate.",
+   "lesson": "The price atlas has cheap cells (e.g. R 7 at 276 M), but none is reachable without public-grade re-rounding."
+  },
+  "H134": {
+   "id": "H134",
+   "idea": "Lower-information (entropy-coded) word table",
+   "family": "loader synthesis",
+   "status": "refuted",
+   "stage": "model",
+   "outcome": "Measured entropy of the loaded XOR words is 6.87 of 7 bits; an ideal coder saves <= ~1.0% of T before decoder costs.",
+   "lesson": "Measure the entropy before designing a coded loader; the public words are nearly incompressible."
+  },
+  "H135": {
+   "id": "H135",
+   "idea": "Chemistry verifier prices something below what the public design pays",
+   "family": "verifier semantics",
+   "status": "refuted",
+   "stage": "paper",
+   "outcome": "Line-by-line reading of the verifier found nothing: shape, tree, workspace cap (128 qubits) and measurement-based uncompute are all already used by the public loaders.",
+   "lesson": "Read the verifier source completely once; it closes a whole class of \"maybe the scorer allows...\" ideas."
+  },
+  "H136": {
+   "id": "H136",
+   "idea": "Parity relations on the loaded delta planes",
+   "family": "loader synthesis",
+   "status": "refuted",
+   "stage": "model",
+   "outcome": "Row-wise form refuted: error_2 fine (19.871) but CCX per pass 5,024 -> 5,425 (+401); the block-affine form gives -20 CCX for 5 relations (~0.05% of cost each) and is open but marginal.",
+   "lesson": "A rank drop in one plane can raise the rank of the neighbouring planes; measure the synthesised loader, not the plane."
+  },
+  "H137": {
+   "id": "H137",
+   "idea": "Lattice / Hessian-compensated rounding",
+   "family": "refit/rounding",
+   "status": "refuted",
+   "stage": "model",
+   "outcome": "The Hessian is diagonal per pair: mean interaction 4.9e-6 to 1.2e-5 mHa^2 against a mean diagonal of 0.016 (three orders smaller); nothing to decorrelate.",
+   "lesson": "The rounding stall is a budget problem (a sum of nearly separable per-word damages), not a search problem."
+  },
+  "H161": {
+   "id": "H161",
+   "idea": "Mass-aware word precision (free low bits)",
+   "family": "loader synthesis",
+   "status": "refuted",
+   "stage": "model",
+   "outcome": "No table with >= 5% freed bits passes the gates (5%: error_2 20.059 after 2,500 refit steps, lambda_eff 48.05), and with the public bilinear forms 0 of 189 products can be dropped.",
+   "lesson": "error_1^2 is 15x more sensitive than error_2^2 to word edits; rank candidate bits by curvature, not by mass."
+  },
+  "H162": {
+   "id": "H162",
+   "idea": "Extra weight columns as accuracy slack",
+   "family": "refit/rounding",
+   "status": "refuted",
+   "stage": "model",
+   "outcome": "Gain 0.011 mHa (19.868 vs 19.857).",
+   "lesson": "The error lives in the vectors, not the weights."
+  },
+  "H196": {
+   "id": "H196",
+   "idea": "Fewer rows: shape (6, 143, 59) at brot 8",
+   "family": "table shape/precision",
+   "status": "refuted",
+   "stage": "model",
+   "outcome": "Kill criterion hit: best continuous error_2 57.66 mHa (x3.8 the criterion) after ~2,100 L-BFGS iterations, before rounding; still descending slowly.",
+   "lesson": "Dropping groups and re-fitting with L-BFGS does not reach a new shape; it needs a much stronger trainer and a loader generator that scales with rows."
+  },
+  "H010": {
+   "id": "H010",
+   "idea": "lambda_eff has an exact floor and the frontier sits on it",
+   "family": "verifier semantics",
+   "status": "confirmed",
+   "stage": "official",
+   "outcome": "Confirmed by proof and measurement; the frontier (46.891) is only 0.22% above the floor, so the lambda lever is closed.",
+   "lesson": "All chemistry competition is in T*Q; do not spend training effort on lowering Lambda."
+  },
+  "H193": {
+   "id": "H193",
+   "idea": "No contract-level jump at fixed words; only brot 7 with B <= 64 prices near the leader gap",
+   "family": "table shape/precision",
+   "status": "confirmed",
+   "stage": "official",
+   "outcome": "Part (a) confirmed on a measured ledger (T 14,706 = angles 8,044 + inner 4,095 + Givens 2,250 + outer 317; Q 427); part (b) is a formula price only: plain 7-bit rounding gives 397 mHa.",
+   "lesson": "The public shape is the formula optimum for its capacity; every cut > 3% needs a word optimiser that reaches 20 mHa at 7 bits."
+  },
+  "H053": {
+   "id": "H053",
+   "idea": "Continuation shrink of one group or four copies",
+   "family": "table shape/precision",
+   "status": "open",
+   "stage": "model",
+   "outcome": "In progress when last recorded: continuous refit reaches 17.54 mHa but 8-bit rounding gives 22.55-41.45 mHa against the 20 mHa gate; rounding is the binding step.",
+   "lesson": "The continuous optimum is not the obstacle in chemistry; 8-bit rounding of the angle words is."
+  },
+  "H054": {
+   "id": "H054",
+   "idea": "Progressive-freeze Babai rounding",
+   "family": "refit/rounding",
+   "status": "open",
+   "stage": "model",
+   "outcome": "Two-body criterion not met with the default chain (22.45 mHa, rounding noise^2 saturates near 200 mHa^2 against a budget of 92); the one-body part works (error_1 16.42 mHa vs 52.12 nearest).",
+   "lesson": "Babai rounding fixes the one-body rows easily but the two-body rounding noise is a budget problem, not an ordering problem."
+  },
+  "H120": {
+   "id": "H120",
+   "idea": "k1-k3 loaders sit above the counting floor",
+   "family": "loader synthesis",
+   "status": "open",
+   "stage": "model",
+   "outcome": "Counted only; a 20 CPU-minute search found 0 reductions from 213.",
+   "lesson": "A counting floor says where headroom is, not that a solver can reach it."
+  },
+  "H125": {
+   "id": "H125",
+   "idea": "7-bit (brot 7) table by staged rounding",
+   "family": "table shape/precision",
+   "status": "open",
+   "stage": "model",
+   "outcome": "Kill criterion hit on the easiest instance: 10 LSB planes were repaired from 41.5/116 mHa only to error_2 20.78-21.33 mHa in ~8 CPU-hours; plain 7-bit rounding gives 397/1,740 mHa.",
+   "lesson": "The verifier formula rewards 7-bit words by ~8%, but getting there needs an optimiser far stronger than staged rounding plus greedy repair."
+  },
+  "H126": {
+   "id": "H126",
+   "idea": "Remove precision as whole bit planes",
+   "family": "table shape/precision",
+   "status": "open",
+   "stage": "model",
+   "outcome": "Not reached even at 10 planes: best repair error_2 20.78 mHa against the 20 mHa gate; the damage proxy over-estimates by 2x.",
+   "lesson": "The public table has no spare accuracy: even 10 zeroed planes cannot be bought back with CPU-scale tools."
+  },
+  "H003": {
+   "id": "H003",
+   "idea": "A cheaper accuracy-feasible (R,B,C,brot,J) shape than the frontier",
+   "family": "table shape/precision",
+   "status": "on_hold",
+   "stage": "model",
+   "outcome": "No neighbouring shape is feasible while the words are fixed; with a warm start accuracy was reached but the net gain was <= 0.6% and loader-dependent.",
+   "lesson": "In chemistry the shape cannot be changed without retraining the words and re-synthesising the loaders; the formula saving alone is not the gain."
+  },
+  "H041": {
+   "id": "H041",
+   "idea": "Free-kernel search saves a product per loader",
+   "family": "loader synthesis",
+   "status": "on_hold",
+   "stage": "built",
+   "outcome": "Stopped at step 1: our generator is 12-20 CCX per loader behind the public loaders (5 in the address cache, 7-16 in products), so the search has no base to improve.",
+   "lesson": "You cannot out-search a frontier component until your own generator reproduces it; measure the gap first."
+  },
+  "H127": {
+   "id": "H127",
+   "idea": "brot 7 unlocks a compact shape with B <= 128",
+   "family": "table shape/precision",
+   "status": "on_hold",
+   "stage": "paper",
+   "outcome": "Design only; blocked because the 7-bit table it depends on (H125) was not obtained.",
+   "lesson": "The verifier QROAM size rule has a threshold at 75*brot that makes B <= 128 a trap at brot 8 and a win at brot 7."
+  },
+  "H011": {
+   "id": "H011",
+   "idea": "Own ANGLE loader generator at frontier parity",
+   "family": "loader synthesis",
+   "status": "superseded",
+   "stage": "official",
+   "outcome": "Official PASS but behind: first version x1.238 on ANGLES (total cost x1.13), best later version x1.021 of the old frontier; the public line then moved to ~4,089 Toffoli/pass loaders and parity work stopped.",
+   "lesson": "The loader gap comes from sharing products across output directions (a tensor-decomposition problem); a per-direction generator cannot go below ~285 products."
+  },
+  "H102": {
+   "id": "H102",
+   "idea": "Measurement-uncomputable ANDs or affine shortcuts",
+   "family": "peephole/local rewrite",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "invsqrt: 1,542 Toffoli-like ops, 0 hits (one sampled hit was false on the full domain); chemistry: 4,033 CCX, 0 hits.",
+   "lesson": "A sampled hit is not a hit: the one candidate failed for x in [512, 767] on the full domain."
+  },
+  "H141": {
+   "id": "H141",
+   "idea": "invsqrt/dqi verifier or simulator prices something cheaply",
+   "family": "verifier semantics",
+   "status": "refuted",
+   "stage": "built",
+   "outcome": "Nothing found: Q is the highest qubit index + 1, classical bits and classical logic are free and already exploited, and dqi cannot drop the maximum error weight (P(k = 35) = 2.77%).",
+   "lesson": "Classical logic on measurement bits is free and costs no qubits, but the public designs already use it."
+  },
+  "H001": {
+   "id": "H001",
+   "idea": "Classically conditioned Toffolis are charged at their firing rate",
+   "family": "verifier semantics",
+   "status": "confirmed",
+   "stage": "model",
+   "outcome": "Mechanism confirmed on the simulator; the application potential was not measured.",
+   "lesson": "Measure-then-correct turns unconditional Toffolis into half-price conditional ones; check the cost rule in the verifier, not the paper."
+  },
+  "H099": {
+   "id": "H099",
+   "idea": "Transitive dead-value Toffolis",
+   "family": "peephole/local rewrite",
+   "status": "open",
+   "stage": "built",
+   "outcome": "invsqrt: 0 of 1,413 CCX; chemistry angle circuits (15 files): 0; the dqi result is not recorded in the hypothesis file.",
+   "lesson": "The direct dead-write pattern had one public instance; the transitive closure adds none."
+  }
+ }
+}
