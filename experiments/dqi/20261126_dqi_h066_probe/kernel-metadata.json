@@ -1,0 +1,14 @@
+{
+  "id": "qingyu1232/qcc-dqi-h066-chain-20261126",
+  "title": "QCC DQI H066 Chain 20261126",
+  "code_file": "chain_split.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": ["tonylica/quantum-ai-32-85306-task-generators"],
+  "competition_sources": ["google-verifiable-quantum-circuit-compilation"],
+  "kernel_sources": []
+}
