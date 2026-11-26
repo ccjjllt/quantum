@@ -1,0 +1,32 @@
+{
+  "source": {
+    "zip": "submission.zip",
+    "U": [
+      9,
+      127,
+      76
+    ],
+    "W": [
+      9,
+      127,
+      46
+    ]
+  },
+  "seed_e2_mHa": 876.479,
+  "elapsed_s": 724.5,
+  "final_e2_mHa": 37.5457,
+  "evals": 1842,
+  "seconds": 684.1,
+  "ev_s": 2.69,
+  "cont_metrics": {
+    "error_1": 2.872876533540348e-14,
+    "error_2": 0.03754566128227237,
+    "Lambda": 306.93980669917477,
+    "E_SOS": -22144.362159639863,
+    "E_gap": 4.08880963986303,
+    "lambda_eff": 49.933140465101175,
+    "gap_in_domain": true
+  },
+  "kill_rule": "final continuous e2 <= 15 mHa -> GO sel=10; > 15 mHa -> close sel=10",
+  "done": true
+}
