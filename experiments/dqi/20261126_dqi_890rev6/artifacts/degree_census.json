@@ -1,0 +1,122 @@
+{
+ "finish": {
+  "dim24": {
+   "blocks": 16,
+   "degree_hist": {
+    "2": 16
+   },
+   "T_by_degree": {
+    "2": 1584
+   },
+   "capped": 0,
+   "max_monomials": 4496
+  },
+  "gf12": {
+   "blocks": 1,
+   "degree_hist": {
+    "2": 1
+   },
+   "T_by_degree": {
+    "2": 42
+   },
+   "capped": 0,
+   "max_monomials": 204
+  },
+  "f126": {
+   "blocks": 1,
+   "degree_hist": {
+    "2": 1
+   },
+   "T_by_degree": {
+    "2": 126
+   },
+   "capped": 0,
+   "max_monomials": 176
+  }
+ },
+ "unfinish": {
+  "dim24": {
+   "blocks": 16,
+   "degree_hist": {
+    "2": 16
+   },
+   "T_by_degree": {
+    "2": 1584
+   },
+   "capped": 0,
+   "max_monomials": 4774
+  },
+  "f84": {
+   "blocks": 16,
+   "degree_hist": {
+    "3": 16
+   },
+   "T_by_degree": {
+    "3": 1344
+   },
+   "capped": 0,
+   "max_monomials": 487
+  },
+  "gf12": {
+   "blocks": 17,
+   "degree_hist": {
+    "2": 17
+   },
+   "T_by_degree": {
+    "2": 714
+   },
+   "capped": 0,
+   "max_monomials": 30
+  },
+  "other": {
+   "blocks": 147,
+   "degree_hist": {
+    "2": 130,
+    "4": 16,
+    "10": 1
+   },
+   "T_by_degree": {
+    "2": 1541,
+    "4": 128,
+    "10": 23
+   },
+   "capped": 0,
+   "max_monomials": 2018
+  },
+  "and1": {
+   "blocks": 99,
+   "degree_hist": {
+    "1": 2,
+    "2": 97
+   },
+   "T_by_degree": {
+    "1": 2,
+    "2": 97
+   },
+   "capped": 0,
+   "max_monomials": 6
+  },
+  "f25": {
+   "blocks": 1,
+   "degree_hist": {
+    "2": 1
+   },
+   "T_by_degree": {
+    "2": 25
+   },
+   "capped": 0,
+   "max_monomials": 80
+  },
+  "f126": {
+   "blocks": 1,
+   "degree_hist": {
+    "3": 1
+   },
+   "T_by_degree": {
+    "3": 126
+   },
+   "capped": 0,
+   "max_monomials": 772
+  }
+ }
+}
