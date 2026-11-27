@@ -79,7 +79,7 @@ schedule (fewer cells / shared product banks), not a local rewrite.
 
 ## 6. Files / commit
 `README.md`, `main.py`, `kernel-metadata.json`, `artifacts/results.json`,
-`artifacts/kernel/kernel_v1.log`. Committed locally on `codex/dqi-research`; no
+`artifacts/kernel/kernel_v1.jsonl`. Committed locally on `codex/dqi-research`; no
 `.kmb`/`.kmx` downloaded; no GPU.
 
 ## 7. Next step
