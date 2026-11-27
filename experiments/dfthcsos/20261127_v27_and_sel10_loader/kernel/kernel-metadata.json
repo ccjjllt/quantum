@@ -1,0 +1,12 @@
+{
+  "id": "qingyu1232/qcc-chem-sel10-loader-synth-20261127",
+  "title": "QCC Chem Sel10 Loader Synth 20261127",
+  "code_file": "main.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "competition_sources": ["google-verifiable-quantum-circuit-compilation"]
+}

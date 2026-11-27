@@ -1,0 +1,40 @@
+{
+ "shape": [
+  9,
+  105,
+  46
+ ],
+ "rows": 1021,
+ "per_batch": [
+  281,
+  254,
+  255,
+  254,
+  255,
+  254,
+  255,
+  255,
+  254,
+  254,
+  255,
+  255,
+  254,
+  255,
+  255
+ ],
+ "static_sum": 3845,
+ "official": {
+  "toffoli": 7690.0,
+  "toffoli_per_pass": 3845.0,
+  "qubits": 113,
+  "selection_qubits": 10,
+  "persistent_qubits": 35,
+  "temporary_qubits": 68
+ },
+ "recovered_words_match": true,
+ "shots_per_address": 8,
+ "hT_sel10": 6042,
+ "T_total": 13732.0,
+ "v27_T_pass": 3305,
+ "v27_T_total": 13110
+}
