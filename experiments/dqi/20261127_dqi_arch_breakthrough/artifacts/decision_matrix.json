@@ -1,0 +1,75 @@
+{
+ "B1": {
+  "lever": "decoder_return MBU/HMR",
+  "legality": "legal",
+  "dT": -39,
+  "dQ": 0,
+  "cost_e9": 305.0043802555965,
+  "gm_pct": 0.004072645128205821,
+  "verdict": "closed: qccscope A1=0 A2=0 A3=8 A7+0=31; 19,645 HMR already capture MBU-able ANDs; 98.9% syndrome-touching"
+ },
+ "B2": {
+  "lever": "Chien scan 07",
+  "legality": "legal",
+  "dT": 0,
+  "dQ": 0,
+  "cost_e9": 305.0416470113978,
+  "gm_pct": 0.0,
+  "verdict": "closed: 4,026 x (10 CCX + 1 CCZ)=44,297; 10 CCX is the 11-bit AND lower bound; multipoint evaluation is linear but zero test is the cost"
+ },
+ "B3": {
+  "lever": "width / new EEA schedule",
+  "legality": "legal if S ids restored and phase kept",
+  "qubit_arithmetic": "900 = 840 S + 60 work; Q=888 has 48 work (-12), Q=864 has 24 work (-36), Q=852 has 12 work (-48); the #1 273.15B at fixed T is Q=852, i.e. only 12 work qubits",
+  "scenarios": {
+   "900": {
+    "cost_e9": 305.04201217367995,
+    "gm_pct": -3.99029656317218e-05,
+    "work": 60,
+    "T_budget_to_match_base": 316131.22156249994,
+    "dT_headroom": -0.3784375000395812
+   },
+   "888": {
+    "cost_e9": 296.9617882067682,
+    "gm_pct": 0.8988436744859829,
+    "work": 48,
+    "T_budget_to_match_base": 324733.0389497923,
+    "dT_headroom": 8601.438949792297
+   },
+   "864": {
+    "cost_e9": 281.12671841926334,
+    "gm_pct": 2.758795426613081,
+    "work": 24,
+    "T_budget_to_match_base": 343024.3289523654,
+    "dT_headroom": 26892.728952365404
+   },
+   "852": {
+    "cost_e9": 273.3718725986703,
+    "gm_pct": 3.7214158517510088,
+    "work": 12,
+    "T_budget_to_match_base": 352755.0329873165,
+    "dT_headroom": 36623.43298731651
+   }
+  },
+  "observed": "890Q = 50 work (Q=890), mean T=327,944 (+11,812 vs 900Q), cost 309.447B; 10-work cut costs 1.18k T/work",
+  "verdict": "highest potential but no construction: #1 needs 48 fewer work ids (12 work total) or -33,051 T at Q=900; H124 Q<=866 (26 work) +59k T is a loss; H103 Q888 (48 work) no construction; H005 scratch structural; a 3-word EEA saves only 12 work (Q=888) not #1"
+ },
+ "B4": {
+  "lever": "03 EEA + optimal GF12 multiplier",
+  "legality": "legal",
+  "dT_min": -5300,
+  "dT_max": -11800,
+  "dQ": 0,
+  "cost_e9_min": 299.92793099824377,
+  "cost_e9_max": 293.6559446510108,
+  "gm_pct_min": 0.56512749042823,
+  "gm_pct_max": 1.276055959318212,
+  "verdict": "theoretical <=3%: 738 GF12 +154 dim24 = 1,046-1,200 12-bit equiv vs EEA lower bound 920; 36-CCX multiplier saves 4.4k; no EEA source; all known EEA implementations worse (397k/5.7M)"
+ },
+ "target": {
+  "dqi_cost_e9": 273.15,
+  "delta_pct": -10.45485012418852,
+  "T_at_900": 283080.17615237425,
+  "Q_at_fixed_T": 851.6541820052195
+ }
+}
