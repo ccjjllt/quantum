@@ -1,0 +1,107 @@
+{
+ "kernel": {
+  "slug": "qingyu1232/qcc-dqi-finish-bridge-20261127",
+  "version": 5,
+  "status": "COMPLETE"
+ },
+ "base889": {
+  "Q": 889,
+  "static": 333684,
+  "mean_T": 333238.7404785156,
+  "value_errors": 0,
+  "phase_errors": 0,
+  "shots": 4096,
+  "cost": 313736996829.71094
+ },
+ "ledger": {
+  "top_totals": {
+   "key_fwd": 90647,
+   "finish_fwd": 43632,
+   "scan": 44286,
+   "finish_ret": 49032,
+   "key_ret": 106143
+  },
+  "exclusive_sum": 333740,
+  "finish_fwd_exclusive": {
+   "scalar_div": 132,
+   "xor_product": 26544,
+   "product": 9108,
+   "divide_deferred": 1536,
+   "multi_div": 2880,
+   "fwalk": 2208,
+   "jet_prefix": 1224
+  },
+  "finish_ret_exclusive": {
+   "product": 10692,
+   "multi_div": 3072,
+   "pay_division": 552,
+   "xor_product": 26544,
+   "scalar_div": 252,
+   "restore_divide": 2208,
+   "fwalk": 3624,
+   "restore_shared": 2088
+  },
+  "finish_fwd_inclusive": {
+   "finish_fwd": 43632,
+   "scalar_div": 300,
+   "finish_map": 43632,
+   "xor_product": 26544,
+   "fwalk": 38526,
+   "product": 9108,
+   "divide_deferred": 2328,
+   "multi_div": 5256,
+   "centre_fused": 2166,
+   "emit_prefix": 2376,
+   "mul_keep": 42,
+   "final_cells": 2688,
+   "top_trace": 672,
+   "jet_prefix": 2016
+  }
+ },
+ "boundary": {
+  "shots": 2048,
+  "key_Q": 889,
+  "b4_Q": 900,
+  "m_shape": [
+   2048,
+   889
+  ],
+  "b4_shape": [
+   2048,
+   900
+  ],
+  "m_to_b": {
+   "bad_bits": 864,
+   "out_bits": 900,
+   "rank": 865
+  },
+  "b_to_m": {
+   "bad_bits": 864,
+   "out_bits": 889,
+   "rank": 865
+  },
+  "m_seconds": 3.8,
+  "b4_seconds": 4.7
+ },
+ "pathA_arithmetic": {
+  "mliston_key_fwd": 90647,
+  "b4_04_12": 118691,
+  "mliston_key_ret": 106143,
+  "hybrid_static": 315481,
+  "hybrid_mean_at_900": 312671.7,
+  "hybrid_cost_at_900": 301703469403.4733,
+  "vs_4b_pct": -1.0943350328159518,
+  "note": "04..12 includes 05 (2,893) + D16 (850); 115,798 omits 05. Q889/890 not supported: 4b stage03 peak 900."
+ },
+ "pathB": {
+  "xor_product_pair": 53088,
+  "product_pair": 19800,
+  "multi_div_pair": 5952,
+  "restore_pair": 4848,
+  "fwalk_pair": 5832,
+  "divide_deferred_fwd": 1536,
+  "jet_prefix_fwd": 1224,
+  "reverse_excess": 5400,
+  "target": ">=10k needs >=20% of the 53,088 xor_product pair or a new interpolation schedule"
+ }
+}
