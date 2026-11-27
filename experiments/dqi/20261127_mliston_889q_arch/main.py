@@ -272,6 +272,13 @@ def main():
     find_inputs()
     cpus = sorted(os.sched_getaffinity(0)) if hasattr(os, "sched_getaffinity") else [0]
     SUMMARY["cpus"] = cpus
+    # v1 (no per-variant /tmp yet): cap889 failed, cap890 built (Q890 333,124.7 T),
+    # cap892/896 failed on the shared /tmp/conf_build.  v2: base889, tail15, tail19,
+    # retain32.  v3: base889 + tail19 with the fusion_hook finish markers.
+    # Re-run any row by replacing this list, e.g.:
+    #   ("cap890", 890, 8, 17, "timed-mask")
+    #   ("tail15", 889, 8, 15, "timed-mask")
+    #   ("retain32", 889, 32, 17, "timed-mask")
     variants = [
         ("base889", 889, 8, 17, "timed-mask"),
         ("tail19", 889, 8, 19, "timed-mask"),
