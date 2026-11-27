@@ -1,0 +1,178 @@
+{
+ "shape": [
+  9,
+  105,
+  46
+ ],
+ "rows": 1021,
+ "per_loader": [
+  {
+   "products": 553,
+   "cache": 68,
+   "toffoli": 587,
+   "qubits": 113,
+   "instructions": 35372,
+   "monomials": 68,
+   "toffoli_products": 519,
+   "k": 0
+  },
+  {
+   "products": 480,
+   "cache": 68,
+   "toffoli": 518,
+   "qubits": 113,
+   "instructions": 30847,
+   "monomials": 68,
+   "toffoli_products": 450,
+   "k": 1
+  },
+  {
+   "products": 480,
+   "cache": 68,
+   "toffoli": 518,
+   "qubits": 113,
+   "instructions": 30561,
+   "monomials": 68,
+   "toffoli_products": 450,
+   "k": 2
+  },
+  {
+   "products": 480,
+   "cache": 68,
+   "toffoli": 518,
+   "qubits": 113,
+   "instructions": 30305,
+   "monomials": 68,
+   "toffoli_products": 450,
+   "k": 3
+  },
+  {
+   "products": 480,
+   "cache": 68,
+   "toffoli": 518,
+   "qubits": 113,
+   "instructions": 30407,
+   "monomials": 68,
+   "toffoli_products": 450,
+   "k": 4
+  },
+  {
+   "products": 480,
+   "cache": 68,
+   "toffoli": 518,
+   "qubits": 113,
+   "instructions": 30561,
+   "monomials": 68,
+   "toffoli_products": 450,
+   "k": 5
+  },
+  {
+   "products": 480,
+   "cache": 68,
+   "toffoli": 518,
+   "qubits": 113,
+   "instructions": 30621,
+   "monomials": 68,
+   "toffoli_products": 450,
+   "k": 6
+  },
+  {
+   "products": 480,
+   "cache": 68,
+   "toffoli": 518,
+   "qubits": 113,
+   "instructions": 30913,
+   "monomials": 68,
+   "toffoli_products": 450,
+   "k": 7
+  },
+  {
+   "products": 480,
+   "cache": 68,
+   "toffoli": 518,
+   "qubits": 113,
+   "instructions": 30271,
+   "monomials": 68,
+   "toffoli_products": 450,
+   "k": 8
+  },
+  {
+   "products": 480,
+   "cache": 68,
+   "toffoli": 518,
+   "qubits": 113,
+   "instructions": 30567,
+   "monomials": 68,
+   "toffoli_products": 450,
+   "k": 9
+  },
+  {
+   "products": 480,
+   "cache": 68,
+   "toffoli": 518,
+   "qubits": 113,
+   "instructions": 30481,
+   "monomials": 68,
+   "toffoli_products": 450,
+   "k": 10
+  },
+  {
+   "products": 480,
+   "cache": 68,
+   "toffoli": 518,
+   "qubits": 113,
+   "instructions": 30591,
+   "monomials": 68,
+   "toffoli_products": 450,
+   "k": 11
+  },
+  {
+   "products": 480,
+   "cache": 68,
+   "toffoli": 518,
+   "qubits": 113,
+   "instructions": 30551,
+   "monomials": 68,
+   "toffoli_products": 450,
+   "k": 12
+  },
+  {
+   "products": 480,
+   "cache": 68,
+   "toffoli": 518,
+   "qubits": 113,
+   "instructions": 30317,
+   "monomials": 68,
+   "toffoli_products": 450,
+   "k": 13
+  },
+  {
+   "products": 480,
+   "cache": 68,
+   "toffoli": 518,
+   "qubits": 113,
+   "instructions": 30687,
+   "monomials": 68,
+   "toffoli_products": 450,
+   "k": 14
+  }
+ ],
+ "static_T_pass": 7839,
+ "official": {
+  "toffoli": 15678.0,
+  "toffoli_per_pass": 7839.0,
+  "qubits": 113,
+  "selection_qubits": 10,
+  "persistent_qubits": 35,
+  "temporary_qubits": 68,
+  "recovered_words_match": true
+ },
+ "official_error": null,
+ "code_audit_batch_mismatch": 0,
+ "hT_sel10": 6042,
+ "T_total": 21720.0,
+ "v27_T_pass": 3305,
+ "v27_T_total": 13110,
+ "gate_confirmed_2650": false,
+ "gate_confirmed_2925": false
+}
