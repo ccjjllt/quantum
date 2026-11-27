@@ -1,0 +1,39 @@
+{
+  "source": {
+    "zip": "submission.zip",
+    "U": [
+      9,
+      127,
+      76
+    ],
+    "W": [
+      9,
+      127,
+      46
+    ]
+  },
+  "arms": {
+    "arm1": {
+      "arm": "ARM1_final",
+      "evals": 6050,
+      "e2_mHa": 29.3117,
+      "D": 10.5092,
+      "t": 2096.2,
+      "lam_eff": 48.5806,
+      "Lambda": 290.948,
+      "E_gap": 4.084507
+    }
+  },
+  "elapsed_s": 2102.6,
+  "arm3_error": "Traceback (most recent call last):\n  File \"/kaggle/src/script.py\", line 375, in <module>\n    w = quartic_w(U, w, iters=120)\n  File \"/kaggle/src/script.py\", line 369, in quartic_w\n    _ = vg(y0)\n  File \"/kaggle/src/script.py\", line 366, in vg\n    return jax.value_and_grad(loss)(yy)\n                                    ^^\nNameError: name 'yy' is not defined. Did you mean: 'y'?\n--------------------\nFor simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.\n",
+  "arm2_error": "Traceback (most recent call last):\n  File \"/kaggle/src/script.py\", line 407, in <module>\n    U[r] = Q.T\n    ~^^^\nValueError: could not broadcast input array from shape (76,76) into shape (94,76)\n",
+  "power_law": {
+    "arm1_lbfgs": {
+      "p": 0.4705,
+      "last_e2_mHa": 29.373,
+      "last_evals": 6000,
+      "evals_to_15mHa": 25028.0
+    }
+  },
+  "done": true
+}

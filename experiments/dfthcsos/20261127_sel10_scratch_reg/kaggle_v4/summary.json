@@ -1,0 +1,47 @@
+{
+  "source": {
+    "zip": "submission.zip",
+    "U": [
+      9,
+      127,
+      76
+    ],
+    "W": [
+      9,
+      127,
+      46
+    ]
+  },
+  "arms": {
+    "arm1": {
+      "arm": "ARM1_final",
+      "evals": 113,
+      "e2_mHa": 26.8377,
+      "D": 9.1059,
+      "t": 76.3,
+      "lam_eff": 48.4886,
+      "Lambda": 290.0,
+      "E_gap": 4.082431
+    },
+    "arm3": {
+      "arm": "ARM3_final",
+      "evals": 3235,
+      "e2_mHa": 25.5714,
+      "D": 8.4861,
+      "t": 1343.4,
+      "lam_eff": 48.4377,
+      "Lambda": 289.531,
+      "E_gap": 4.080493
+    }
+  },
+  "elapsed_s": 1348.4,
+  "power_law": {
+    "arm3_lbfgs": {
+      "p": 0.032,
+      "last_e2_mHa": 25.5839,
+      "last_evals": 3200,
+      "evals_to_15mHa": 56448230484.0
+    }
+  },
+  "done": true
+}
