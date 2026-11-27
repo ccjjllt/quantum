@@ -1,0 +1,154 @@
+{
+ "cap877": {
+  "traceback": "key: emit_key_prefix -> ext.prefix -> gf24_nested_norm.inverse_deferred -> reciprocal_scalar_handoffs.live_inverse -> nested_norm_inverse.inverse_twelve_deferred -> tower_inverse.init_norm alloc_qubits(6): allocated 876 + 6 = 882 > 877",
+  "site": "tower_inverse.py:174:init_norm",
+  "allocated": 876,
+  "requested": 6,
+  "max": 877,
+  "census_max_live": 876,
+  "note": "failure is in key/ext_closing, not finish"
+ },
+ "base_census": {
+  "max_live_peak": 889,
+  "records": 2349,
+  "top_sites": [
+   {
+    "site": "nested_norm_inverse.py:33:inverse_six_deferred",
+    "entry": 886,
+    "n": 3,
+    "peak": 889,
+    "count": 149
+   },
+   {
+    "site": "nested_norm_inverse.py:82:inverse_twelve_deferred",
+    "entry": 883,
+    "n": 6,
+    "peak": 889,
+    "count": 116
+   },
+   {
+    "site": "gf24_nested_norm.py:103:inverse_deferred",
+    "entry": 877,
+    "n": 12,
+    "peak": 889,
+    "count": 22
+   },
+   {
+    "site": "gf24_nested_norm.py:269:emit_prefix",
+    "entry": 865,
+    "n": 24,
+    "peak": 889,
+    "count": 130
+   },
+   {
+    "site": "direct_carry_arithmetic.py:37:_adjoint_consume",
+    "entry": 865,
+    "n": 24,
+    "peak": 889,
+    "count": 82
+   },
+   {
+    "site": "direct_carry_arithmetic.py:50:_consume_halves",
+    "entry": 877,
+    "n": 12,
+    "peak": 889,
+    "count": 82
+   },
+   {
+    "site": "rolling_tail.py:45:zero_xor",
+    "entry": 867,
+    "n": 22,
+    "peak": 889,
+    "count": 17
+   },
+   {
+    "site": "fused_crt_synthesis.py:111:emit_prefix",
+    "entry": 865,
+    "n": 24,
+    "peak": 889,
+    "count": 33
+   },
+   {
+    "site": "held_phase_splice.py:119:cross",
+    "entry": 865,
+    "n": 24,
+    "peak": 889,
+    "count": 28
+   },
+   {
+    "site": "terminal_jet_native.py:14:prefix",
+    "entry": 865,
+    "n": 24,
+    "peak": 889,
+    "count": 8
+   },
+   {
+    "site": "npclose.py:31:_body",
+    "entry": 865,
+    "n": 24,
+    "peak": 889,
+    "count": 33
+   },
+   {
+    "site": "npclose.py:44:_body",
+    "entry": 877,
+    "n": 12,
+    "peak": 889,
+    "count": 33
+   },
+   {
+    "site": "npclose.py:57:_body",
+    "entry": 883,
+    "n": 6,
+    "peak": 889,
+    "count": 33
+   },
+   {
+    "site": "tower_inverse.py:174:init_norm",
+    "entry": 865,
+    "n": 12,
+    "peak": 877,
+    "count": 176
+   },
+   {
+    "site": "tower_inverse.py:174:init_norm",
+    "entry": 877,
+    "n": 6,
+    "peak": 883,
+    "count": 190
+   },
+   {
+    "site": "tower_inverse.py:174:init_norm",
+    "entry": 883,
+    "n": 3,
+    "peak": 886,
+    "count": 157
+   },
+   {
+    "site": "phase_inverse12.py:28:_leaf_phase12",
+    "entry": 888,
+    "n": 1,
+    "peak": 889,
+    "count": 32
+   }
+  ]
+ },
+ "ldu_pricing": {
+  "current_24_product_T": 153,
+  "three_product_karatsuba_T": 126,
+  "dT_karatsuba": -27,
+  "width_note": "24-bit output remains; no Q drop",
+  "quantum_source_LDU_T": 294,
+  "dT_LDU": 141,
+  "counts": {
+   "key_24": 214,
+   "finish_24": 102,
+   "total_24": 316,
+   "tower_chain_sites": "12/6/3/1 at 865-888"
+  },
+  "total_dT_LDU_all": 44556,
+  "total_dT_LDU_finish": 14382,
+  "gate": "STOP",
+  "reason": "emit_prefix/npclose/jet_prefix temp is the old-target 24-bit phase copy (product(source,value,temp); swap(value,temp); hmr(temp,mask)), not product scratch. In-place LDU loses the phase mask; a 12-bit temp cannot hold the 24-bit old value. The 12/6/3/1 tower chain also reaches 889. No single-site <=12 schedule."
+ }
+}

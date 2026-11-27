@@ -1,0 +1,34 @@
+NARROW_CONVERTER {'extra_window': 11, 'extra_transpose': False, 'forward_frames': [17, 14, 11], 'transpose_frames': [17, 14]}
+ Traceback (most recent call last):
+  File "/kaggle/working/mliston_t18/cap877/out/build/code/component.py", line 278, in <module>
+    V7.emit(b, S, E, j_min=15, scan_positions=4095, stage=lambda m: None)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/working/mliston_t18/cap877/out/build/fixed_input/runs/20261118T033800Z-dqi-block-source/fusion_hook.py", line 55, in complete
+    key=V.emit_key_prefix(builder,syndromes,j_min=j_min,stage=stage);D,N=key['D'],key['N'];entry=builder.num_allocated_qubits
+  File "/kaggle/working/mliston_t18/cap877/out/build/code/component.py", line 267, in _g
+    _mark(_n); _r = _fn(*_a, **_kw); _end(_n); _key_sink.append(_r); return _r
+                    ~~~^^^^^^^^^^^^
+  File "/kaggle/working/mliston_t18/cap877/out/build/code/confluent_ext.py", line 810, in emit_key_prefix
+    extraction = ext.prefix(builder, heads, carry, stage=stage)
+  File "<complete original fused raw syndrome>", line 5, in prefix
+  File "/tmp/conf_build_cap877/dqi_source/src/controller_work/after_c5/arithmetic_t/gf24_nested_norm.py", line 101, in inverse_deferred
+    norm_masks = Prior.inverse_twelve_deferred(builder, norm)
+  File "/kaggle/working/mliston_t18/cap877/out/build/code/reciprocal_scalar_handoffs.py", line 50, in live_inverse
+    result=inverse(b,word)
+  File "/tmp/conf_build_cap877/dqi_source/src/controller_work/after_c5/arithmetic_t/nested_norm_inverse.py", line 78, in inverse_twelve_deferred
+    reciprocal_norm = init_norm(builder, left, right, info['delta'])
+  File "/tmp/conf_build_cap877/dqi_source/src/controller_work/work/round2/milestone152/source/tower_inverse.py", line 174, in init_norm
+    target = builder.alloc_qubits(len(left))
+  File "/kaggle/working/mliston_t18/cap877/out/build/code/census_alloc.py", line 43, in alloc_qubits
+    r = super().alloc_qubits(n)
+ValueError: Attempted to allocate more qubits than the maximum.
+    allocated: 876
+    requested: 6
+    allocated+requested: 882
+    max: 877
+Exception ignored in atexit callback <function install.<locals>.verify at 0x7a1a31493ce0>:
+Traceback (most recent call last):
+  File "/kaggle/working/mliston_t18/cap877/out/build/code/reciprocal_scalar_handoffs.py", line 58, in verify
+    assert not waiting and sorted(charges)==sorted(origin)
+AssertionError: 
+

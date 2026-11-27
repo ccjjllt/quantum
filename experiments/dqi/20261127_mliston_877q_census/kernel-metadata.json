@@ -1,0 +1,18 @@
+{
+  "id": "qingyu1232/qcc-dqi-877q-census-20261127",
+  "title": "QCC DQI 877Q Census 20261127",
+  "code_file": "main.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "mliston/vqcc-milestone-generators-32-30740"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "kernel_sources": []
+}
