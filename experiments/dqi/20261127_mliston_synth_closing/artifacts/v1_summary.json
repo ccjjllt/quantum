@@ -1,0 +1,101 @@
+{
+ "started": "2026-11-27T06:31:47Z",
+ "builds": {
+  "tag": {
+   "name": "tag",
+   "kind": "tag",
+   "started": "2026-11-27T06:32:04Z",
+   "patch": {
+    "ext": {
+     "patched": 2,
+     "failed": []
+    },
+    "cap": 889
+   },
+   "rc": 1,
+   "log_tail": "{\"exit_code\": 1, \"seconds\": 5.7}\n",
+   "dqi_kmb": false,
+   "full_kmb": false,
+   "seconds": 9.4,
+   "Q": null,
+   "static": null,
+   "sha": null,
+   "delta_static": null
+  },
+  "np24": {
+   "name": "np24",
+   "kind": "np24",
+   "started": "2026-11-27T06:32:04Z",
+   "patch": {
+    "cap": 889
+   },
+   "rc": 0,
+   "log_tail": "{\"exit_code\": 0, \"seconds\": 502.1, \"dqi_sha256\": \"3c03fa53dd86be8e2ea3caa5d37597d371bc49426605a57a6ae8d31adc3c2ef3\", \"match\": true}\n",
+   "driver": {
+    "build_stdout": "NARROW_CONVERTER {'extra_window': 11, 'extra_transpose': False, 'forward_frames': [17, 14, 11], 'transpose_frames': [17, 14]}\nBUILT {\"mode\": \"full\", \"closing_census\": {\"fused_crt_synthesis.py:emit_closing:unguarded\": 33}, \"np\": 1, \"num_qubits\": 889, \"static_toffoli_like\": 333740, \"seconds\": 224.2}",
+    "unretained_sha256": "e5f9cc1169db6630ca9d4210302a50808b1b280ae5707c62fe9a260ae1191a4f",
+    "build_seconds": 226.0,
+    "andmerge": {
+     "census": {
+      "all_blocked_same": 433,
+      "all_blocked": 3451,
+      "all_t2free": 3,
+      "chosen_t2free": 3,
+      "all_t1free": 1,
+      "chosen_t1free": 1
+     },
+     "toffolis_removed": 4
+    },
+    "rankmerge": {
+     "census": {},
+     "toffolis_removed": 0
+    },
+    "unretained_qubits": 889,
+    "unretained_static_toffoli_like": 333740,
+    "retention": {
+     "duplicate_pairs": 3940,
+     "pairs_considered": 3940,
+     "hosted": 52,
+     "hops": 0,
+     "on_extra": 0,
+     "extra_qubits": 0,
+     "toffolis_saved": 52,
+     "new_bits": 52
+    },
+    "qubits": 889,
+    "static_toffoli_like": 333684,
+    "output_sha256": "3c03fa53dd86be8e2ea3caa5d37597d371bc49426605a57a6ae8d31adc3c2ef3",
+    "seconds": 501.4
+   },
+   "np24": {
+    "replaced": 0,
+    "kept": 0
+   },
+   "dqi_kmb": true,
+   "full_kmb": true,
+   "seconds": 507.4,
+   "Q": 889,
+   "static": 333684,
+   "sha": "3c03fa53dd86be8e2ea3caa5d37597d371bc49426605a57a6ae8d31adc3c2ef3",
+   "delta_static": 0,
+   "verify": {
+    "rc": 0,
+    "seconds": 24.2,
+    "status": "PASS",
+    "value_errors": 0,
+    "phase_errors": 0,
+    "toffoli_count": 333238.203125,
+    "num_qubits": 889,
+    "score": 786085873217.2119
+   },
+   "mean_T": 333238.203125,
+   "cost": 313736490923.1108,
+   "cost_vs_base_pct": -2.9598282069720483e-05
+  }
+ },
+ "ledger_tag": {
+  "error": "ValueError: Failed to open file for reading: '/kaggle/working/mliston_t5/tag/out/build/full.kmb'.",
+  "traceback": "Traceback (most recent call last):\n  File \"/kaggle/src/script.py\", line 352, in main\n    SUMMARY[\"ledger_tag\"] = ledger(\"tag\")\n                            ~~~~~~^^^^^^^\n  File \"/kaggle/src/script.py\", line 259, in ledger\n    c = km.Circuit.from_file(str(out / \"build/full.kmb\"))\nValueError: Failed to open file for reading: '/kaggle/working/mliston_t5/tag/out/build/full.kmb'.\n"
+ },
+ "finished": "2026-11-27T06:40:55Z"
+}

@@ -1,0 +1,101 @@
+{
+ "started": "2026-11-27T07:11:47Z",
+ "builds": {
+  "tag": {
+   "name": "tag",
+   "kind": "tag",
+   "started": "2026-11-27T07:12:05Z",
+   "patch": {
+    "ext": {
+     "patched": 2,
+     "failed": []
+    },
+    "cap": 889
+   },
+   "rc": 1,
+   "log_tail": "{\"exit_code\": 1, \"seconds\": 7.2}\n",
+   "dqi_kmb": false,
+   "seconds": 10.1,
+   "Q": null,
+   "static": null,
+   "sha": null,
+   "delta_static": null
+  },
+  "stub": {
+   "name": "stub",
+   "kind": "stub",
+   "started": "2026-11-27T07:12:05Z",
+   "patch": {
+    "cap": 889
+   },
+   "rc": 1,
+   "log_tail": "{\"exit_code\": 0, \"seconds\": 573.3, \"dqi_sha256\": \"54f83bed28d8457f81d643061f7421b5d42fb1ae253ac201473774ebac6805f9\", \"match\": false}\n",
+   "driver": {
+    "build_stdout": "NARROW_CONVERTER {'extra_window': 11, 'extra_transpose': False, 'forward_frames': [17, 14, 11], 'transpose_frames': [17, 14]}\nBUILT {\"mode\": \"full\", \"closing_census\": {}, \"np\": 1, \"num_qubits\": 889, \"static_toffoli_like\": 322520, \"seconds\": 253.5}",
+    "unretained_sha256": "da8ee7d3c799b45e7b4e2b8e2883f939dfce8e0b25303207b8619aa162e43eaf",
+    "build_seconds": 255.9,
+    "andmerge": {
+     "census": {
+      "all_blocked_same": 433,
+      "all_blocked": 2956,
+      "all_t2free": 3,
+      "chosen_t2free": 3,
+      "all_t1free": 1,
+      "chosen_t1free": 1
+     },
+     "toffolis_removed": 4
+    },
+    "rankmerge": {
+     "census": {},
+     "toffolis_removed": 0
+    },
+    "unretained_qubits": 889,
+    "unretained_static_toffoli_like": 322520,
+    "retention": {
+     "duplicate_pairs": 3445,
+     "pairs_considered": 3445,
+     "hosted": 52,
+     "hops": 0,
+     "on_extra": 0,
+     "extra_qubits": 0,
+     "toffolis_saved": 52,
+     "new_bits": 52
+    },
+    "qubits": 889,
+    "static_toffoli_like": 322464,
+    "output_sha256": "54f83bed28d8457f81d643061f7421b5d42fb1ae253ac201473774ebac6805f9",
+    "seconds": 572.7
+   },
+   "stub": {
+    "stubbed": 33,
+    "kept": 0
+   },
+   "dqi_kmb": true,
+   "seconds": 578.5,
+   "Q": 889,
+   "static": 322464,
+   "sha": "54f83bed28d8457f81d643061f7421b5d42fb1ae253ac201473774ebac6805f9",
+   "delta_static": -11220,
+   "verify": {
+    "status": "FAIL",
+    "value_errors": null,
+    "phase_errors": null,
+    "toffoli_count": null,
+    "num_qubits": null,
+    "rc": 1,
+    "error": "Effective error rate 1.0000 >= 1/16 at log2_delta=-128.0 (empirical=1.0000, value_errors=4096/4096, phase_errors=0/4096)"
+   }
+  }
+ },
+ "ledger_tag": {
+  "error": "ValueError: Failed to open file for reading: '/kaggle/working/mliston_t5v2/tag/out/build/full.kmb'."
+ },
+ "base": {
+  "Q": 889,
+  "static": 333684,
+  "mean_T": 333238.3017578125,
+  "cost": 313736583783.7498,
+  "sha": "3c03fa53dd86be8e2ea3caa5d37597d371bc49426605a57a6ae8d31adc3c2ef3"
+ },
+ "finished": "2026-11-27T07:21:55Z"
+}
