@@ -4,10 +4,11 @@
 mean T 333,238.3, cost 313.736e9, 0/0 at 4,096 official shots) and its stage ledger is
 now exact. The whole +17.1k mean-T gap to `4b572141` is the projective finish
 (`finish_fwd` 43,632 + `finish_ret` 49,032 = 92,664 T) against 4b's 07-field + 09 + 11
-= 70,663 T (+22,001). Every exposed source knob is small: `cap=890` saves only 116 T
-and loses on Q², `first_tail=19` saves 153 T, `first_tail=15` costs 165 T,
-`max_hops=32` is byte-identical. No ≥1k T cut exists in this builder; the 10k target
-requires a new finish/terminal construction, not a knob.**
+= 70,663 T (+22,001). Every exposed source knob is small: `cap=890` saves ~114 mean T
+(394 unretained static) and loses on Q², `first_tail=19` saves 153 T,
+`first_tail=15` costs 165 static T, `max_hops=32` is byte-identical. No ≥1k T cut
+exists in this builder; the 10k target requires a new finish/terminal construction,
+not a knob.**
 
 ## 1. Kernel & verification
 
@@ -65,8 +66,8 @@ terminal-17/rank62 construction, not the extractor, scan or reverse.
 |---|---:|---:|---:|---:|---:|---|
 | **base889** | 889 | 333,684 | 333,238.30 | 313.736e9 | −0.932 % | reference |
 | **tail19** | 889 | 333,519 | 333,084.95 | 313.592e9 | −0.917 % | best knob, −153 T |
-| cap890 | 890 | 333,268 | 333,124.74 | 314.336e9 | −0.995 % | −116 T but Q² +0.225 % |
-| tail15 | 889 | 333,849 | — | — | — | +165 T |
+| cap890 | 890 | 333,268 | 333,124.74 | 314.336e9 | −0.995 % | −114 mean T but Q² +0.225 % |
+| tail15 | 889 | 333,849 | — | — | — | +165 static T |
 | retain32 | 889 | 333,684 | — | — | — | identical kmb |
 
 Break-even at Q=889 is mean T **324,003** (−9,235 T); at Q=890 **323,275** (−9,850 T).
@@ -74,9 +75,10 @@ The #1 cost 273.15e9 needs mean T **290,129** at Q889 (−43,109 T, −12.94 %),
 Q852 at T 315,875 (a 48-work-qubit cut plus a T cut).
 
 **Width is not a T lever here.** The three `num_allocated+24 > cap` decisions cost
-only ~116 T in total; relaxing them to Q890 buys 116 T and costs ~750 T of Q². The
-Turn-14 hope that the narrow path is a 10k T reservoir is false for this builder.
-The atlas H075/H076/H084 already refute Q888/Q889 scratch reclamation.
+only ~114 mean T (394 unretained static) in total; relaxing them to Q890 buys that
+and costs ~750 T of Q². The Turn-14 hope that the narrow path is a 10k T reservoir
+is false for this builder. The atlas H075/H076/H084 already refute Q888/Q889
+scratch reclamation.
 
 **The other named sources do not supply 10k either.**
 - d80 unnormalized pivots / virtual borders: measured 96 + 168 + 308 = 572 T on a
