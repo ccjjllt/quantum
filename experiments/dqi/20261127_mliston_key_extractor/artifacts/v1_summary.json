@@ -1,0 +1,1911 @@
+{
+ "started": "2026-11-27T05:07:11Z",
+ "builds": {
+  "ripple0": {
+   "name": "ripple0",
+   "env": {
+    "DQI_RIPPLE": "0"
+   },
+   "started": "2026-11-27T05:07:28Z",
+   "patch": {
+    "confluent": {
+     "patched": 10,
+     "failed": []
+    },
+    "cap": 889
+   },
+   "rc": 1,
+   "log_tail": "{\"exit_code\": 0, \"seconds\": 535.5, \"dqi_sha256\": \"88eeb20bfb84a2758780fc25c0236fb8fb49966fc0de965dcb013112b9528100\", \"match\": false}\n",
+   "rebuild": {
+    "exit_code": 0,
+    "seconds": 535.5,
+    "argv": [
+     "/usr/bin/env",
+     "-i",
+     "PATH=/usr/bin:/bin",
+     "HOME=/kaggle/working/mliston_t4/ripple0/out/build/home",
+     "OPENBLAS_NUM_THREADS=1",
+     "OMP_NUM_THREADS=1",
+     "MKL_NUM_THREADS=1",
+     "taskset",
+     "-c",
+     "1",
+     "/usr/bin/python3",
+     "-I",
+     "-B",
+     "/kaggle/working/mliston_t4/ripple0/out/repo/runs/20261119T035200Z-dqi-split-finish/jet_terminal17_kit/frozen_entry.py",
+     "--src",
+     "/kaggle/working/mliston_t4/ripple0/out/build/src",
+     "--official",
+     "/kaggle/working/mliston_t4/ripple0/out/repo/official/2026-10-27",
+     "--out",
+     "/kaggle/working/mliston_t4/ripple0/out/build"
+    ],
+    "dqi_sha256": "88eeb20bfb84a2758780fc25c0236fb8fb49966fc0de965dcb013112b9528100",
+    "match": false
+   },
+   "driver_report": {
+    "build_stdout": "NARROW_CONVERTER {'extra_window': 11, 'extra_transpose': False, 'forward_frames': [17, 14, 11], 'transpose_frames': [17, 14]}\nBUILT {\"mode\": \"full\", \"closing_census\": {\"fused_crt_synthesis.py:emit_closing:unguarded\": 33}, \"np\": 1, \"num_qubits\": 889, \"static_toffoli_like\": 333740, \"seconds\": 237.4}",
+    "unretained_sha256": "cec0da0809b8af1f7b076a5306fd0bb9f619a9fe59fcae9f346b8176c909516f",
+    "build_seconds": 239.3,
+    "andmerge": {
+     "census": {
+      "all_blocked_same": 433,
+      "all_blocked": 3451,
+      "all_t2free": 3,
+      "chosen_t2free": 3,
+      "all_t1free": 1,
+      "chosen_t1free": 1
+     },
+     "toffolis_removed": 4
+    },
+    "rankmerge": {
+     "census": {},
+     "toffolis_removed": 0
+    },
+    "unretained_qubits": 889,
+    "unretained_static_toffoli_like": 333740,
+    "retention": {
+     "duplicate_pairs": 3940,
+     "pairs_considered": 3940,
+     "hosted": 52,
+     "hops": 0,
+     "on_extra": 0,
+     "extra_qubits": 0,
+     "toffolis_saved": 52,
+     "new_bits": 52
+    },
+    "qubits": 889,
+    "static_toffoli_like": 333684,
+    "output_sha256": "88eeb20bfb84a2758780fc25c0236fb8fb49966fc0de965dcb013112b9528100",
+    "seconds": 534.8
+   },
+   "stage_trace": [
+    {
+     "name": "gauge_open_in",
+     "alloc": 840,
+     "t": 0.0
+    },
+    {
+     "name": "gauge_open_out",
+     "alloc": 840,
+     "t": 28.31
+    },
+    {
+     "name": "key_fwd_in",
+     "alloc": 840,
+     "t": 28.31
+    },
+    {
+     "name": "sub_confluent_prefix_single_00",
+     "alloc": 864,
+     "t": 32.02
+    },
+    {
+     "name": "sub_confluent_prefix_node_01",
+     "alloc": 864,
+     "t": 32.43
+    },
+    {
+     "name": "sub_confluent_prefix_node_02",
+     "alloc": 864,
+     "t": 33.53
+    },
+    {
+     "name": "sub_confluent_prefix_node_03",
+     "alloc": 864,
+     "t": 34.01
+    },
+    {
+     "name": "sub_confluent_prefix_node_04",
+     "alloc": 864,
+     "t": 34.65
+    },
+    {
+     "name": "sub_confluent_prefix_node_05",
+     "alloc": 864,
+     "t": 35.38
+    },
+    {
+     "name": "sub_confluent_prefix_node_06",
+     "alloc": 864,
+     "t": 36.25
+    },
+    {
+     "name": "sub_confluent_prefix_node_07",
+     "alloc": 864,
+     "t": 37.44
+    },
+    {
+     "name": "sub_confluent_prefix_node_08",
+     "alloc": 864,
+     "t": 38.75
+    },
+    {
+     "name": "sub_confluent_prefix_node_09",
+     "alloc": 865,
+     "t": 40.29
+    },
+    {
+     "name": "sub_confluent_prefix_node_10",
+     "alloc": 865,
+     "t": 41.86
+    },
+    {
+     "name": "sub_confluent_prefix_node_11",
+     "alloc": 865,
+     "t": 43.57
+    },
+    {
+     "name": "sub_confluent_prefix_node_12",
+     "alloc": 865,
+     "t": 45.48
+    },
+    {
+     "name": "sub_confluent_prefix_node_13",
+     "alloc": 865,
+     "t": 48.01
+    },
+    {
+     "name": "sub_confluent_prefix_node_14",
+     "alloc": 865,
+     "t": 50.13
+    },
+    {
+     "name": "sub_confluent_prefix_node_15",
+     "alloc": 865,
+     "t": 53.13
+    },
+    {
+     "name": "sub_confluent_prefix_node_16",
+     "alloc": 865,
+     "t": 56.53
+    },
+    {
+     "name": "sub_end_node_prefix",
+     "alloc": 865,
+     "t": 57.86
+    },
+    {
+     "name": "sub_synthesis_prefix_32",
+     "alloc": 865,
+     "t": 57.91
+    },
+    {
+     "name": "sub_synthesis_prefix_31",
+     "alloc": 865,
+     "t": 57.97
+    },
+    {
+     "name": "sub_synthesis_prefix_30",
+     "alloc": 865,
+     "t": 58.05
+    },
+    {
+     "name": "sub_synthesis_prefix_29",
+     "alloc": 865,
+     "t": 58.15
+    },
+    {
+     "name": "sub_synthesis_prefix_28",
+     "alloc": 865,
+     "t": 58.27
+    },
+    {
+     "name": "sub_synthesis_prefix_27",
+     "alloc": 865,
+     "t": 58.42
+    },
+    {
+     "name": "sub_synthesis_prefix_26",
+     "alloc": 865,
+     "t": 58.6
+    },
+    {
+     "name": "sub_synthesis_prefix_25",
+     "alloc": 865,
+     "t": 58.8
+    },
+    {
+     "name": "sub_synthesis_prefix_24",
+     "alloc": 865,
+     "t": 59.04
+    },
+    {
+     "name": "sub_synthesis_prefix_23",
+     "alloc": 865,
+     "t": 59.36
+    },
+    {
+     "name": "sub_synthesis_prefix_22",
+     "alloc": 865,
+     "t": 59.69
+    },
+    {
+     "name": "sub_synthesis_prefix_21",
+     "alloc": 865,
+     "t": 60.08
+    },
+    {
+     "name": "sub_synthesis_prefix_20",
+     "alloc": 865,
+     "t": 60.5
+    },
+    {
+     "name": "sub_synthesis_prefix_19",
+     "alloc": 865,
+     "t": 60.98
+    },
+    {
+     "name": "sub_synthesis_prefix_18",
+     "alloc": 865,
+     "t": 61.49
+    },
+    {
+     "name": "sub_synthesis_prefix_17",
+     "alloc": 865,
+     "t": 62.07
+    },
+    {
+     "name": "sub_synthesis_prefix_16",
+     "alloc": 865,
+     "t": 62.77
+    },
+    {
+     "name": "sub_synthesis_prefix_15",
+     "alloc": 865,
+     "t": 63.46
+    },
+    {
+     "name": "sub_synthesis_prefix_14",
+     "alloc": 865,
+     "t": 64.2
+    },
+    {
+     "name": "sub_synthesis_prefix_13",
+     "alloc": 865,
+     "t": 65.02
+    },
+    {
+     "name": "sub_synthesis_prefix_12",
+     "alloc": 865,
+     "t": 65.88
+    },
+    {
+     "name": "sub_synthesis_prefix_11",
+     "alloc": 865,
+     "t": 66.81
+    },
+    {
+     "name": "sub_synthesis_prefix_10",
+     "alloc": 865,
+     "t": 67.82
+    },
+    {
+     "name": "sub_synthesis_prefix_09",
+     "alloc": 865,
+     "t": 68.91
+    },
+    {
+     "name": "sub_synthesis_prefix_08",
+     "alloc": 865,
+     "t": 70.07
+    },
+    {
+     "name": "sub_synthesis_prefix_07",
+     "alloc": 865,
+     "t": 71.32
+    },
+    {
+     "name": "sub_synthesis_prefix_06",
+     "alloc": 865,
+     "t": 72.76
+    },
+    {
+     "name": "sub_synthesis_prefix_05",
+     "alloc": 865,
+     "t": 74.23
+    },
+    {
+     "name": "sub_synthesis_prefix_04",
+     "alloc": 865,
+     "t": 75.81
+    },
+    {
+     "name": "sub_synthesis_prefix_03",
+     "alloc": 865,
+     "t": 77.58
+    },
+    {
+     "name": "sub_synthesis_prefix_02",
+     "alloc": 865,
+     "t": 79.34
+    },
+    {
+     "name": "sub_synthesis_prefix_01",
+     "alloc": 865,
+     "t": 81.3
+    },
+    {
+     "name": "sub_synthesis_prefix_00",
+     "alloc": 865,
+     "t": 83.42
+    },
+    {
+     "name": "key_fwd_out",
+     "alloc": 865,
+     "t": 83.42
+    },
+    {
+     "name": "scan_in",
+     "alloc": 865,
+     "t": 108.57
+    },
+    {
+     "name": "scan_out",
+     "alloc": 865,
+     "t": 126.52
+    },
+    {
+     "name": "key_ret_in",
+     "alloc": 865,
+     "t": 161.61
+    },
+    {
+     "name": "sub_end_node_return",
+     "alloc": 866,
+     "t": 194.0
+    },
+    {
+     "name": "sub_confluent_return_node_16",
+     "alloc": 865,
+     "t": 196.58
+    },
+    {
+     "name": "sub_confluent_return_node_15",
+     "alloc": 865,
+     "t": 199.31
+    },
+    {
+     "name": "sub_confluent_return_node_14",
+     "alloc": 865,
+     "t": 201.87
+    },
+    {
+     "name": "sub_confluent_return_node_13",
+     "alloc": 865,
+     "t": 204.43
+    },
+    {
+     "name": "sub_confluent_return_node_12",
+     "alloc": 865,
+     "t": 206.7
+    },
+    {
+     "name": "sub_confluent_return_node_11",
+     "alloc": 865,
+     "t": 208.88
+    },
+    {
+     "name": "sub_confluent_return_node_10",
+     "alloc": 865,
+     "t": 210.89
+    },
+    {
+     "name": "sub_confluent_return_node_09",
+     "alloc": 864,
+     "t": 212.89
+    },
+    {
+     "name": "sub_confluent_return_node_08",
+     "alloc": 864,
+     "t": 214.66
+    },
+    {
+     "name": "sub_confluent_return_node_07",
+     "alloc": 864,
+     "t": 216.3
+    },
+    {
+     "name": "sub_confluent_return_node_06",
+     "alloc": 864,
+     "t": 217.74
+    },
+    {
+     "name": "sub_confluent_return_node_05",
+     "alloc": 864,
+     "t": 219.07
+    },
+    {
+     "name": "sub_confluent_return_node_04",
+     "alloc": 864,
+     "t": 220.26
+    },
+    {
+     "name": "sub_confluent_return_node_03",
+     "alloc": 864,
+     "t": 221.3
+    },
+    {
+     "name": "sub_confluent_return_node_02",
+     "alloc": 864,
+     "t": 222.26
+    },
+    {
+     "name": "sub_confluent_return_node_01",
+     "alloc": 864,
+     "t": 223.73
+    },
+    {
+     "name": "sub_confluent_return_single_00",
+     "alloc": 864,
+     "t": 223.83
+    },
+    {
+     "name": "key_ret_out",
+     "alloc": 840,
+     "t": 224.73
+    },
+    {
+     "name": "gauge_close_in",
+     "alloc": 840,
+     "t": 224.73
+    },
+    {
+     "name": "gauge_close_out",
+     "alloc": 840,
+     "t": 230.97
+    }
+   ],
+   "dqi_kmb": true,
+   "full_kmb": true,
+   "seconds": 543.3,
+   "alloc": {
+    "peak_alloc": 866,
+    "peak_at": "sub_end_node_return",
+    "key_fwd": {
+     "peak_alloc": 865,
+     "peak_at": "sub_confluent_prefix_node_09",
+     "first_alloc": 864,
+     "n_marks": 51
+    },
+    "key_ret": {
+     "peak_alloc": 866,
+     "peak_at": "sub_end_node_return",
+     "first_alloc": 866,
+     "n_marks": 18
+    },
+    "top_alloc_marks": [
+     {
+      "name": "sub_end_node_return",
+      "alloc": 866
+     },
+     {
+      "name": "sub_confluent_prefix_node_09",
+      "alloc": 865
+     },
+     {
+      "name": "sub_confluent_prefix_node_10",
+      "alloc": 865
+     },
+     {
+      "name": "sub_confluent_prefix_node_11",
+      "alloc": 865
+     },
+     {
+      "name": "sub_confluent_prefix_node_12",
+      "alloc": 865
+     },
+     {
+      "name": "sub_confluent_prefix_node_13",
+      "alloc": 865
+     },
+     {
+      "name": "sub_confluent_prefix_node_14",
+      "alloc": 865
+     },
+     {
+      "name": "sub_confluent_prefix_node_15",
+      "alloc": 865
+     },
+     {
+      "name": "sub_confluent_prefix_node_16",
+      "alloc": 865
+     },
+     {
+      "name": "sub_end_node_prefix",
+      "alloc": 865
+     },
+     {
+      "name": "sub_synthesis_prefix_32",
+      "alloc": 865
+     },
+     {
+      "name": "sub_synthesis_prefix_31",
+      "alloc": 865
+     }
+    ]
+   },
+   "static_report": 333684
+  },
+  "carry0": {
+   "name": "carry0",
+   "env": {
+    "DQI_CARRY_ERASE": "0"
+   },
+   "started": "2026-11-27T05:07:28Z",
+   "patch": {
+    "confluent": {
+     "patched": 10,
+     "failed": []
+    },
+    "cap": 889
+   },
+   "rc": 1,
+   "log_tail": "{\"exit_code\": 0, \"seconds\": 974.8, \"dqi_sha256\": \"88eeb20bfb84a2758780fc25c0236fb8fb49966fc0de965dcb013112b9528100\", \"match\": false}\n",
+   "rebuild": {
+    "exit_code": 0,
+    "seconds": 974.8,
+    "argv": [
+     "/usr/bin/env",
+     "-i",
+     "PATH=/usr/bin:/bin",
+     "HOME=/kaggle/working/mliston_t4/carry0/out/build/home",
+     "OPENBLAS_NUM_THREADS=1",
+     "OMP_NUM_THREADS=1",
+     "MKL_NUM_THREADS=1",
+     "taskset",
+     "-c",
+     "2",
+     "/usr/bin/python3",
+     "-I",
+     "-B",
+     "/kaggle/working/mliston_t4/carry0/out/repo/runs/20261119T035200Z-dqi-split-finish/jet_terminal17_kit/frozen_entry.py",
+     "--src",
+     "/kaggle/working/mliston_t4/carry0/out/build/src",
+     "--official",
+     "/kaggle/working/mliston_t4/carry0/out/repo/official/2026-10-27",
+     "--out",
+     "/kaggle/working/mliston_t4/carry0/out/build"
+    ],
+    "dqi_sha256": "88eeb20bfb84a2758780fc25c0236fb8fb49966fc0de965dcb013112b9528100",
+    "match": false
+   },
+   "driver_report": {
+    "build_stdout": "NARROW_CONVERTER {'extra_window': 11, 'extra_transpose': False, 'forward_frames': [17, 14, 11], 'transpose_frames': [17, 14]}\nBUILT {\"mode\": \"full\", \"closing_census\": {\"fused_crt_synthesis.py:emit_closing:unguarded\": 33}, \"np\": 1, \"num_qubits\": 889, \"static_toffoli_like\": 333740, \"seconds\": 429.1}",
+    "unretained_sha256": "cec0da0809b8af1f7b076a5306fd0bb9f619a9fe59fcae9f346b8176c909516f",
+    "build_seconds": 431.9,
+    "andmerge": {
+     "census": {
+      "all_blocked_same": 433,
+      "all_blocked": 3451,
+      "all_t2free": 3,
+      "chosen_t2free": 3,
+      "all_t1free": 1,
+      "chosen_t1free": 1
+     },
+     "toffolis_removed": 4
+    },
+    "rankmerge": {
+     "census": {},
+     "toffolis_removed": 0
+    },
+    "unretained_qubits": 889,
+    "unretained_static_toffoli_like": 333740,
+    "retention": {
+     "duplicate_pairs": 3940,
+     "pairs_considered": 3940,
+     "hosted": 52,
+     "hops": 0,
+     "on_extra": 0,
+     "extra_qubits": 0,
+     "toffolis_saved": 52,
+     "new_bits": 52
+    },
+    "qubits": 889,
+    "static_toffoli_like": 333684,
+    "output_sha256": "88eeb20bfb84a2758780fc25c0236fb8fb49966fc0de965dcb013112b9528100",
+    "seconds": 973.9
+   },
+   "stage_trace": [
+    {
+     "name": "gauge_open_in",
+     "alloc": 840,
+     "t": 0.0
+    },
+    {
+     "name": "gauge_open_out",
+     "alloc": 840,
+     "t": 50.41
+    },
+    {
+     "name": "key_fwd_in",
+     "alloc": 840,
+     "t": 50.41
+    },
+    {
+     "name": "sub_confluent_prefix_single_00",
+     "alloc": 864,
+     "t": 56.92
+    },
+    {
+     "name": "sub_confluent_prefix_node_01",
+     "alloc": 864,
+     "t": 57.47
+    },
+    {
+     "name": "sub_confluent_prefix_node_02",
+     "alloc": 864,
+     "t": 59.45
+    },
+    {
+     "name": "sub_confluent_prefix_node_03",
+     "alloc": 864,
+     "t": 60.29
+    },
+    {
+     "name": "sub_confluent_prefix_node_04",
+     "alloc": 864,
+     "t": 61.38
+    },
+    {
+     "name": "sub_confluent_prefix_node_05",
+     "alloc": 864,
+     "t": 62.7
+    },
+    {
+     "name": "sub_confluent_prefix_node_06",
+     "alloc": 864,
+     "t": 64.27
+    },
+    {
+     "name": "sub_confluent_prefix_node_07",
+     "alloc": 864,
+     "t": 66.38
+    },
+    {
+     "name": "sub_confluent_prefix_node_08",
+     "alloc": 864,
+     "t": 68.74
+    },
+    {
+     "name": "sub_confluent_prefix_node_09",
+     "alloc": 865,
+     "t": 71.46
+    },
+    {
+     "name": "sub_confluent_prefix_node_10",
+     "alloc": 865,
+     "t": 74.55
+    },
+    {
+     "name": "sub_confluent_prefix_node_11",
+     "alloc": 865,
+     "t": 77.62
+    },
+    {
+     "name": "sub_confluent_prefix_node_12",
+     "alloc": 865,
+     "t": 81.34
+    },
+    {
+     "name": "sub_confluent_prefix_node_13",
+     "alloc": 865,
+     "t": 85.59
+    },
+    {
+     "name": "sub_confluent_prefix_node_14",
+     "alloc": 865,
+     "t": 89.47
+    },
+    {
+     "name": "sub_confluent_prefix_node_15",
+     "alloc": 865,
+     "t": 94.76
+    },
+    {
+     "name": "sub_confluent_prefix_node_16",
+     "alloc": 865,
+     "t": 100.59
+    },
+    {
+     "name": "sub_end_node_prefix",
+     "alloc": 865,
+     "t": 102.95
+    },
+    {
+     "name": "sub_synthesis_prefix_32",
+     "alloc": 865,
+     "t": 103.04
+    },
+    {
+     "name": "sub_synthesis_prefix_31",
+     "alloc": 865,
+     "t": 103.16
+    },
+    {
+     "name": "sub_synthesis_prefix_30",
+     "alloc": 865,
+     "t": 103.3
+    },
+    {
+     "name": "sub_synthesis_prefix_29",
+     "alloc": 865,
+     "t": 103.49
+    },
+    {
+     "name": "sub_synthesis_prefix_28",
+     "alloc": 865,
+     "t": 103.72
+    },
+    {
+     "name": "sub_synthesis_prefix_27",
+     "alloc": 865,
+     "t": 104.0
+    },
+    {
+     "name": "sub_synthesis_prefix_26",
+     "alloc": 865,
+     "t": 104.33
+    },
+    {
+     "name": "sub_synthesis_prefix_25",
+     "alloc": 865,
+     "t": 104.73
+    },
+    {
+     "name": "sub_synthesis_prefix_24",
+     "alloc": 865,
+     "t": 105.18
+    },
+    {
+     "name": "sub_synthesis_prefix_23",
+     "alloc": 865,
+     "t": 105.71
+    },
+    {
+     "name": "sub_synthesis_prefix_22",
+     "alloc": 865,
+     "t": 106.32
+    },
+    {
+     "name": "sub_synthesis_prefix_21",
+     "alloc": 865,
+     "t": 107.02
+    },
+    {
+     "name": "sub_synthesis_prefix_20",
+     "alloc": 865,
+     "t": 107.8
+    },
+    {
+     "name": "sub_synthesis_prefix_19",
+     "alloc": 865,
+     "t": 108.65
+    },
+    {
+     "name": "sub_synthesis_prefix_18",
+     "alloc": 865,
+     "t": 109.63
+    },
+    {
+     "name": "sub_synthesis_prefix_17",
+     "alloc": 865,
+     "t": 110.72
+    },
+    {
+     "name": "sub_synthesis_prefix_16",
+     "alloc": 865,
+     "t": 111.9
+    },
+    {
+     "name": "sub_synthesis_prefix_15",
+     "alloc": 865,
+     "t": 113.24
+    },
+    {
+     "name": "sub_synthesis_prefix_14",
+     "alloc": 865,
+     "t": 114.63
+    },
+    {
+     "name": "sub_synthesis_prefix_13",
+     "alloc": 865,
+     "t": 116.16
+    },
+    {
+     "name": "sub_synthesis_prefix_12",
+     "alloc": 865,
+     "t": 117.77
+    },
+    {
+     "name": "sub_synthesis_prefix_11",
+     "alloc": 865,
+     "t": 119.59
+    },
+    {
+     "name": "sub_synthesis_prefix_10",
+     "alloc": 865,
+     "t": 121.52
+    },
+    {
+     "name": "sub_synthesis_prefix_09",
+     "alloc": 865,
+     "t": 123.59
+    },
+    {
+     "name": "sub_synthesis_prefix_08",
+     "alloc": 865,
+     "t": 125.79
+    },
+    {
+     "name": "sub_synthesis_prefix_07",
+     "alloc": 865,
+     "t": 128.2
+    },
+    {
+     "name": "sub_synthesis_prefix_06",
+     "alloc": 865,
+     "t": 130.76
+    },
+    {
+     "name": "sub_synthesis_prefix_05",
+     "alloc": 865,
+     "t": 133.52
+    },
+    {
+     "name": "sub_synthesis_prefix_04",
+     "alloc": 865,
+     "t": 136.39
+    },
+    {
+     "name": "sub_synthesis_prefix_03",
+     "alloc": 865,
+     "t": 139.53
+    },
+    {
+     "name": "sub_synthesis_prefix_02",
+     "alloc": 865,
+     "t": 142.78
+    },
+    {
+     "name": "sub_synthesis_prefix_01",
+     "alloc": 865,
+     "t": 146.26
+    },
+    {
+     "name": "sub_synthesis_prefix_00",
+     "alloc": 865,
+     "t": 149.88
+    },
+    {
+     "name": "key_fwd_out",
+     "alloc": 865,
+     "t": 149.88
+    },
+    {
+     "name": "scan_in",
+     "alloc": 865,
+     "t": 195.82
+    },
+    {
+     "name": "scan_out",
+     "alloc": 865,
+     "t": 228.13
+    },
+    {
+     "name": "key_ret_in",
+     "alloc": 865,
+     "t": 292.86
+    },
+    {
+     "name": "sub_end_node_return",
+     "alloc": 866,
+     "t": 352.12
+    },
+    {
+     "name": "sub_confluent_return_node_16",
+     "alloc": 865,
+     "t": 356.85
+    },
+    {
+     "name": "sub_confluent_return_node_15",
+     "alloc": 865,
+     "t": 361.86
+    },
+    {
+     "name": "sub_confluent_return_node_14",
+     "alloc": 865,
+     "t": 366.5
+    },
+    {
+     "name": "sub_confluent_return_node_13",
+     "alloc": 865,
+     "t": 371.02
+    },
+    {
+     "name": "sub_confluent_return_node_12",
+     "alloc": 865,
+     "t": 375.26
+    },
+    {
+     "name": "sub_confluent_return_node_11",
+     "alloc": 865,
+     "t": 379.24
+    },
+    {
+     "name": "sub_confluent_return_node_10",
+     "alloc": 865,
+     "t": 383.01
+    },
+    {
+     "name": "sub_confluent_return_node_09",
+     "alloc": 864,
+     "t": 386.51
+    },
+    {
+     "name": "sub_confluent_return_node_08",
+     "alloc": 864,
+     "t": 389.89
+    },
+    {
+     "name": "sub_confluent_return_node_07",
+     "alloc": 864,
+     "t": 392.95
+    },
+    {
+     "name": "sub_confluent_return_node_06",
+     "alloc": 864,
+     "t": 395.62
+    },
+    {
+     "name": "sub_confluent_return_node_05",
+     "alloc": 864,
+     "t": 398.07
+    },
+    {
+     "name": "sub_confluent_return_node_04",
+     "alloc": 864,
+     "t": 400.31
+    },
+    {
+     "name": "sub_confluent_return_node_03",
+     "alloc": 864,
+     "t": 402.27
+    },
+    {
+     "name": "sub_confluent_return_node_02",
+     "alloc": 864,
+     "t": 404.04
+    },
+    {
+     "name": "sub_confluent_return_node_01",
+     "alloc": 864,
+     "t": 406.67
+    },
+    {
+     "name": "sub_confluent_return_single_00",
+     "alloc": 864,
+     "t": 406.85
+    },
+    {
+     "name": "key_ret_out",
+     "alloc": 840,
+     "t": 408.52
+    },
+    {
+     "name": "gauge_close_in",
+     "alloc": 840,
+     "t": 408.52
+    },
+    {
+     "name": "gauge_close_out",
+     "alloc": 840,
+     "t": 419.43
+    }
+   ],
+   "dqi_kmb": true,
+   "full_kmb": true,
+   "seconds": 982.6,
+   "alloc": {
+    "peak_alloc": 866,
+    "peak_at": "sub_end_node_return",
+    "key_fwd": {
+     "peak_alloc": 865,
+     "peak_at": "sub_confluent_prefix_node_09",
+     "first_alloc": 864,
+     "n_marks": 51
+    },
+    "key_ret": {
+     "peak_alloc": 866,
+     "peak_at": "sub_end_node_return",
+     "first_alloc": 866,
+     "n_marks": 18
+    },
+    "top_alloc_marks": [
+     {
+      "name": "sub_end_node_return",
+      "alloc": 866
+     },
+     {
+      "name": "sub_confluent_prefix_node_09",
+      "alloc": 865
+     },
+     {
+      "name": "sub_confluent_prefix_node_10",
+      "alloc": 865
+     },
+     {
+      "name": "sub_confluent_prefix_node_11",
+      "alloc": 865
+     },
+     {
+      "name": "sub_confluent_prefix_node_12",
+      "alloc": 865
+     },
+     {
+      "name": "sub_confluent_prefix_node_13",
+      "alloc": 865
+     },
+     {
+      "name": "sub_confluent_prefix_node_14",
+      "alloc": 865
+     },
+     {
+      "name": "sub_confluent_prefix_node_15",
+      "alloc": 865
+     },
+     {
+      "name": "sub_confluent_prefix_node_16",
+      "alloc": 865
+     },
+     {
+      "name": "sub_end_node_prefix",
+      "alloc": 865
+     },
+     {
+      "name": "sub_synthesis_prefix_32",
+      "alloc": 865
+     },
+     {
+      "name": "sub_synthesis_prefix_31",
+      "alloc": 865
+     }
+    ]
+   },
+   "static_report": 333684
+  },
+  "base": {
+   "name": "base",
+   "env": {},
+   "started": "2026-11-27T05:07:28Z",
+   "patch": {
+    "confluent": {
+     "patched": 10,
+     "failed": []
+    },
+    "cap": 889
+   },
+   "rc": 1,
+   "log_tail": "{\"exit_code\": 0, \"seconds\": 983.9, \"dqi_sha256\": \"88eeb20bfb84a2758780fc25c0236fb8fb49966fc0de965dcb013112b9528100\", \"match\": false}\n",
+   "rebuild": {
+    "exit_code": 0,
+    "seconds": 983.9,
+    "argv": [
+     "/usr/bin/env",
+     "-i",
+     "PATH=/usr/bin:/bin",
+     "HOME=/kaggle/working/mliston_t4/base/out/build/home",
+     "OPENBLAS_NUM_THREADS=1",
+     "OMP_NUM_THREADS=1",
+     "MKL_NUM_THREADS=1",
+     "taskset",
+     "-c",
+     "0",
+     "/usr/bin/python3",
+     "-I",
+     "-B",
+     "/kaggle/working/mliston_t4/base/out/repo/runs/20261119T035200Z-dqi-split-finish/jet_terminal17_kit/frozen_entry.py",
+     "--src",
+     "/kaggle/working/mliston_t4/base/out/build/src",
+     "--official",
+     "/kaggle/working/mliston_t4/base/out/repo/official/2026-10-27",
+     "--out",
+     "/kaggle/working/mliston_t4/base/out/build"
+    ],
+    "dqi_sha256": "88eeb20bfb84a2758780fc25c0236fb8fb49966fc0de965dcb013112b9528100",
+    "match": false
+   },
+   "driver_report": {
+    "build_stdout": "NARROW_CONVERTER {'extra_window': 11, 'extra_transpose': False, 'forward_frames': [17, 14, 11], 'transpose_frames': [17, 14]}\nBUILT {\"mode\": \"full\", \"closing_census\": {\"fused_crt_synthesis.py:emit_closing:unguarded\": 33}, \"np\": 1, \"num_qubits\": 889, \"static_toffoli_like\": 333740, \"seconds\": 437.5}",
+    "unretained_sha256": "cec0da0809b8af1f7b076a5306fd0bb9f619a9fe59fcae9f346b8176c909516f",
+    "build_seconds": 440.7,
+    "andmerge": {
+     "census": {
+      "all_blocked_same": 433,
+      "all_blocked": 3451,
+      "all_t2free": 3,
+      "chosen_t2free": 3,
+      "all_t1free": 1,
+      "chosen_t1free": 1
+     },
+     "toffolis_removed": 4
+    },
+    "rankmerge": {
+     "census": {},
+     "toffolis_removed": 0
+    },
+    "unretained_qubits": 889,
+    "unretained_static_toffoli_like": 333740,
+    "retention": {
+     "duplicate_pairs": 3940,
+     "pairs_considered": 3940,
+     "hosted": 52,
+     "hops": 0,
+     "on_extra": 0,
+     "extra_qubits": 0,
+     "toffolis_saved": 52,
+     "new_bits": 52
+    },
+    "qubits": 889,
+    "static_toffoli_like": 333684,
+    "output_sha256": "88eeb20bfb84a2758780fc25c0236fb8fb49966fc0de965dcb013112b9528100",
+    "seconds": 983.2
+   },
+   "stage_trace": [
+    {
+     "name": "gauge_open_in",
+     "alloc": 840,
+     "t": 0.0
+    },
+    {
+     "name": "gauge_open_out",
+     "alloc": 840,
+     "t": 51.39
+    },
+    {
+     "name": "key_fwd_in",
+     "alloc": 840,
+     "t": 51.39
+    },
+    {
+     "name": "sub_confluent_prefix_single_00",
+     "alloc": 864,
+     "t": 57.93
+    },
+    {
+     "name": "sub_confluent_prefix_node_01",
+     "alloc": 864,
+     "t": 58.49
+    },
+    {
+     "name": "sub_confluent_prefix_node_02",
+     "alloc": 864,
+     "t": 60.5
+    },
+    {
+     "name": "sub_confluent_prefix_node_03",
+     "alloc": 864,
+     "t": 61.37
+    },
+    {
+     "name": "sub_confluent_prefix_node_04",
+     "alloc": 864,
+     "t": 62.47
+    },
+    {
+     "name": "sub_confluent_prefix_node_05",
+     "alloc": 864,
+     "t": 63.84
+    },
+    {
+     "name": "sub_confluent_prefix_node_06",
+     "alloc": 864,
+     "t": 65.43
+    },
+    {
+     "name": "sub_confluent_prefix_node_07",
+     "alloc": 864,
+     "t": 67.58
+    },
+    {
+     "name": "sub_confluent_prefix_node_08",
+     "alloc": 864,
+     "t": 70.04
+    },
+    {
+     "name": "sub_confluent_prefix_node_09",
+     "alloc": 865,
+     "t": 72.87
+    },
+    {
+     "name": "sub_confluent_prefix_node_10",
+     "alloc": 865,
+     "t": 76.0
+    },
+    {
+     "name": "sub_confluent_prefix_node_11",
+     "alloc": 865,
+     "t": 79.2
+    },
+    {
+     "name": "sub_confluent_prefix_node_12",
+     "alloc": 865,
+     "t": 82.89
+    },
+    {
+     "name": "sub_confluent_prefix_node_13",
+     "alloc": 865,
+     "t": 87.25
+    },
+    {
+     "name": "sub_confluent_prefix_node_14",
+     "alloc": 865,
+     "t": 91.22
+    },
+    {
+     "name": "sub_confluent_prefix_node_15",
+     "alloc": 865,
+     "t": 96.5
+    },
+    {
+     "name": "sub_confluent_prefix_node_16",
+     "alloc": 865,
+     "t": 102.49
+    },
+    {
+     "name": "sub_end_node_prefix",
+     "alloc": 865,
+     "t": 104.88
+    },
+    {
+     "name": "sub_synthesis_prefix_32",
+     "alloc": 865,
+     "t": 104.96
+    },
+    {
+     "name": "sub_synthesis_prefix_31",
+     "alloc": 865,
+     "t": 105.07
+    },
+    {
+     "name": "sub_synthesis_prefix_30",
+     "alloc": 865,
+     "t": 105.23
+    },
+    {
+     "name": "sub_synthesis_prefix_29",
+     "alloc": 865,
+     "t": 105.42
+    },
+    {
+     "name": "sub_synthesis_prefix_28",
+     "alloc": 865,
+     "t": 105.64
+    },
+    {
+     "name": "sub_synthesis_prefix_27",
+     "alloc": 865,
+     "t": 105.92
+    },
+    {
+     "name": "sub_synthesis_prefix_26",
+     "alloc": 865,
+     "t": 106.26
+    },
+    {
+     "name": "sub_synthesis_prefix_25",
+     "alloc": 865,
+     "t": 106.66
+    },
+    {
+     "name": "sub_synthesis_prefix_24",
+     "alloc": 865,
+     "t": 107.13
+    },
+    {
+     "name": "sub_synthesis_prefix_23",
+     "alloc": 865,
+     "t": 107.67
+    },
+    {
+     "name": "sub_synthesis_prefix_22",
+     "alloc": 865,
+     "t": 108.29
+    },
+    {
+     "name": "sub_synthesis_prefix_21",
+     "alloc": 865,
+     "t": 108.99
+    },
+    {
+     "name": "sub_synthesis_prefix_20",
+     "alloc": 865,
+     "t": 109.8
+    },
+    {
+     "name": "sub_synthesis_prefix_19",
+     "alloc": 865,
+     "t": 110.7
+    },
+    {
+     "name": "sub_synthesis_prefix_18",
+     "alloc": 865,
+     "t": 111.68
+    },
+    {
+     "name": "sub_synthesis_prefix_17",
+     "alloc": 865,
+     "t": 112.81
+    },
+    {
+     "name": "sub_synthesis_prefix_16",
+     "alloc": 865,
+     "t": 114.0
+    },
+    {
+     "name": "sub_synthesis_prefix_15",
+     "alloc": 865,
+     "t": 115.3
+    },
+    {
+     "name": "sub_synthesis_prefix_14",
+     "alloc": 865,
+     "t": 116.71
+    },
+    {
+     "name": "sub_synthesis_prefix_13",
+     "alloc": 865,
+     "t": 118.25
+    },
+    {
+     "name": "sub_synthesis_prefix_12",
+     "alloc": 865,
+     "t": 119.93
+    },
+    {
+     "name": "sub_synthesis_prefix_11",
+     "alloc": 865,
+     "t": 121.75
+    },
+    {
+     "name": "sub_synthesis_prefix_10",
+     "alloc": 865,
+     "t": 123.69
+    },
+    {
+     "name": "sub_synthesis_prefix_09",
+     "alloc": 865,
+     "t": 125.78
+    },
+    {
+     "name": "sub_synthesis_prefix_08",
+     "alloc": 865,
+     "t": 128.04
+    },
+    {
+     "name": "sub_synthesis_prefix_07",
+     "alloc": 865,
+     "t": 130.47
+    },
+    {
+     "name": "sub_synthesis_prefix_06",
+     "alloc": 865,
+     "t": 133.07
+    },
+    {
+     "name": "sub_synthesis_prefix_05",
+     "alloc": 865,
+     "t": 135.84
+    },
+    {
+     "name": "sub_synthesis_prefix_04",
+     "alloc": 865,
+     "t": 138.81
+    },
+    {
+     "name": "sub_synthesis_prefix_03",
+     "alloc": 865,
+     "t": 141.94
+    },
+    {
+     "name": "sub_synthesis_prefix_02",
+     "alloc": 865,
+     "t": 145.25
+    },
+    {
+     "name": "sub_synthesis_prefix_01",
+     "alloc": 865,
+     "t": 148.73
+    },
+    {
+     "name": "sub_synthesis_prefix_00",
+     "alloc": 865,
+     "t": 152.43
+    },
+    {
+     "name": "key_fwd_out",
+     "alloc": 865,
+     "t": 152.43
+    },
+    {
+     "name": "scan_in",
+     "alloc": 865,
+     "t": 199.43
+    },
+    {
+     "name": "scan_out",
+     "alloc": 865,
+     "t": 232.38
+    },
+    {
+     "name": "key_ret_in",
+     "alloc": 865,
+     "t": 298.96
+    },
+    {
+     "name": "sub_end_node_return",
+     "alloc": 866,
+     "t": 358.88
+    },
+    {
+     "name": "sub_confluent_return_node_16",
+     "alloc": 865,
+     "t": 363.75
+    },
+    {
+     "name": "sub_confluent_return_node_15",
+     "alloc": 865,
+     "t": 368.89
+    },
+    {
+     "name": "sub_confluent_return_node_14",
+     "alloc": 865,
+     "t": 373.78
+    },
+    {
+     "name": "sub_confluent_return_node_13",
+     "alloc": 865,
+     "t": 378.4
+    },
+    {
+     "name": "sub_confluent_return_node_12",
+     "alloc": 865,
+     "t": 382.81
+    },
+    {
+     "name": "sub_confluent_return_node_11",
+     "alloc": 865,
+     "t": 386.92
+    },
+    {
+     "name": "sub_confluent_return_node_10",
+     "alloc": 865,
+     "t": 390.87
+    },
+    {
+     "name": "sub_confluent_return_node_09",
+     "alloc": 864,
+     "t": 394.49
+    },
+    {
+     "name": "sub_confluent_return_node_08",
+     "alloc": 864,
+     "t": 397.82
+    },
+    {
+     "name": "sub_confluent_return_node_07",
+     "alloc": 864,
+     "t": 400.95
+    },
+    {
+     "name": "sub_confluent_return_node_06",
+     "alloc": 864,
+     "t": 403.75
+    },
+    {
+     "name": "sub_confluent_return_node_05",
+     "alloc": 864,
+     "t": 406.26
+    },
+    {
+     "name": "sub_confluent_return_node_04",
+     "alloc": 864,
+     "t": 408.55
+    },
+    {
+     "name": "sub_confluent_return_node_03",
+     "alloc": 864,
+     "t": 410.59
+    },
+    {
+     "name": "sub_confluent_return_node_02",
+     "alloc": 864,
+     "t": 412.3
+    },
+    {
+     "name": "sub_confluent_return_node_01",
+     "alloc": 864,
+     "t": 414.83
+    },
+    {
+     "name": "sub_confluent_return_single_00",
+     "alloc": 864,
+     "t": 415.0
+    },
+    {
+     "name": "key_ret_out",
+     "alloc": 840,
+     "t": 416.63
+    },
+    {
+     "name": "gauge_close_in",
+     "alloc": 840,
+     "t": 416.63
+    },
+    {
+     "name": "gauge_close_out",
+     "alloc": 840,
+     "t": 427.74
+    }
+   ],
+   "dqi_kmb": true,
+   "full_kmb": true,
+   "seconds": 991.6,
+   "alloc": {
+    "peak_alloc": 866,
+    "peak_at": "sub_end_node_return",
+    "key_fwd": {
+     "peak_alloc": 865,
+     "peak_at": "sub_confluent_prefix_node_09",
+     "first_alloc": 864,
+     "n_marks": 51
+    },
+    "key_ret": {
+     "peak_alloc": 866,
+     "peak_at": "sub_end_node_return",
+     "first_alloc": 866,
+     "n_marks": 18
+    },
+    "top_alloc_marks": [
+     {
+      "name": "sub_end_node_return",
+      "alloc": 866
+     },
+     {
+      "name": "sub_confluent_prefix_node_09",
+      "alloc": 865
+     },
+     {
+      "name": "sub_confluent_prefix_node_10",
+      "alloc": 865
+     },
+     {
+      "name": "sub_confluent_prefix_node_11",
+      "alloc": 865
+     },
+     {
+      "name": "sub_confluent_prefix_node_12",
+      "alloc": 865
+     },
+     {
+      "name": "sub_confluent_prefix_node_13",
+      "alloc": 865
+     },
+     {
+      "name": "sub_confluent_prefix_node_14",
+      "alloc": 865
+     },
+     {
+      "name": "sub_confluent_prefix_node_15",
+      "alloc": 865
+     },
+     {
+      "name": "sub_confluent_prefix_node_16",
+      "alloc": 865
+     },
+     {
+      "name": "sub_end_node_prefix",
+      "alloc": 865
+     },
+     {
+      "name": "sub_synthesis_prefix_32",
+      "alloc": 865
+     },
+     {
+      "name": "sub_synthesis_prefix_31",
+      "alloc": 865
+     }
+    ]
+   },
+   "static_report": 333684
+  }
+ },
+ "notes": [],
+ "kit": "/kaggle/input/datasets/mliston/vqcc-milestone-generators-32-30740/generators/dqi",
+ "official": "/kaggle/input/competitions/google-verifiable-quantum-circuit-compilation",
+ "python_version": "3.13.18",
+ "cpus": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "ledger_base": {
+  "num_qubits": 889,
+  "num_bits": 55254,
+  "static": 333740,
+  "ledger": {
+   "sub_synthesis_prefix_00": 136950,
+   "ripple": 7580,
+   "endnode_fwd": 6596,
+   "sub_confluent_prefix_node_15": 6054,
+   "sub_confluent_return_node_16": 6007,
+   "ext_closing": 5950,
+   "sub_confluent_return_node_15": 5645,
+   "sub_confluent_prefix_node_14": 5638,
+   "sub_confluent_return_node_14": 5343,
+   "sub_confluent_prefix_node_13": 5276,
+   "sub_confluent_return_node_13": 4981,
+   "sub_confluent_prefix_node_12": 4974,
+   "sub_confluent_return_node_12": 4649,
+   "sub_confluent_prefix_node_11": 4612,
+   "sub_confluent_return_node_11": 4317,
+   "sub_confluent_prefix_node_10": 4280,
+   "sub_confluent_return_node_10": 3961,
+   "sub_confluent_prefix_node_09": 3948,
+   "sub_confluent_prefix_node_08": 3616,
+   "sub_confluent_return_node_09": 3583,
+   "sub_confluent_return_node_08": 3250,
+   "sub_confluent_return_node_02": 3243,
+   "sub_confluent_prefix_node_07": 3237,
+   "sub_confluent_prefix_node_01": 2910,
+   "sub_confluent_prefix_node_06": 2905,
+   "sub_confluent_return_node_07": 2858,
+   "sub_confluent_prefix_node_05": 2513,
+   "sub_confluent_return_node_06": 2499,
+   "sub_confluent_prefix_node_04": 2154,
+   "sub_confluent_return_node_05": 2140,
+   "sub_confluent_prefix_node_03": 1795,
+   "sub_confluent_return_node_04": 1781,
+   "synth_close_00": 1768,
+   "synth_close_01": 1726,
+   "synth_close_02": 1684,
+   "synth_close_03": 1642,
+   "synth_close_04": 1600,
+   "synth_close_05": 1558,
+   "synth_close_06": 1516,
+   "sub_synthesis_prefix_01": 1512,
+   "synth_close_07": 1474,
+   "sub_synthesis_prefix_02": 1470,
+   "sub_confluent_prefix_node_02": 1436,
+   "synth_close_08": 1432,
+   "sub_synthesis_prefix_03": 1428,
+   "sub_confluent_return_node_03": 1422,
+   "synth_close_09": 1390,
+   "sub_synthesis_prefix_04": 1386,
+   "synth_close_10": 1348,
+   "sub_synthesis_prefix_05": 1344,
+   "synth_close_11": 1306,
+   "sub_synthesis_prefix_06": 1302,
+   "synth_close_12": 1264,
+   "sub_synthesis_prefix_07": 1260,
+   "synth_close_13": 1222,
+   "sub_synthesis_prefix_08": 1218,
+   "synth_close_14": 1180,
+   "sub_synthesis_prefix_09": 1176,
+   "synth_close_15": 1138,
+   "sub_synthesis_prefix_10": 1134,
+   "synth_close_16": 1096,
+   "sub_synthesis_prefix_11": 1092,
+   "synth_close_17": 1054,
+   "sub_synthesis_prefix_12": 1050,
+   "synth_close_18": 1012,
+   "sub_synthesis_prefix_13": 1008,
+   "synth_close_19": 970,
+   "sub_synthesis_prefix_14": 966,
+   "synth_close_20": 928,
+   "sub_synthesis_prefix_15": 924,
+   "synth_close_21": 886,
+   "sub_synthesis_prefix_16": 882,
+   "synth_close_22": 844,
+   "sub_synthesis_prefix_17": 840,
+   "synth_close_23": 802,
+   "sub_synthesis_prefix_18": 798,
+   "sub_confluent_prefix_single_00": 768,
+   "synth_close_24": 760,
+   "sub_synthesis_prefix_19": 756,
+   "synth_close_25": 718,
+   "sub_synthesis_prefix_20": 714,
+   "synth_close_26": 676,
+   "sub_synthesis_prefix_21": 672,
+   "synth_close_27": 634,
+   "sub_synthesis_prefix_22": 630,
+   "synth_close_28": 592,
+   "sub_synthesis_prefix_23": 588,
+   "synth_close_29": 550,
+   "sub_synthesis_prefix_24": 546,
+   "synth_close_30": 508,
+   "sub_synthesis_prefix_25": 504,
+   "endnode_ret": 468,
+   "synth_close_31": 466,
+   "sub_synthesis_prefix_26": 462,
+   "synth_close_32": 424,
+   "sub_synthesis_prefix_27": 420,
+   "sub_synthesis_prefix_28": 378,
+   "sub_synthesis_prefix_29": 336,
+   "sub_synthesis_prefix_30": 294,
+   "sub_confluent_return_node_01": 276,
+   "sub_synthesis_prefix_31": 252,
+   "sub_synthesis_prefix_32": 210,
+   "public_fwd": 192,
+   "sub_end_node_prefix": 168,
+   "gauge_prefix": 23,
+   "gauge_return": 22
+  },
+  "sum": 333740,
+  "reconciles": true,
+  "seconds": 21.6,
+  "rollup": {
+   "sub_synthesis_prefix": 164502,
+   "sub_confluent_return": 55955,
+   "sub_confluent_prefix": 55348,
+   "synth_close": 36168,
+   "ripple": 7580,
+   "endnode_fwd": 6596,
+   "ext_closing": 5950,
+   "sub_confluent_prefix_single": 768,
+   "endnode_ret": 468,
+   "public_fwd": 192,
+   "sub_end_node_prefix": 168,
+   "gauge_prefix": 23,
+   "gauge_return": 22
+  },
+  "rollup_by_top": {
+   "key_fwd": {
+    "sub_confluent_prefix_node": 55348,
+    "sub_synthesis_prefix": 27552,
+    "endnode_fwd": 6596,
+    "sub_confluent_prefix_single": 768,
+    "public_fwd": 192,
+    "sub_end_node_prefix": 168,
+    "gauge_prefix": 23
+   },
+   "null": {
+    "sub_synthesis_prefix": 92664
+   },
+   "scan": {
+    "sub_synthesis_prefix": 44286
+   },
+   "key_ret": {
+    "sub_confluent_return_node": 55955,
+    "synth_close": 36168,
+    "ripple": 7580,
+    "ext_closing": 5950,
+    "endnode_ret": 468,
+    "gauge_return": 22
+   }
+  }
+ },
+ "verify": {
+  "ripple0": {
+   "name": "ripple0",
+   "shots": 4096,
+   "rc": 0,
+   "stdout": "{\n  \"status\": \"PASS\",\n  \"score\": 786085885887.2506,\n  \"m\": 4095,\n  \"n\": 70,\n  \"degree\": 12,\n  \"r\": 2016,\n  \"verified_shots\": 4096,\n  \"value_errors\": 0,\n  \"phase_errors\": 0,\n  \"empirical_error_rate\": 0.0,\n  \"effective_error_rate\": 0.021427937912299865,\n  \"log2_delta\": -128.0,\n  \"repetition_factor\": 2.9847755992784792,\n  \"mean_error_weight\": 31.046737331746634,\n  \"toffoli_count\": 333238.20849609375,\n  \"max_toffoli_count\": 333684,\n  \"reaction_depth\": 39067,\n  \"num_ops\": 58413336,\n  \"shot_operation_counts\": {\n    \"NEG\": 6050,\n    \"BIT_INVERT\": 26586534718,\n    \"BIT_STORE0\": 7477230275,\n    \"BIT_STORE1\": 118094102,\n    \"X\": 422798412,\n    \"Z\": 106465936,\n    \"R\": 170030556,\n    \"HMR\": 266609860,\n    \"CX\": 136917394795,\n    \"CZ\": 912402895,\n    \"SWAP\": 1611586916,\n    \"CSWAP\": 3440640,\n    \"CCX\": 1328911066,\n    \"CCZ\": 32591996,\n    \"INFO_TAG\": 495616,\n    \"POP_CONDITION\": 8780062720,\n    \"PUSH_CONDITION\": 8780062720\n  },\n  \"num_qubits\": 889,\n  \"num_bits\": 155314,\n  \"circuit_sha256\": \"88eeb20bfb84a2758780fc25c0236fb8fb49966fc0de965dcb013112b9528100\"\n}\n",
+   "summary": {
+    "status": "PASS",
+    "score": 786085885887.2506,
+    "m": 4095,
+    "n": 70,
+    "degree": 12,
+    "r": 2016,
+    "verified_shots": 4096,
+    "value_errors": 0,
+    "phase_errors": 0,
+    "empirical_error_rate": 0.0,
+    "effective_error_rate": 0.021427937912299865,
+    "log2_delta": -128.0,
+    "repetition_factor": 2.9847755992784792,
+    "mean_error_weight": 31.046737331746634,
+    "toffoli_count": 333238.20849609375,
+    "max_toffoli_count": 333684,
+    "reaction_depth": 39067,
+    "num_ops": 58413336,
+    "shot_operation_counts": {
+     "NEG": 6050,
+     "BIT_INVERT": 26586534718,
+     "BIT_STORE0": 7477230275,
+     "BIT_STORE1": 118094102,
+     "X": 422798412,
+     "Z": 106465936,
+     "R": 170030556,
+     "HMR": 266609860,
+     "CX": 136917394795,
+     "CZ": 912402895,
+     "SWAP": 1611586916,
+     "CSWAP": 3440640,
+     "CCX": 1328911066,
+     "CCZ": 32591996,
+     "INFO_TAG": 495616,
+     "POP_CONDITION": 8780062720,
+     "PUSH_CONDITION": 8780062720
+    },
+    "num_qubits": 889,
+    "num_bits": 155314,
+    "circuit_sha256": "88eeb20bfb84a2758780fc25c0236fb8fb49966fc0de965dcb013112b9528100"
+   },
+   "seconds": 17.3
+  },
+  "carry0": {
+   "name": "carry0",
+   "shots": 4096,
+   "rc": 0,
+   "stdout": "{\n  \"status\": \"PASS\",\n  \"score\": 786085885887.2506,\n  \"m\": 4095,\n  \"n\": 70,\n  \"degree\": 12,\n  \"r\": 2016,\n  \"verified_shots\": 4096,\n  \"value_errors\": 0,\n  \"phase_errors\": 0,\n  \"empirical_error_rate\": 0.0,\n  \"effective_error_rate\": 0.021427937912299865,\n  \"log2_delta\": -128.0,\n  \"repetition_factor\": 2.9847755992784792,\n  \"mean_error_weight\": 31.046737331746634,\n  \"toffoli_count\": 333238.20849609375,\n  \"max_toffoli_count\": 333684,\n  \"reaction_depth\": 39067,\n  \"num_ops\": 58413336,\n  \"shot_operation_counts\": {\n    \"NEG\": 6050,\n    \"BIT_INVERT\": 26586534718,\n    \"BIT_STORE0\": 7477230275,\n    \"BIT_STORE1\": 118094102,\n    \"X\": 422798412,\n    \"Z\": 106465936,\n    \"R\": 170030556,\n    \"HMR\": 266609860,\n    \"CX\": 136917394795,\n    \"CZ\": 912402895,\n    \"SWAP\": 1611586916,\n    \"CSWAP\": 3440640,\n    \"CCX\": 1328911066,\n    \"CCZ\": 32591996,\n    \"INFO_TAG\": 495616,\n    \"POP_CONDITION\": 8780062720,\n    \"PUSH_CONDITION\": 8780062720\n  },\n  \"num_qubits\": 889,\n  \"num_bits\": 155314,\n  \"circuit_sha256\": \"88eeb20bfb84a2758780fc25c0236fb8fb49966fc0de965dcb013112b9528100\"\n}\n",
+   "summary": {
+    "status": "PASS",
+    "score": 786085885887.2506,
+    "m": 4095,
+    "n": 70,
+    "degree": 12,
+    "r": 2016,
+    "verified_shots": 4096,
+    "value_errors": 0,
+    "phase_errors": 0,
+    "empirical_error_rate": 0.0,
+    "effective_error_rate": 0.021427937912299865,
+    "log2_delta": -128.0,
+    "repetition_factor": 2.9847755992784792,
+    "mean_error_weight": 31.046737331746634,
+    "toffoli_count": 333238.20849609375,
+    "max_toffoli_count": 333684,
+    "reaction_depth": 39067,
+    "num_ops": 58413336,
+    "shot_operation_counts": {
+     "NEG": 6050,
+     "BIT_INVERT": 26586534718,
+     "BIT_STORE0": 7477230275,
+     "BIT_STORE1": 118094102,
+     "X": 422798412,
+     "Z": 106465936,
+     "R": 170030556,
+     "HMR": 266609860,
+     "CX": 136917394795,
+     "CZ": 912402895,
+     "SWAP": 1611586916,
+     "CSWAP": 3440640,
+     "CCX": 1328911066,
+     "CCZ": 32591996,
+     "INFO_TAG": 495616,
+     "POP_CONDITION": 8780062720,
+     "PUSH_CONDITION": 8780062720
+    },
+    "num_qubits": 889,
+    "num_bits": 155314,
+    "circuit_sha256": "88eeb20bfb84a2758780fc25c0236fb8fb49966fc0de965dcb013112b9528100"
+   },
+   "seconds": 16.8
+  }
+ },
+ "finished": "2026-11-27T05:25:06Z"
+}
