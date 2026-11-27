@@ -1,0 +1,671 @@
+{
+ "shape": [
+  9,
+  105,
+  46
+ ],
+ "rows": 1021,
+ "contacts": [
+  {
+   "k": 0,
+   "compiler": "loxigicck-tensor",
+   "toffoli_count": 281,
+   "num_qubits": 113,
+   "seconds": 8.5
+  },
+  {
+   "k": 1,
+   "product_count": 194,
+   "high_cache": 57,
+   "low_cache": 11,
+   "toffoli_count": 262,
+   "num_qubits": 113,
+   "instructions": 32027,
+   "sum_cuts": 137,
+   "matching_certificate": {
+    "independent_columns": 388,
+    "products": 194,
+    "randomized_trials": 1,
+    "seed": 773,
+    "candidate_pairs": 22096
+   },
+   "status": "table check passed",
+   "parts": [
+    [
+     0,
+     13,
+     14
+    ],
+    [
+     1,
+     10,
+     5
+    ],
+    [
+     3,
+     2,
+     6
+    ],
+    [
+     7,
+     4,
+     9
+    ],
+    [
+     12,
+     8,
+     11
+    ]
+   ]
+  },
+  {
+   "k": 2,
+   "product_count": 192,
+   "high_cache": 57,
+   "low_cache": 11,
+   "toffoli_count": 260,
+   "num_qubits": 113,
+   "instructions": 32523,
+   "sum_cuts": 141,
+   "matching_certificate": {
+    "independent_columns": 384,
+    "products": 192,
+    "randomized_trials": 1,
+    "seed": 773,
+    "candidate_pairs": 17584
+   },
+   "status": "table check passed",
+   "parts": [
+    [
+     0,
+     11,
+     12
+    ],
+    [
+     1,
+     2,
+     13
+    ],
+    [
+     3,
+     10,
+     4
+    ],
+    [
+     7,
+     9,
+     6
+    ],
+    [
+     5,
+     14,
+     8
+    ]
+   ]
+  },
+  {
+   "k": 3,
+   "product_count": 191,
+   "high_cache": 57,
+   "low_cache": 11,
+   "toffoli_count": 259,
+   "num_qubits": 113,
+   "instructions": 31921,
+   "sum_cuts": 143,
+   "matching_certificate": {
+    "independent_columns": 382,
+    "products": 191,
+    "randomized_trials": 1,
+    "seed": 773,
+    "candidate_pairs": 13934
+   },
+   "status": "table check passed",
+   "parts": [
+    [
+     0,
+     14,
+     2
+    ],
+    [
+     1,
+     11,
+     8
+    ],
+    [
+     3,
+     10,
+     9
+    ],
+    [
+     7,
+     5,
+     6
+    ],
+    [
+     12,
+     13,
+     4
+    ]
+   ]
+  },
+  {
+   "k": 4,
+   "product_count": 193,
+   "high_cache": 57,
+   "low_cache": 11,
+   "toffoli_count": 261,
+   "num_qubits": 113,
+   "instructions": 32414,
+   "sum_cuts": 139,
+   "matching_certificate": {
+    "independent_columns": 386,
+    "products": 193,
+    "randomized_trials": 1,
+    "seed": 773,
+    "candidate_pairs": 22392
+   },
+   "status": "table check passed",
+   "parts": [
+    [
+     0,
+     9,
+     14
+    ],
+    [
+     1,
+     5,
+     8
+    ],
+    [
+     3,
+     11,
+     10
+    ],
+    [
+     7,
+     4,
+     13
+    ],
+    [
+     12,
+     2,
+     6
+    ]
+   ]
+  },
+  {
+   "k": 5,
+   "product_count": 192,
+   "high_cache": 57,
+   "low_cache": 11,
+   "toffoli_count": 260,
+   "num_qubits": 113,
+   "instructions": 31952,
+   "sum_cuts": 141,
+   "matching_certificate": {
+    "independent_columns": 384,
+    "products": 192,
+    "randomized_trials": 1,
+    "seed": 773,
+    "candidate_pairs": 21576
+   },
+   "status": "table check passed",
+   "parts": [
+    [
+     0,
+     12,
+     5
+    ],
+    [
+     1,
+     14,
+     2
+    ],
+    [
+     3,
+     10,
+     4
+    ],
+    [
+     7,
+     6,
+     8
+    ],
+    [
+     13,
+     11,
+     9
+    ]
+   ]
+  },
+  {
+   "k": 6,
+   "product_count": 192,
+   "high_cache": 57,
+   "low_cache": 11,
+   "toffoli_count": 260,
+   "num_qubits": 113,
+   "instructions": 32056,
+   "sum_cuts": 141,
+   "matching_certificate": {
+    "independent_columns": 384,
+    "products": 192,
+    "randomized_trials": 1,
+    "seed": 773,
+    "candidate_pairs": 17366
+   },
+   "status": "table check passed",
+   "parts": [
+    [
+     0,
+     11,
+     6
+    ],
+    [
+     1,
+     2,
+     13
+    ],
+    [
+     3,
+     14,
+     4
+    ],
+    [
+     7,
+     5,
+     9
+    ],
+    [
+     8,
+     10,
+     12
+    ]
+   ]
+  },
+  {
+   "k": 7,
+   "product_count": 191,
+   "high_cache": 57,
+   "low_cache": 11,
+   "toffoli_count": 259,
+   "num_qubits": 113,
+   "instructions": 32156,
+   "sum_cuts": 143,
+   "matching_certificate": {
+    "independent_columns": 382,
+    "products": 191,
+    "randomized_trials": 1,
+    "seed": 773,
+    "candidate_pairs": 14463
+   },
+   "status": "table check passed",
+   "parts": [
+    [
+     0,
+     14,
+     12
+    ],
+    [
+     1,
+     2,
+     8
+    ],
+    [
+     3,
+     6,
+     10
+    ],
+    [
+     7,
+     13,
+     9
+    ],
+    [
+     11,
+     4,
+     5
+    ]
+   ]
+  },
+  {
+   "k": 8,
+   "product_count": 191,
+   "high_cache": 57,
+   "low_cache": 11,
+   "toffoli_count": 259,
+   "num_qubits": 113,
+   "instructions": 32138,
+   "sum_cuts": 143,
+   "matching_certificate": {
+    "independent_columns": 382,
+    "products": 191,
+    "randomized_trials": 1,
+    "seed": 773,
+    "candidate_pairs": 13968
+   },
+   "status": "table check passed",
+   "parts": [
+    [
+     0,
+     13,
+     9
+    ],
+    [
+     1,
+     10,
+     5
+    ],
+    [
+     3,
+     6,
+     11
+    ],
+    [
+     7,
+     8,
+     4
+    ],
+    [
+     12,
+     2,
+     14
+    ]
+   ]
+  },
+  {
+   "k": 9,
+   "product_count": 193,
+   "high_cache": 57,
+   "low_cache": 11,
+   "toffoli_count": 261,
+   "num_qubits": 113,
+   "instructions": 31556,
+   "sum_cuts": 139,
+   "matching_certificate": {
+    "independent_columns": 386,
+    "products": 193,
+    "randomized_trials": 1,
+    "seed": 773,
+    "candidate_pairs": 25559
+   },
+   "status": "table check passed",
+   "parts": [
+    [
+     0,
+     9,
+     6
+    ],
+    [
+     1,
+     2,
+     11
+    ],
+    [
+     3,
+     12,
+     13
+    ],
+    [
+     7,
+     10,
+     4
+    ],
+    [
+     8,
+     5,
+     14
+    ]
+   ]
+  },
+  {
+   "k": 10,
+   "product_count": 190,
+   "high_cache": 57,
+   "low_cache": 11,
+   "toffoli_count": 258,
+   "num_qubits": 113,
+   "instructions": 32323,
+   "sum_cuts": 145,
+   "matching_certificate": {
+    "independent_columns": 380,
+    "products": 190,
+    "randomized_trials": 1,
+    "seed": 773,
+    "candidate_pairs": 11977
+   },
+   "status": "table check passed",
+   "parts": [
+    [
+     0,
+     11,
+     2
+    ],
+    [
+     1,
+     14,
+     9
+    ],
+    [
+     3,
+     12,
+     4
+    ],
+    [
+     7,
+     6,
+     8
+    ],
+    [
+     13,
+     10,
+     5
+    ]
+   ]
+  },
+  {
+   "k": 11,
+   "product_count": 192,
+   "high_cache": 57,
+   "low_cache": 11,
+   "toffoli_count": 260,
+   "num_qubits": 113,
+   "instructions": 32113,
+   "sum_cuts": 141,
+   "matching_certificate": {
+    "independent_columns": 384,
+    "products": 192,
+    "randomized_trials": 1,
+    "seed": 773,
+    "candidate_pairs": 18302
+   },
+   "status": "table check passed",
+   "parts": [
+    [
+     0,
+     10,
+     13
+    ],
+    [
+     1,
+     8,
+     14
+    ],
+    [
+     3,
+     12,
+     9
+    ],
+    [
+     7,
+     4,
+     11
+    ],
+    [
+     2,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "k": 12,
+   "product_count": 193,
+   "high_cache": 57,
+   "low_cache": 11,
+   "toffoli_count": 261,
+   "num_qubits": 113,
+   "instructions": 31921,
+   "sum_cuts": 139,
+   "matching_certificate": {
+    "independent_columns": 386,
+    "products": 193,
+    "randomized_trials": 1,
+    "seed": 773,
+    "candidate_pairs": 24361
+   },
+   "status": "table check passed",
+   "parts": [
+    [
+     0,
+     13,
+     9
+    ],
+    [
+     1,
+     12,
+     5
+    ],
+    [
+     3,
+     11,
+     10
+    ],
+    [
+     7,
+     6,
+     14
+    ],
+    [
+     2,
+     4,
+     8
+    ]
+   ]
+  },
+  {
+   "k": 13,
+   "product_count": 194,
+   "high_cache": 57,
+   "low_cache": 11,
+   "toffoli_count": 262,
+   "num_qubits": 113,
+   "instructions": 32617,
+   "sum_cuts": 137,
+   "matching_certificate": {
+    "independent_columns": 388,
+    "products": 194,
+    "randomized_trials": 1,
+    "seed": 773,
+    "candidate_pairs": 29828
+   },
+   "status": "table check passed",
+   "parts": [
+    [
+     0,
+     8,
+     11
+    ],
+    [
+     1,
+     12,
+     2
+    ],
+    [
+     3,
+     9,
+     14
+    ],
+    [
+     7,
+     4,
+     6
+    ],
+    [
+     5,
+     13,
+     10
+    ]
+   ]
+  },
+  {
+   "k": 14,
+   "product_count": 193,
+   "high_cache": 57,
+   "low_cache": 11,
+   "toffoli_count": 261,
+   "num_qubits": 113,
+   "instructions": 32197,
+   "sum_cuts": 139,
+   "matching_certificate": {
+    "independent_columns": 386,
+    "products": 193,
+    "randomized_trials": 1,
+    "seed": 773,
+    "candidate_pairs": 23656
+   },
+   "status": "table check passed",
+   "parts": [
+    [
+     0,
+     14,
+     4
+    ],
+    [
+     1,
+     11,
+     5
+    ],
+    [
+     3,
+     13,
+     12
+    ],
+    [
+     7,
+     9,
+     8
+    ],
+    [
+     6,
+     2,
+     10
+    ]
+   ]
+  }
+ ],
+ "static_T_pass": 3924,
+ "official": {
+  "toffoli": 7848.0,
+  "toffoli_per_pass": 3924.0,
+  "qubits": 113,
+  "selection_qubits": 10,
+  "persistent_qubits": 35,
+  "temporary_qubits": 68,
+  "within_cap": null,
+  "recovered_words_match": true
+ },
+ "official_error": null,
+ "shots_per_address": 8,
+ "helper_code_audit": {
+  "word_max": 127,
+  "uses_bit7": false,
+  "nonseparable_helpers": 5
+ },
+ "hT_sel10": 6042,
+ "T_total": 13890.0,
+ "v27_T_pass": 3305,
+ "v27_T_total": 13110,
+ "gate_pass_2650": false,
+ "break_even_lambda_vs_v27": 44.28
+}
