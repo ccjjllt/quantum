@@ -1,3 +1,0 @@
-*.npz
-__pycache__/
-kaggle_v*/*.log
