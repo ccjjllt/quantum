@@ -1,9 +1,0 @@
-{
- "inventory_n": 0,
- "gen_dir": "/kaggle/input/datasets/syed3000/vqcc-own-circuit-portfolio/dqi_generator/dqi_generator",
- "build_rc": 1,
- "build_stdout_tail": "",
- "build_stderr_tail": "Traceback (most recent call last):\n  File \"/kaggle/input/datasets/syed3000/vqcc-own-circuit-portfolio/dqi_generator/dqi_generator/build.py\", line 95, in <module>\n    build(options.out.resolve(), options.profile)\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/kaggle/input/datasets/syed3000/vqcc-own-circuit-portfolio/dqi_generator/dqi_generator/build.py\", line 38, in build\n    if digest(archive) != manifest['archive_sha256']:\n       ~~~~~~^^^^^^^^^\n  File \"/kaggle/input/datasets/syed3000/vqcc-own-circuit-portfolio/dqi_generator/dqi_generator/build.py\", line 26, in digest\n    with path.open('rb') as handle:\n         ~~~~~~~~~^^^^^^\n  File \"/usr/lib/python3.13/pathlib/_local.py\", line 537, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/kaggle/input/datasets/syed3000/vqcc-own-circuit-portfolio/dqi_generator/dqi_generator/vendor/d70-source.zip'\n",
- "build_seconds": 0.4,
- "kmbs": []
-}
