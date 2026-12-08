@@ -1,0 +1,16 @@
+{
+  "id": "jiyujia/qcc-chem-p2-cont-b95-b79-20261206",
+  "title": "qcc-chem-p2-cont-b95-b79-20261206",
+  "code_file": "run_p2_cont.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "dataset_sources": [],
+  "kernel_sources": []
+}

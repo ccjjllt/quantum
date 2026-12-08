@@ -1,0 +1,38 @@
+You are a senior mathematical physicist and quantum circuit optimization researcher working on Kaggle "Google Quantum AI – Verifiable Quantum Circuit Compilation" benchmark III: `dfthcsos` (FeMoCo76o113e DF-THC with SOS gap).
+
+Read ONLY the following workspace files (read-only analysis, do NOT modify any files):
+1. `/Users/zhaohuaxiang/ccjjllt/quantum/data/competition/verifiers/dfthcsos/verify.py`
+2. `/Users/zhaohuaxiang/ccjjllt/quantum/data/competition/verifiers/dfthcsos/scoreinfra/dfthc_math.py`
+3. `/Users/zhaohuaxiang/ccjjllt/quantum/data/competition/verifiers/dfthcsos/scoreinfra/costs_prepare.py`
+4. `/Users/zhaohuaxiang/ccjjllt/quantum/data/competition/verifiers/dfthcsos/scoreinfra/circuits.py`
+5. `/Users/zhaohuaxiang/ccjjllt/quantum/data/competition/verifiers/dfthcsos/scoreinfra/reference.py`
+6. `/Users/zhaohuaxiang/ccjjllt/quantum/.worktree/dfthcsos/experiments/dfthcsos/20261206_c44_discrete_colab/c44_discrete_colab.py`
+7. `/Users/zhaohuaxiang/ccjjllt/quantum/.worktree/dfthcsos/experiments/dfthcsos/20261201_voodoo2_tools/h8_loaders/loader_emit.py` and `loader_ir.py`
+
+Current baseline (`20261206_final_compact0` / `k8`):
+- Shape `(R=9, B=127, C=45, J=5, brot=7)`
+- `Q = 405`, `T_total = 12,870` (`heuristic = 6,422`, `angles = 3,224/pass × 2 = 6,448`), `lambda_eff = 46.8616`, `cost = 244,258,992`.
+- Competing public frontier is ALSO stuck at `(R=9, B=127, C=45, brot=7)` (`~244.3M`).
+
+Your task: Design a clean-sheet **new-shape** DF-THC + Quantization-Aware Training (QAT) + Givens-tree + QROM ANGLE loader synthesis pipeline to cut `dfthcsos` cost by **>= 25–40%** (from `244.26M` down to `< 185M`, or even `< 150M` if `brot=6` is feasible).
+
+Specifically answer with rigorous math, exact formulas, and concrete algorithmic designs:
+1. **Exact Cost Landscape `(R, B, C, J, brot)` in `SpinFreeData_V1` + `Q` + `angles`**:
+   - Analyze `N + R*B <= 1024` (10-bit QROM address vs 11-bit at `1219`), `B <= 63` (6-bit inner alias index vs 7-bit), `C`, `R`, `J` (note `J` divides `N+RB`? Wait: check exact requirement on `J` and `num_circuits` in `circuits.py` and `verify.py`!).
+   - Compare top shapes under BOTH `brot=7` and `brot=6` (e.g., `(R=15,B=63,C=32)`, `(R=14,B=63,C=34)`, `(R=12,B=63,C=38)`, `(R=12,B=79,C=36)`, `(R=10,B=94,C=42)`). Identify the best `J` for each shape!
+2. **`error_1 <= 0.020` & Givens Tree Sensitivity at `brot=6` vs `brot=7`**:
+   - Why can `brot=7` easily pass `error_1 <= 0.020` while `brot=6` failed on Aaron Flouro's path/star tree? Wait: in `reconstruct_u_vectors(theta_over_pi, tree_edges)`, how does rounding error in the Givens angles propagate to `||u_hat - u||` and `error_1` as a function of `tree_edges` (path vs balanced binary tree of depth `ceil(log2(76))=7` vs star vs eigenvector-sorted tree) and coordinate descent on `angle_words[:76, :]`?
+   - Quantify mathematically whether `brot=6` CAN pass `error_1 <= 0.020` if (a) `tree_edges` is a balanced/optimal tree AND (b) one-body rows are discrete-angle-optimized (`(W, H2_I)` gauge/weights can also slightly rotate `h1_prime`'s eigenvectors!).
+3. **Full GPU Float64 Continuous DF-THC + QAT Algorithm (Colab T4, 16 GB VRAM, 4h/session)**:
+   - Remember FeMoCo `tei` in packed symmetric space has `M = 2926`. How to initialize `(U_{r,b}, W_{r,b,c}, H2_I_{r,c})` from SVD/Cholesky of `T_eff = tei + 0.5*(S⊗I + I⊗S)` (e.g. balanced clustering of Cholesky vectors or SVD modes into `R` groups of rank `C`, and inner NMF/L2-basis init of size `B` per `r`)?
+   - Notice `T_eff` optimization only needs `M x K` Cholesky/eigen-factors of `T_eff` (`~2926 x 600` or `~2926 x 2926` float64 = `68 MB`, fits trivially in T4 GPU memory!). Write the exact `O(R*B*C*M)` matrix-multiply expressions for:
+     - `error_2^2` exact value and exact gradients w.r.t. `(U, W)`
+     - `Lambda` exact value and smoothed L1 / `lambda_eff` objective and exact gradients w.r.t. `(w, W, U)`
+     - Exact continuous-angle QAT (Givens parameterization `theta_{i,j}` with STE / cosine-annealed quantization + post-training exact Rank-2 `±1/±2` discrete coordinate descent generalized to arbitrary `(R, B, C, brot)`!).
+4. **Angle Loader Synthesis (`angle_k_*.kmb`) for Arbitrary `(R, B, C, brot)`**:
+   - Inspect `loader_ir.py` and `loader_emit.py` and `dfthcsos/scoreinfra/circuits.py` strictly: what contract must every `angle_k_m` pass (`Q <= 128`, output register widths, reverse/uncompute HMR contract)?
+   - Explain step-by-step how to synthesize all `angle_k_*.kmx/.kmb` for a brand-new `(R, B, C, brot, J)` table cleanly (XOR-tree address decoder + paired/grey-coded bitplane QROM + measurement-based uncompute) so `angles_toffoli_per_pass` stays at or below the linear scaling estimate (`<= 2.65 * vecs * (brot/7)` CCX/pass).
+5. **Recommended Experimental Sequence**:
+   - Concrete Go/No-Go criteria for Probe 1A (spectrum + `brot=6` tree check) and Probe 1B (Colab T4 optimization).
+
+Keep the report precise, mathematical, and implementation-ready.

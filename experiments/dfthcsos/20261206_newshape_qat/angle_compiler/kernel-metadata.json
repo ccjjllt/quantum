@@ -1,0 +1,12 @@
+{
+  "id": "qingyu1232/qcc-chem-10bit-compiler-bench-20261206",
+  "title": "qcc-chem-10bit-compiler-bench-20261206",
+  "code_file": "bench_compiler.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "competition_sources": ["google-verifiable-quantum-circuit-compilation"]
+}

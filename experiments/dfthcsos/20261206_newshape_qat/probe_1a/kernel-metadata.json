@@ -1,0 +1,13 @@
+{
+  "id": "jiyujia/qcc-chem-spectrum-brot6-probe-20261206",
+  "title": "qcc-chem-spectrum-brot6-probe-20261206",
+  "code_file": "probe_spectrum_brot6.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "competition_sources": ["google-verifiable-quantum-circuit-compilation"],
+  "dataset_sources": ["aaronflouro/vqcc-33-62172-bundle"]
+}

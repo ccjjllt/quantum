@@ -1,0 +1,16 @@
+{
+  "id": "zhuating/qcc-chem-p3-r16-b47-c28-20261206",
+  "title": "qcc-chem-p3-r16-b47-c28-20261206",
+  "code_file": "run_p3.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "dataset_sources": [],
+  "kernel_sources": []
+}

@@ -1,0 +1,19 @@
+{
+  "id": "jiyujia/qcc-chem-c45-hmr144-k715-20261206",
+  "title": "qcc-chem-c45-hmr144-k715-20261206",
+  "code_file": "hmr144_search.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "aaronflouro/vqcc-33-62172-bundle"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "kernel_sources": [],
+  "model_sources": []
+}
