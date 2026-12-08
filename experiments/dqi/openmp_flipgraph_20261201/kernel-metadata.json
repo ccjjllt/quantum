@@ -1,0 +1,14 @@
+{
+  "id": "ccjjllt/qcc-dqi-openmp-flipgraph-search-20261201",
+  "title": "qcc-dqi-openmp-flipgraph-search-20261201",
+  "code_file": "run_flipgraph.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "competition_sources": [],
+  "dataset_sources": [],
+  "kernel_sources": []
+}

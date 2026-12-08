@@ -1,0 +1,17 @@
+{
+  "id": "ccjjllt/qcc-dqi-wave3-selector-gated-pareto-20261201",
+  "title": "qcc-dqi-wave3-selector-gated-pareto-20261201",
+  "code_file": "run_audit.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "dataset_sources": [
+    "tonylica/quantum-ai-32-85306-task-generators"
+  ],
+  "kernel_sources": []
+}

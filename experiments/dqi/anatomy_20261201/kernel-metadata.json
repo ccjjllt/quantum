@@ -1,0 +1,19 @@
+{
+  "id": "ccjjllt/qcc-dqi-anatomy-20261201",
+  "title": "qcc-dqi-anatomy-20261201",
+  "code_file": "dqi_anatomy.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "dataset_sources": [
+    "konradbhopenottaken/qcc-light-mu-selector-dqi",
+    "b05204047elias/vqcc-dqi-889q-source-tree"
+  ],
+  "kernel_sources": []
+}

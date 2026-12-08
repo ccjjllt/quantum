@@ -1,0 +1,17 @@
+{
+  "id": "ccjjllt/qcc-dqi-wave3-burst-families-jb-20261201",
+  "title": "qcc-dqi-wave3-burst-families-jb-20261201",
+  "code_file": "run_audit.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "dataset_sources": [
+    "konradbhopenottaken/qcc-light-mu-selector-dqi"
+  ],
+  "kernel_sources": []
+}
