@@ -1,0 +1,18 @@
+{
+  "id": "qingyu1232/qcc-chem-p7-cont-leaf2root-bl-20261207",
+  "title": "qcc-chem-p7-cont-leaf2root-bl-20261207",
+  "code_file": "run_p7.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "dataset_sources": [
+    "aaronflouro/vqcc-33-62172-bundle"
+  ],
+  "kernel_sources": []
+}
