@@ -1,0 +1,17 @@
+{
+  "id": "ccjjllt/qcc-inv-postphaser-probe-v1-20261201",
+  "title": "qcc-inv-postphaser-probe-v1-20261201",
+  "code_file": "postphaser_probe_v1.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "kernel_sources": [],
+  "model_sources": []
+}

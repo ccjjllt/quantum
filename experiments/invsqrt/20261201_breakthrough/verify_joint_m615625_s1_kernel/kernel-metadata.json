@@ -1,0 +1,17 @@
+{
+  "id": "ccjjllt/qcc-inv-verify-joint-m615625-s1-20261202",
+  "title": "qcc-inv-verify-joint-m615625-s1-20261202",
+  "code_file": "run_verify_joint_m615625_s1.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "kernel_sources": [],
+  "model_sources": []
+}

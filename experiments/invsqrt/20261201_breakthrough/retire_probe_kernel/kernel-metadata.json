@@ -1,0 +1,18 @@
+{
+  "id": "ccjjllt/qcc-inv-retire-probe-20261201",
+  "title": "qcc-inv-retire-probe-20261201",
+  "code_file": "retire_probe.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "kernel_sources": [
+    "b05204047elias/vqcc-33-40-sota-deferred-phase-repair"
+  ]
+}
