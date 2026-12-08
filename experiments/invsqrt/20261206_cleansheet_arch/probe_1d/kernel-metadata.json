@@ -1,0 +1,12 @@
+{
+  "id": "zhuating/qcc-invsqrt-cubic-margin-probe-20261206",
+  "title": "qcc-invsqrt-cubic-margin-probe-20261206",
+  "code_file": "probe1d_cubic.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "competition_sources": ["google-verifiable-quantum-circuit-compilation"]
+}

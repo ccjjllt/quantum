@@ -1,0 +1,34 @@
+You are a senior quantum arithmetic & reversible circuit synthesis researcher working on Kaggle "Google Quantum AI – Verifiable Quantum Circuit Compilation" benchmark I: `invsqrt` (`|x>|0> -> exp(2*pi*i / sqrt(x)) |x>|0>` for `x in [1, 3,133,452]`, tolerance `tol(x) = 2^-24 / sqrt(x)` turns).
+
+Read ONLY the following workspace files (read-only analysis, do NOT modify any files):
+1. `/Users/zhaohuaxiang/ccjjllt/quantum/data/competition/verifiers/invsqrt/verify_submission_invsqrt.py`
+2. `/Users/zhaohuaxiang/ccjjllt/quantum/.worktree/invsqrt/experiments/invsqrt/20261202_global_arch/research.md`
+3. `/Users/zhaohuaxiang/ccjjllt/quantum/.worktree/invsqrt/experiments/invsqrt/20261202_global_arch/architecture.md`
+4. `/Users/zhaohuaxiang/ccjjllt/quantum/.worktree/invsqrt/experiments/invsqrt/20261202_global_arch/b6_integer.py`
+5. `/Users/zhaohuaxiang/ccjjllt/quantum/.worktree/invsqrt/experiments/invsqrt/20261202_global_arch/folded_phase_code.py`
+6. `/Users/zhaohuaxiang/ccjjllt/quantum/.worktree/invsqrt/experiments/invsqrt/20261203_wave15_cpu/research.md`
+
+Current Champion (`d8c12135`):
+- `Q = 36`, `Toffoli_eq ~ 1,663.08` (`Toff ~ 1,425.86`, `T ~ 5.50`, `33` general rotations at `m_min = 58.8M` ticks -> `235.84 TE`), `cost = Q * C = 59,870.71`.
+- Notice in `invsqrt`: `Q` dominates (`score = Q * C`). Cutting `Q` from `36` to `30`–`34` with comparable `C` (or cutting both `Q` and `C`) gives MASSIVE gains: e.g., `Q=32, C=1,600 -> 51,200` (`+5.3%` invsqrt -> `+1.8%` overall GM!), `Q=30, C=1,500 -> 45,000` (`+10%` GM ratio!).
+- Our Wave 10–15 SAT audits already proved that `maoxin123`'s inherited `36Q` divider schedule is tightly boxed (`35Q` on its fixed checkpoints adds `+56..+75 TE > +47.57` break-even). Meanwhile, top teams (`35.03–35.36`) almost certainly solved `invsqrt` cleanly below `55,000` (maybe `28Q–34Q` or much lower `C`!).
+
+Your task: Design a **clean-sheet `invsqrt` architecture** from first principles (NOT patching `maoxin123`'s `.kmx` binary!) that achieves **`Q * C < 55,000`** (stretch `< 50,000`), passes `verify_submission_invsqrt.py` on ALL `3,133,452` inputs, and respects exact kickmix gate/HMR semantics.
+
+Carefully analyze ALL viable clean-sheet mathematical families and compute exact `(Q, Toffoli, T, n_rot, m_min, C, Q*C)` budgets:
+1. **Family A: Binary `b=6` (or `b=5`) Fixed-Point + 30-Rotation Folded Phase Code + Cheap Reversible Row (`20261202_global_arch` completion)**
+   - Why didn't `b6_integer.py` + `folded_phase_code.py` get turned into a circuit yet? Price exact peak qubits `Q`: `22` input qubits (`x` + normalization / dirty borrowing of `x`?) + `b` + remainder + quotient! Can we borrow/uncompute parts of normalized `x` (HMR + phase kickback or in-place normalization `n = 4^e * m` where trailing pairs / leading zeros swap into a compact register) so peak `Q <= 33` or `Q <= 32`?!
+   - Wait: can `invsqrt` compute `1/sqrt(x)` via **bit-by-bit / digit-by-digit / lookup + quadratic/cubic piecewise Taylor evaluation (`c0 + c1*t + c2*t^2` or `c0 + c1*t + t^2*(c2 + c3*t)`) using QROM + small karatsuba/schoolbook squarer + multiply**?!
+2. **Family B: Piecewise Polynomial + Table Lookup (`QROM` / Classical Prefix + Reversible Horner / Truncated Multiply + Phase Gradient OR `Z_POW` Comb)**
+   - CRITICAL CALCULATION! Suppose we normalize `x in [1, 3133452]` into `e in {0..10}` (`x = 2^(2k) * (1 + f)` or `4^e * m`,Wait: leading-two-bit normalization shifts `22` bits by even shift `2k`, reversible barrel shifter takes ~`40-60 CSWAP` on the 22 wires **ZERO extra ancilla beyond small shift bits, wait: `22` wires ARE reused in-place**!).
+   - Once normalized to `m in [2^20, 2^22)` (`22` bits, top `2` bits are `01, 10, 11`, leaving `20` fractional/low bits!):
+     - Let top `a` bits of normalized mantissa `m` (plus parity `1` or separate `(a+1)` bits? Wait: exponent shift `2^e` shifts the phase exponent! Wait: `2^k` shifts phase by `2^-k`, NOT an integer — so `4^k` scaling divides `sqrt(x)` by `2^k` cleanly! Yes! `1 / sqrt(4^(10-k) * m_norm) = 2^(k-10) / sqrt(m_norm)`!! Because `2^(k-10)` is an exact power of 2, changing `e` ONLY shifts which `Z_POW` angles or bit positions apply — or multiplies the fixed-point mantissa by `2^k` inside phase-kickback!).
+     -Wait: if `m in [0.25, 1.0)` has a `p`-bit prefix (`a` MSBs -> table of size `2^a`, e.g., `a=6` -> 64 entries, `a=7` -> 128 entries, `a=8` -> 256 entries, `a=9` -> 512 entries), what is the error `tol = 2^-24` -> need `~25–26` fractional bits of precision of `1/sqrt(m)`:
+       - Piecewise degree-2 (`c0 + c1*dx + c2*dx^2`, `dx < 2^-a`): error `< ~2^(-3a-4)`! At `a=7`: `3*7+4 = 25` bits; at `a=8`: `28` bits (10x safety margin!!).
+       - What does a **degree-2 or degree-1-with-bivariate / squaring-trick** circuit cost in `(Q, Toff)`?! Notice `dx` is only `(20-a) = 12..14` bits! Wait: computing `dx^2` uses `~14*15/2 ~ 105` AND gates? No, even smaller because we only need top `27 - 2a = 11` bits of `dx^2`!! And can QROM + dirty-ancilla uncomputation + Phase Gradient (wait: `verify_submission_invsqrt.py` prices `Z_POW` at `0.56 log2(1/eps)+5.3` T each, and `phase gradient` isn't pre-loaded free unless we pay to prepare it, OR direct `Z_POW` / binary adder into fixed-point phase vs weighted `Z_POW` on phase digits!) keep peak `Q` at **`29Q–33Q`** and `Toffoli` `< 1,000–1,400`?!
+   - Compare **direct phase-kickback vs QROM + multiply vs Newton-Raphson `y_{k+1} = y_k(3 - m y_k^2)/2` vs digit-recurrence square-root + reciprocal**: remember `kickmix` allows **HMR** (`Had-Measure-Reset`)! Every table lookup / intermediate product can be **measurement-uncomputed** (`0` uncompute Toffolis, only Clifford `Z/CZ/CX` phase correction + maybe `CCZ` if degree-2 phase debt!) OR uncomputed directly! Wait: measure-uncomputing an `L`-bit table or product leaves a phase debt `(-1)^(m . f(inputs))` — if `f` has algebraic degree `<= 2`, paying `(-1)^(m . f)` costs ONLY `0` Toffolis (degree 1 = `Z`!) or O(tiny) Toffolis/CCZs (degree 2)! Check what `CCX`/`HMR` tradeoffs make uncompute dirt cheap!
+3. **Output Concrete Clean-Sheet Specification + Minimal Probe 1D Test**:
+   - Select the single best architecture with **`Q * C < 54,000`** (explicitly show exact qubit map at every cut `0..Q-1`, exact gate counts per stage, exact error bound `< tol(x)` for ALL `3,133,452` inputs, and how phase-debt / uncomputation stays exact under `HMR`).
+   - Provide the exact numerical error verification model to test on Probe 1D (`zhuating` Kaggle CPU) over all `3,133,452` inputs (`x = 1..3,133,452`) before building the full `.kmx`.
+
+Be ruthlessly honest with qubit & Toffoli math: every ancilla, carry, rotation, and uncomputation debt must be accounted for explicitly.

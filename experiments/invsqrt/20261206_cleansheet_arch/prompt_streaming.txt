@@ -1,0 +1,24 @@
+You are a senior quantum arithmetic & reversible circuit synthesis researcher working on Kaggle "Google Quantum AI – Verifiable Quantum Circuit Compilation" benchmark I: `invsqrt`.
+
+Context:
+- In your prior blueprint (`codex_invsqrt_cleansheet.md`), Probe 1D on Kaggle CPU (`zhuating`) JUST verified the 7-bit-prefix Chebyshev-corrected cubic (`R = 2^14`, 96 bins) across ALL `3,133,452` inputs:
+  - `nonpositive_margins = 0`
+  - `min_margin = 290,922,109` ticks (at `x = 3,079,957`) — **2.19x larger than your analytic floor 132.75M!**
+  - `worst_ratio = 0.713063` (at `x = 1,040,525`)
+  - `rotation_eps = 1.5483e-12`, **`rotation_TE = 218.161` TE** (even lower than 223.23 TE!).
+- Combined with your exact 33Q normalizer (`172` gates) + dyadic readout (`220` gates), `outer + rot = 392 + 218.16 = 610.16 TE`, leaving **`1,026` gates** at `33Q` for `QC < 54,000` (or **`1,086` gates** at `34Q` for `QC < 57,700`, or **`962` gates** at `35Q` for `QC < 55,000`!).
+-Wait: also note `m = 290.9M` is so large that maybe **a 24-bit output** (instead of 25-bit!), OR `b=5/6` quartic/cubic without 72-bit storage, OR **streaming / bit-serial Horner QROM evaluation**, OR **two-table bivariate addition / Karatsuba**, might drastically shrink the temporary register requirement!
+
+Read `/Users/zhaohuaxiang/ccjjllt/quantum/.worktree/invsqrt/experiments/invsqrt/20261206_cleansheet_arch/codex_invsqrt_cleansheet.md` and `/Users/zhaohuaxiang/ccjjllt/quantum/data/competition/verifiers/invsqrt/verify_submission_invsqrt.py`.
+
+Answer strictly and constructively:
+1. Check `33Q`, `34Q`, and `35Q` caps (`x` in `q0..q21`, `k` in `q25..q28`? Wait: at `34Q` we have `8` extra ancillas after `(n, k)`! At `35Q` we have `9` extra ancillas! Plus inside `n`, top `a=7` bits are static prefix and low `15` bits are `t`, AND remember **borrowing** `q0` at normalization frees 1 wire cleanly!).
+2. Can **bit-serial / digit-by-digit / streaming QROM Horner evaluation** (where you NEVER hold a full `a_0, a_1, a_2, a_3` coefficient bank, OR you stream partial products of `c * t` bit-by-bit directly into a `~12–16`-qubit or `24–25`-qubit target register using QROM / unary leaves, OR multiply-accumulate with `t` uncomputed/recomputed, OR **Newton-Raphson 1 step / bipartite lookup-add `T0(msb) + T1(mid) * lsb`!**)?
+   - **CRITICAL CHECK ON BIPARTITE / MULTIPARTITE TABLE (`T0 + T1 * dx` linear interpolation or truncated Taylor)**:
+     Wait: if you use **linear piecewise interpolation (`a_0 + a_1 * t`)** instead of degree-3 Horner:
+     At `a=10` (1024 bins, `R=2^10`, bin width `2^11`, `t in [-2^10, 2^10)` — ONLY **11 signed bits**!!):
+     Wait: `10` address bits (`11` if parity-split? `m in [2^20, 2^22)` -> `n < 3*2^20`, so `a=10` covers `[2^20, 3*2^20)` in **`1024`? No, `2^20` span + `2^21` span -> `768` bins!**).
+     - Remainder `(1/2) * (3/4) * a^2` at `a <= 1/512`: `(3/8) / 262144 = 1.4e-6` — too big for linear (`need <= 4e-8`).
+     - At `a=13` (`8,192`? too big QROM). What about **quadratic (`a=9`, 384 bins or `a=8`, 192 bins)**:
+       At `a=8` (`R=2^13`, 192 bins): only `3` terms (`a_0 + t*(a_1 + a_2*t)`), where **`a_2` is only ~8–9 bits**, **`a_1` is ~16 bits**, and **`t` is 13 bits**! Even simpler: with `t^2` factored or **bipartite table for `a_2 * t^2`**, how many Toffolis and qubits does **linear-plus-tiny-quad (`a=8` or `a=7`)** take if we evaluate `((a_3 * t + a_2) * t + a_1) * t + a_0` or `a_0 + a_1*t + corr` via **HMR-uncomputed partial products or in-place bit-serial addition**?!
+3. Give an honest exact `(Q, F, T0, r, m_min, Q*C)` verdict for the best `33Q`, `34Q`, and `35Q` streaming/Horner/bipartite evaluator designs: CAN any clean-sheet design reach **`Q * C < 55,000`** (say `50,000–54,900`), and if YES, give its exact qubit map and gate schedule; if NO (give tightest arithmetic lower bound proof why every reversible polynomial/bipartite/divider at `Q <= 35` exceeds `55,000`), tell us cleanly so we don't waste compute!
