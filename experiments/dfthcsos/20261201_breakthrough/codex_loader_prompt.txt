@@ -1,0 +1,43 @@
+You are a world-class GF(2) algebraic coding / bilinear tensor decomposition / quantum circuit compilation theorist helping break the SOTA on Kaggle Google Quantum AI – Verifiable Quantum Circuit Compilation (`dfthcsos` chemistry angle loaders).
+
+We have the open-source `h8_loaders` repo at `experiments/dfthcsos/20261201_voodoo2_tools/h8_loaders/` (`g1.py`, `g2.py`, `g3.py`, `swap.py`, `build.py`, `b1.py`, `b2.py`, `b4.py`, `stage_c.py`, `loader_emit.py`, `loader_ir.py`, `loader_lift.py`), which achieves 218 T on `k=2..12` (m=24) and 214 T on `k=8,13,14` (m=23).
+
+We ALSO just reverse-engineered the current SOTA public V91 loaders (`submissions/20261201_public_elias_3340/notebook_output/submission.zip` -> `dfthcsos/angle_k_0..14.kmb`, total 3,304 T/pass = 13,108 T total):
+- `k=0` (lo=3, m=32): T=245 (hi=143, lo=4, P=98), HMR+CZ streaming caches in 82 ws qubits.
+- `k=1,5,7,11` (lo=3, m=30): T=240 each (hi=143, lo=1, P=96), HMR+CZ streaming caches (81 initial caches -> 27 prods -> 31x [HMR(2)+CZ, 2 caches, 1 prod] -> 8 prods -> HMR(1)+1 cache -> 30 prods).
+- `k=2,6` (lo=4, m=24): T=213 (hi=68, lo=6, mix=8, P=131 = 127 planes [45(lrk=13)+41(lrk=12)+41(lrk=12)] + 2 singles + 2 terminals). ZERO early HMR!
+- `k=3,4,9,10` (lo=4, m=24): T=212 (hi=68, lo=6, mix=8, P=130 = 126 planes [44+41+41 or 45+40+41] + 2-3 singles + 1-2 terminals). ZERO early HMR!
+- `k=12` (lo=4, m=24): **T=209** (hi=68, lo=6, mix=8, **P=127** = **124 planes [43(lrk=13) + 40(lrk=12) + 41(lrk=12)] + 2 singles + 1 terminal**). ZERO early HMR!
+- `k=8,13,14` (lo=4, m=23): T=205, 206, 205 (hi=68, lo=6, mix=8, P=123, 124, 123 = 120 planes + 2 singles + 1-2 terminals). ZERO early HMR!
+
+WE MEASURED TWO MIND-BLOWING MATHEMATICAL FACTS ABOUT V91 `angle_k_12.kmb` (T=209, exact 0 diff on all 1,219 addresses!):
+FACT A (Stage A — 43 + 40 + 41 = 124 planes on 13 regular cols, m=24):
+- Output space F_2^24 has a 3-step flag V3 (dim 8) < V23 (dim 16) < F_2^24 (dim 24), in a MIXED GL(24) basis (not coordinate bits! Row weights of V23^perp are 4..8).
+- Block 1 (`prods[0:43]`, 43 planes, 86 vectors, lrk=13) reproduces V1 = F_2^24 / V23 on all 13 reg cols (dim W = 75, codim Phi = 104 - 86 = 18!).
+- Block 2 (`prods[43:83]`, 40 planes, 80 vectors, **lrk=12**!) has 1 annihilating low functional `f_2`. Remarkably, for `fvecs = {fvec(p_j, f_2) : j=0..42}`: `rk(fvecs) = 36` (7 of 43 are 0!), `rk(f_2 . T_{V1+V2}) = 16`, AND `rk([fvecs; f_2 . T_{V1+V2}]) = 36`! So ALL 8 outputs of V2 had `f_2 . T_{V2}` fall INSIDE the 36-dim span of `fvecs` (even though ZERO individual coordinate outputs lie in span(fvecs) — ONLY the chosen 8-dim subspace V2 in GL(24)!!).
+- Block 3 (`prods[83:124]`, 41 planes, 82 vectors, **lrk=12**!) has 1 annihilating low functional `f_3` killed by `prods[0:83]`.
+
+FACT B (Stage B — ONLY 1 terminal product + 2 singles, 4 mixed caches per special col `l=6` and `l=8`):
+- For BOTH `l=6` and `l=8`, the 4 mixed caches `c74..c77` (`[l=6] & f_p(b)`) do NOT partition the 76 banks into 5 disjoint classes!
+- Instead, their 4-bit pattern `p(b) in 0..15` across the 76 banks has:
+  `pat 1 (0001): 15 banks`, `pat 2 (0010): 15 banks`, `pat 4 (0100): 15 banks`, and the remaining `31` banks take ALL 13 other patterns `{0,3,5,7,8,9,10,11,12,13,14,15}` (with `bit3=1` on 25 banks, `bit3=0` on 6 banks `[0,7,5,5,0,3]`)!
+- Even MORE astonishing: on `pat 1` (15 banks), every product j has CONSTANT `(du_j, dv_j)` on `l=6`. With 124 planes + 2 singles + 1 terminal (quotient dim = 3 -> 21 remaining outputs):
+  - `15 banks * 21 outputs = 315` equations in `2*124 + 21 = 269` unknowns (`rank = 269`, **`46` OVERCONSTRAINED EQUATIONS**!), AND `rank([M21 | rhs]) = 269` (`0/46` failed checks on `pat 1`, `0/46` on `pat 2`, `0/46` on `pat 4` — AND `0/46` on all 3 classes of `col 8`, PLUS the remaining 31 banks!).
+  - Furthermore, on `V1` alone (`8` outs, `q=[126]` -> `7` outs, `43` planes): `15*7 = 105` eqs, `2*43+7 = 93` unknowns, `rk=91`, **`14` overconstrained eqs ALL ZERO** on `pat 1`!
+  - On `V1+V2` (`16` outs, `q=[124,126]` -> `14` outs, `83` planes): `15*14 = 210` eqs, `2*83+14 = 180` unknowns, **`30` overconstrained eqs ALL ZERO** on `pat 1`!
+  - Meanwhile, on `rand15 = [0..14]`, `37/82` checks FAIL! And `C(46, 15) = 2^{37} << 2^{46}`!
+
+PLEASE SOLVE THESE THREE CONCRETE QUESTIONS WITH COMPLETE MATHEMATICAL RIGOR AND ACTIONABLE ALGORITHMS:
+1. **EXACT REVERSE-ENGINEERING OF FACT A & FACT B**:
+   - **Fact A**: How did the V91 author construct `V1, V2, V3` and `Block 1 (43 planes, e=18)` so that `f_2 . T_{V2}` lies inside `span(fvecs)` (dim 36 in F_2^75) AND `Block 1` only needs 43 planes (instead of `h8_loaders`'s 45 planes at `e=14`), `Block 2` needs 40 planes (lrk=12), and `Block 3` needs 41 planes (lrk=12)? Hint: look closely at `dim(span(fvecs)) = 36` and `f_2` vs choosing `V1` / `V2` / `f_2`! Can we push this EVEN FURTHER to `42 + 39 + 39 = 120` (or `<= 123`) on `m=24` and `<= 117` on `m=23`?
+   - **Fact B**: HOW IS IT MATHEMATICALLY POSSIBLE that `pat 1 (15 banks)`, `pat 2 (15 banks)`, `pat 4 (15 banks)` EACH satisfy `46` overconstrained linear equations (and `14` on V1 alone, `30` on V1+V2, `46` on V1+V2+V3!) when `C(46,15) = 2^{37} << 2^{46}`?! And why are `pat 1, pat 2, pat 4` ALWAYS size 15, 15, 15 while the remaining 31 banks have all 13 other patterns (`0,3,5,7,8..15`)?! WAIT: check if `u_j, v_j` on `col 6` is solved by choosing `pat 1, 2, 4` via `b4` FIRST or by solving a **bilinear / alternating / quadratic** system over `f_0..f_3` — OR wait: WHY did `pat 1` have `0/14` errors on `V1`, `0/30` on `V1+V2`, `0/46` on `V1+V2+V3`?! Notice `14 <= 47`, `16 <= 47`, `16 <= 47`? NO, they are the SAME 15 banks `pat 1` for V1, V2, V3! Explain the EXACT mechanism that makes `rank([M21|rhs]) == 269` on `pat 1, 2, 4` AND on the 31 remaining banks (with 4 mixed caches and ONLY 1 terminal)!
+2. **ZERO-WORD-CHANGE BREAKTHROUGH TO CRUSH V91 (`3,304 T/pass` -> `< 3,200 T/pass` or `< 3,100 T/pass`!)**:
+   - Give concrete, implementable algorithms for:
+     (a) **All 10 H8 slots (`k=2,3,4,6,8,9,10,12,13,14`, currently 2,099 T/pass)**:
+         - Upgrading `k=2,3,4,6,9,10` (212-213 T) to `<= 207-209 T` and `k=12,8,13,14` (205-209 T) to `<= 201-206 T` via Fact A + Fact B + **H9 dead words** (`k=14` has 285 dead words with zero impact on `k+1`; `k=3,4,8,9,10,12,13` have 187-247 dead words!).
+         - **CRITICAL**: Can we break the `|S|=2` (`8` mixed caches) barrier on `lo=4` using **HMR+CZ deferred phase repair** (`|S|=3` -> 12 mixed caches = 86 caches in 82 qubits, or `|S|=4` -> 90 caches) WITHOUT extra Toffolis? Remember our exact streaming theorem: if you need `86` caches in `82` qubits, you must have `dim(future_factors ∩ live_caches) < 82` at the first HMR — is there a structured block/carrier trick (e.g., erasing 4 caches after `g1+g2`, or using `64` bank caches + `4` on-the-fly bank caches, or `2-bit` / `3-bit` compressed mixed caches, or **non-indicator low functions `L_0, L_1`** of weight > 1 instead of `[l=c]`!) that beats `|S|=2` inside 82 qubits?!
+     (b) **The 5 `lo=3` slots (`k=0, 1, 5, 7, 11`, currently `245 + 4*240 = 1,205 T/pass`!)**:
+         - On `k=1,5,7,11` (`m=30`), V91 uses `lo=3` (`143 hi + 1 lo + 96 P = 240 T`).
+         - Can we beat `240 T` via **(i)** `lo=4` (`68 hi + 6 lo + 8 mix = 82` caches + `10+10+10` or `8+8+7+7` Stage A + Fact B -> `< 232 T`?!), OR **(ii)** improved `lo=3` (`144 + P` with `P < 96`, e.g., `P = 88..92` using Fact A's GL(30) flag + `lo=3` mixed caches with HMR+CZ streaming!! WAIT: on `lo=3`, `2R < 144` ALREADY has huge headroom for HMR+CZ streaming — can you add 1 special col on `lo=3` (`a_reg=6`) + mixed caches streamed via HMR+CZ?!)?
+3. **CONCRETE FIRST IMPLEMENTATION PLAN**:
+   - Rank the top 3 zero-word-change loader upgrades by `(expected T/pass saved, engineering simplicity, certainty of working within 1-2 hours on 4-core CPU / Colab T4)`, with exact pseudocode/formulas so we can code, verify exact truth-table + phase-repair correctness, and run unmodified `dfthcsos/verify.py` on Kaggle CPU immediately!

@@ -1,0 +1,17 @@
+{
+  "id": "ccjjllt/qcc-chem-v91-k13-cuda-20261203",
+  "title": "qcc-chem-v91-k13-cuda-20261203",
+  "code_file": "run_ccjjllt_k13_cuda.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "kernel_sources": [],
+  "model_sources": []
+}

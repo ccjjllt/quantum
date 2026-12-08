@@ -1,0 +1,21 @@
+{
+  "id": "jiyujia/qcc-chem-c45-xray-20261203",
+  "title": "qcc-chem-c45-xray-20261203",
+  "code_file": "run_c45_xray.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "aaronflouro/vqcc-33-62172-bundle"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "kernel_sources": [
+    "goodpjw2008/qcc-past-the-one-norm-kink-lb-33-62335"
+  ],
+  "model_sources": []
+}

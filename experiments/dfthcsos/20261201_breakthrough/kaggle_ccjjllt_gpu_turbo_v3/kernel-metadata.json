@@ -1,0 +1,18 @@
+{
+  "id": "ccjjllt/qcc-chem-gpu-turbo-v3-20261201",
+  "title": "qcc-chem-gpu-turbo-v3-20261201",
+  "code_file": "run_gpu_turbo_v3.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "kernel_sources": [
+    "ccjjllt/qcc-chem-gpu-turbo-v2-20261201"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "jiyujia/qcc-chem-r12-b63-gnlbfgs-v2-20261201",
+  "title": "qcc-chem-r12-b63-gnlbfgs-v2-20261201",
+  "code_file": "run_R12_B63_C48_v2t.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "kernel_sources": [
+    "jiyujia/qcc-chem-v91-prune-c-20261201",
+    "jiyujia/qcc-chem-r12-b63-gnlbfgs-20261201"
+  ]
+}

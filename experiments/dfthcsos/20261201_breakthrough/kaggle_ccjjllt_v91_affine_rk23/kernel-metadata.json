@@ -1,0 +1,18 @@
+{
+  "id": "ccjjllt/qcc-chem-v91-affine-rk23-k9k3k12-20261203",
+  "title": "qcc-chem-v91-affine-rk23-k9k3k12-20261203",
+  "code_file": "run_v91_affine_rk23.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "kernel_sources": [
+    "ccjjllt/qcc-chem-gpu-turbo-v2-20261201"
+  ]
+}

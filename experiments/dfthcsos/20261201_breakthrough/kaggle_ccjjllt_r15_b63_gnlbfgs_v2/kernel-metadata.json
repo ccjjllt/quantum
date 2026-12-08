@@ -1,0 +1,19 @@
+{
+  "id": "ccjjllt/qcc-chem-r15-b63-gnlbfgs-v2-20261201",
+  "title": "qcc-chem-r15-b63-gnlbfgs-v2-20261201",
+  "code_file": "run_r15_b63_gnlbfgs_v2.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "kernel_sources": [
+    "ccjjllt/qcc-chem-gpu-turbo-v2-20261201",
+    "ccjjllt/qcc-chem-r15-b63-gnlbfgs-20261201"
+  ]
+}

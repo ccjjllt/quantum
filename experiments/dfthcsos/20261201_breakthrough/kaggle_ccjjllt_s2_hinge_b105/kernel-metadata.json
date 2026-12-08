@@ -1,0 +1,18 @@
+{
+  "id": "ccjjllt/qcc-chem-s2-hinge-b105-20261201",
+  "title": "qcc-chem-s2-hinge-b105-20261201",
+  "code_file": "run_s2_hinge_b105.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "kernel_sources": [
+    "ccjjllt/qcc-chem-gpu-turbo-v2-20261201"
+  ]
+}

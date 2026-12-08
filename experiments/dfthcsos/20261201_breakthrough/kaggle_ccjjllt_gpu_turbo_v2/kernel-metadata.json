@@ -1,0 +1,19 @@
+{
+  "id": "ccjjllt/qcc-chem-gpu-turbo-v2-20261201",
+  "title": "qcc-chem-gpu-turbo-v2-20261201",
+  "code_file": "run_gpu_turbo_v2.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "kernel_sources": [
+    "b05204047elias/vqcc-33-40-sota-deferred-phase-repair",
+    "ccjjllt/qcc-chem-gpu-turbo-v1-20261201"
+  ]
+}

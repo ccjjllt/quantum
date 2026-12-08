@@ -1,0 +1,54 @@
+{
+ "k2.json": {
+  "sha256": "9d4ea45cf100d37e673fe63f1b2d1a00e9cf409369aaaac7a1620822c8258417",
+  "source": "work/h8/fable-b/k2_s2_t5.json"
+ },
+ "k3.json": {
+  "sha256": "3d9e007c4c3fc28c3a599e5ebaaa9e14b36bcd45c054d398ff216b7e29329fc9",
+  "source": "work/h8/k3/b/k3_s4_t5.json"
+ },
+ "k4.json": {
+  "sha256": "89753cdb2e2070a5207a070e35215f5764efe209e26daaf51b23edaca6391b6b",
+  "source": "work/h8/k4/b/plan.json"
+ },
+ "k6.json": {
+  "sha256": "60dcf821d0d90bb09b832a9b0b1dd90f5bf0ff4451bd15b58d1186ab34514a99",
+  "source": "work/h8/k6/b/plan.json"
+ },
+ "k8.json": {
+  "sha256": "4ec9d4e4c4f0603f5b081775d2e4e640fc865eb248bc6e659905084e49073536",
+  "source": "work/h8/k8nat/b/plan.json"
+ },
+ "k9.json": {
+  "sha256": "ef326a13267297802282c22aa2d29ceab84e0f0ef6cf2ca719482c50f8b5d61c",
+  "source": "work/h8/k9/b/plan.json"
+ },
+ "k10.json": {
+  "sha256": "78e04420be9ca590e7adb37c5452e3861fccccf125a61315d7d6f20ee23f799c",
+  "source": "work/h8/k10/b/plan.json"
+ },
+ "k12.json": {
+  "sha256": "aecafa2d8da9bf3a000165d19332db9611d58526ee27b9b9e380bc25adefedcc",
+  "source": "work/h8/k12/b/plan.json"
+ },
+ "k13.json": {
+  "sha256": "4f287ab8622e756592fb0f3040bc28c6dd2038f618e5eb3c882e4506143ab34b",
+  "source": "work/h8/k13nat/b/plan.json"
+ },
+ "k14.json": {
+  "sha256": "0640c1426bc22345570bc5d03e3c11211f9a790dc69a4f123549c4c7bd8f66c7",
+  "source": "work/h8/k14nat/b/plan.json"
+ },
+ "k14_h9.json": {
+  "sha256": "c3ae265844d28b711ff7fa1786e7cbc7cfdec07e7a229819ce75332ed6ac7e3d",
+  "source": "work/h9/fable/k14_plan_v2_212.json (H9 dead-word plan, card 2026-11-25-p-h9)"
+ },
+ "qv2_dead_mask.npy": {
+  "sha256": "0218f53ffaa81e6001be40c48c9193cc4b5695f9d76115c2fdfd407d87bd74ab",
+  "source": "work/h8/qv2_dead_mask.npy (QV2 table cells unused by the official reconstruction)"
+ },
+ "H9.json": {
+  "sha256": "df9cf223b0729710ccbcacceb311b41e2a75bb8a8ffc1e5d6860e78798bbdced",
+  "source": "H9 loader map (P, 1 Dec)"
+ }
+}

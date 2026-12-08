@@ -1,0 +1,18 @@
+{
+  "id": "jiyujia/qcc-chem-v91-zerot-c45-20261201",
+  "title": "qcc-chem-v91-zerot-c45-20261201",
+  "code_file": "run_v91_zerot_c45.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "kernel_sources": [
+    "jiyujia/qcc-chem-v91-prune-c-20261201"
+  ]
+}
