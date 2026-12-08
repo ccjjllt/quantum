@@ -1,0 +1,20 @@
+{
+  "id": "zhuating/qcc-dqi-p7-audit-and-kbracket-20261207",
+  "title": "qcc-dqi-p7-audit-and-kbracket-20261207",
+  "code_file": "run_dqi_p7.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "dataset_sources": [
+    "konradbhopenottaken/qcc-light-mu-selector-dqi",
+    "tonylica/quantum-ai-32-85306-task-generators",
+    "manwithacat/vqcc-chemistry-negative-results"
+  ],
+  "kernel_sources": []
+}
