@@ -1,0 +1,36 @@
+You are a senior quantum algorithmist, finite-field coding theorist, and reversible circuit architect working on Kaggle "Google Quantum AI – Verifiable Quantum Circuit Compilation" benchmark II: `dqi` (Reed-Solomon `(m=4095, n=70, b=12)` DQI MBUC syndrome decoder).
+
+Read ONLY the following workspace files (read-only analysis, do NOT modify any files):
+1. `/Users/zhaohuaxiang/ccjjllt/quantum/data/competition/verifiers/dqi/verify_submission_dqi.py`
+2. `/Users/zhaohuaxiang/ccjjllt/quantum/.worktree/dqi/experiments/dqi/macro_algebra_audit_20261202/CODEX_MACRO_AUDIT.md`
+3. `/Users/zhaohuaxiang/ccjjllt/quantum/.worktree/dqi/artifacts/public_sources/davidpiln_acc1/acc1_extracted.txt`
+4. `/Users/zhaohuaxiang/ccjjllt/quantum/.worktree/dqi/artifacts/public_sources/davidpiln_acc1/acc1_host_model.py`
+5. `/Users/zhaohuaxiang/ccjjllt/quantum/.worktree/dqi/artifacts/public_sources/davidpiln_acc1/acc1_kernels.py`
+6. Key decoder driver files in `/Users/zhaohuaxiang/ccjjllt/quantum/.worktree/dqi/artifacts/public_sources/davidpiln_acc1/kit/playbook/kit/decoder/`: `final_decoder/{decode.py, conversion.py, synthesis.py}`, `exp/decoder/{common.py, extract.py, safe_bridge.py, synthesis.py}`, `exp/scan/scan.py`, `exp/convert/{convert.py, repair.py}`, and `exp/confluent_extract/kernel.py`.
+7. Also inspect `/Users/zhaohuaxiang/ccjjllt/quantum/.worktree/dqi/artifacts/public_sources/elias_dqi_889q_code/vqcc-dqi-889q-source-tree/code/confluent_ext.py` (or summary files there).
+
+Context & Opportunity:
+- Our current verified DQI submission `dqi_wave3_k8` (`49f3a252`) uses `Q = 900`, `T = 316,070`, `Q^2 * T = 256.017B`, and ALREADY won `33.67465` publicScore at 0-error, beating the `33.62520` public blend.
+- Meanwhile, top leaderboard teams (`35.03`, `35.27`, `35.36`) are far ahead. And **David Pilný** (currently `#8` at `34.10272` and previously `#2` at `33.76`) just published **ACC1** (`davidpiln/acc1-one-shared-denominator-for-a-dqi-decoder`, Apache-2.0!) plus **66 complete source files** of `SomeJoint`'s Apache-2.0 decoder!
+- Wait: what did David Pilný report in `ACC1`?
+  - Holding ONE shared 24-qubit denominator register `Z` (`Z_g = Z_{g-1} * D_g`) removes replay of each chain (`23,600 T/shot`) and normalize/chart blocks (`18,350 T/shot`) in the reverse (`~42,000` forward+reverse savings minus unscaling/defer cost, net **~31,600 Toffolis/shot saved** for `+24 qubits`, net `-3.1%` cost!).
+  - AND he revealed the exact root cause of why standard builds fail on 21-25% (or rare ~1e-5) shots: **the pole flag bug** (`[h=0]` vs weight-only `[w odd and w <= 2g - 1]`)!
+  - Even better: look at `H066` in `CODEX_MACRO_AUDIT.md` & Dead Ends Atlas (double-node homogeneous extraction `-28k .. -46k` T/shot!), and look at `konrad`'s additive-FFT selector / `Wave 3` masked-phase optimization (`-40 T/shot` + `-56` D16 pairs), AND look at raw `.kmb` size (`<= 2.15 GB` for Kaggle 30 GB evaluation VM).
+
+Your task: Design a **concrete, buildable Apache-2.0 source-level DQI decoder architecture** from `davidpiln_acc1/kit` + `acc1_kernels.py` (+ `elias_dqi_889q_code` / `konrad` selector if applicable) that breaks cleanly below `Q^2 * T = 248B` (and ideally `< 230B`!) with **`0` value/phase errors across multiple salts** and raw `.kmb <= 2.15 GB`.
+
+Specifically analyze and verify from the exact source files:
+1. **Complete Reconstruction Audit of `davidpiln_acc1/kit`**:
+   - What exact circuit does `kit/playbook/kit/decoder/final_decoder/decode.py` build as-is? What are its `Q`, static/expected Toffoli count, `.kmb` file size, error rate (including pole-flag or `convert` or `scan` defects), and bottleneck stage-by-stage breakdown (`extract`, `convert`, `synthesis`, `scan`, `reverse`)?
+   - Does `final_decoder/` already include `C1` / `SomeJoint` 892Q or an older/newer variant? Compare `final_decoder/` vs `exp/confluent_extract/` vs `exp/decoder/` vs `elias_dqi_889q_code`.
+2. **Integrating `ACC1` (Shared 24Q Denominator `Z` + Deferred Inverse `W_f` + Pole-Flag Fix)**:
+   - Trace the exact register/qubit peak `Q` when integrating `acc1_kernels.py` into `final_decoder/`: check Peak Ordering Detail #3 (`un-inverse of g-1` before `step (c)`), Hidden Width Detail #4 (`Q = 891 -> 915` or lower if convert/extract width is trimmed!), and Pole Flag Detail #5 (`[w odd and w <= 2g - 1]`).
+   - Compute exact `Q` and `T` and `Q^2 * T` after `ACC1` integration! Can `Q` with `ACC1` be `< 915` (e.g. `<= 905` or even `<= 895` by tightening extraction/synthesis temporaries)?
+3. **Combining `H066` (Double-Node Homogeneous Extraction) & Beyond-ACC1 Cuts**:
+   - Check whether `SomeJoint`'s tree (`exp/confluent_extract`, `exp/fold_joint`, `exp/partial_gauge`, `exp/mask_projection`, `exp/mul99`) already uses C1/double-node extraction, or if `H066` (`281 -> 182 + 99`, saving `-28k .. -46k` T/shot!) stacks orthogonally on top of `ACC1`!
+   - Also check: can `GF(2^24)` multiply / `inverse_stream` (`acc1_kernels` uses `387` vs `513` Toffolis!) / `convert` (`~123k T`, can shared-width or shorter Hankel/FFT save `10k-30k` T?) / `scan` (`44k T`, can Konrad selector + root-cell compaction save more?) / Measurement-Based Uncomputation (`R(eps)` vs `.kmb` size <= 2.15 GB) be stacked to reach **`T <= 250,000` at `Q <= 905`** (`Q^2*T <= 205B` -> `+1.7` GM from `dqi` alone!)?
+4. **Zero-Error Reliability & Pole/Degree-Drop Contract**:
+   - Why do current public builds (`3fb3bafb`, `49f3a252`) still suffer ~49% chance of `>=1` failed shot across 102,400 shots? If our source-built decoder eliminates `degree-drop` / `pole-flag` errors (`k = 0` on ALL salts reliably!), `R` drops from `1.201` (1 err) to `1.191` (`0` err) deterministically — AND can `log_weight` / edge-case handling eliminate ALL remaining failures?
+5. **Step-by-Step Build & Verification Plan** for Probe 1C on Kaggle CPU (`qingyu1232`).
+
+Keep every symbol name, file path, line number, qubit accounting, and Toffoli count strictly verified from the files you read.

@@ -1,0 +1,19 @@
+You are a senior quantum-algorithms & reversible Galois-field circuit architect working on Kaggle "Google Quantum AI – Verifiable Quantum Circuit Compilation", Task 2 (`dqi` BCH(n=4095, k=3255, d>=71) / syndrome decoding up to t<=35 errors).
+
+Read:
+1. `/Users/zhaohuaxiang/ccjjllt/quantum/data/competition/verifiers/dqi/verify_submission_dqi.py`
+2. `/Users/zhaohuaxiang/ccjjllt/quantum/.worktree/dqi/experiments/dqi/macro_algebra_audit_20261202/CODEX_MACRO_AUDIT.md`
+3. `/Users/zhaohuaxiang/ccjjllt/quantum/.worktree/dqi/experiments/dqi/20261206_acc1_h066_design/codex_acc1_h066_design.md`
+
+Verified current baseline & competition target:
+- Current `dqi` in our submission (`dqi_wave3_k8`, `49f3a252`): `900Q`, `1.789 GB`, `316,071 T/shot`, `5-salt Q^2*T = 256.0177B` (`4 val err / 0 ph err in 512k`, `0-err proxy = 304.98B`, overall `ccjjllt` score = `33.67465`).
+- Current `#1` (`Z^3C^1oherence`) = `35.36103`. Beating `35.36103` by `DQI` alone (with current `dfthcsos = 244.26M` and `invsqrt = 59,870.71`) requires reducing `DQI` cost from `304.98B` to **`<= 263.4B`** (or `<= 250B` with small error), i.e., a **>= 15% reduction in `Q^2 * T_eff`**, while respecting `raw .kmb <= 2.15 GB` (approx `< 2.15e9` bytes, Kaggle verifier RAM/timeout `<= 30 min`).
+
+Conduct a rigorous, concrete, resource-priced GO/NO-GO architecture study:
+1. Could a **clean-sheet decoder architecture** (NOT tweaking the 900Q Liston/Syed/Tony binary, which `CODEX_MACRO_AUDIT.md` audited) reach **`Q^2 * T <= 220B`** (say `500-750Q` with `<= 350k T` or `900Q` with `<= 260k T`) within `2.15 GB` `.kmb`? Evaluate concretely:
+   - **Route A (Inversionless Berlekamp-Massey: RiBM / SiBM / folded e-RiBM)** over `GF(2^12)` (`12`-bit words): exact register budget (how many 12-bit words live during 35-step or 70-step iteration vs reversible history/uncomputation or measurement-based cleanup `HMR`+phase correction!). Price exact `GF(2^12)` multiplier Toffolis (with Karatsuba/Toom/ANF + HMR cleanup vs Bennett vs uncompute), exact peak qubits `Q` (remember `840` syndrome qubits are fixed!) and `T/shot`.
+   - **Route B (Euclidean / Half-GCD / Subquadratic Extended GCD vs Liston/Syed continued-fraction)**: can Euclidean with small quotient degrees beat `316k T` at `Q <= 900`?
+   - **Route C (Root scan + Forney / Direct Phase Identity `phi = Tr(sum_{i<deg L} r_i S_i)`)**: `49f3a252` spends `~44,200 T` on Chien root scan + Forney phase. Can **additive FFT / Gao-Mateer Taylor evaluation** over `GF(2^12)` (`4,096` points) or **polynomial remainder mod `L(X)`** cut those `~44,200 T` (plus `~270k T` solver+undo)? Wait: if we ONLY keep the existing `S_0..S_69` input contract (`verify_submission_dqi.py`), check how much `Q^2 * T` changes if `T` falls by `30k–100k` OR `Q` falls from `900` to `865–889`.
+   - **Route D (Exact Reversible Error-Locator / Phase-Free Uncomputation & `GF(2^12)` Multiplier Optimization)**: notice `verify_submission_dqi.py` evaluates ALL 35 syndromes at `wt <= 35` AND checks value + phase! What is the strict mathematical & circuit lower bound on `Q^2 * T` when **840 syndrome qubits must remain live in place**? Wait: at minimum `Q >= 840` (`840^2 = 705,600`, vs `900^2 = 810,000` -> `Q` alone can save at most `12.9%` if `0` ancillas!). So with `Q = 860..920`, getting `Q^2 * T <= 220B` requires `T <= 260k–295k`. Is `T <= 260k` achievable with `Q <= 900` cleanly compiled in `.kmb <= 2.15 GB`, and HOW?
+
+Return a crisp **GO / NO-GO** verdict, exact `(Q, T_est, Q^2*T, .kmb_size_est)` table for the top 1–2 concrete clean-sheet designs (if GO), or exact arithmetic proof of where qubits/Toffolis blow past `256B` (if NO-GO).
