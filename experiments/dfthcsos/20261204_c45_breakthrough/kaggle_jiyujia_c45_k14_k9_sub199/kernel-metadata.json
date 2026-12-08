@@ -1,0 +1,18 @@
+{
+  "id": "jiyujia/qcc-chem-c45-k14-k9-sub199-20261204",
+  "title": "qcc-chem-c45-k14-k9-sub199-20261204",
+  "code_file": "run_k14_k9_sub199.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "aaronflouro/vqcc-33-62172-bundle"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "kernel_sources": []
+}
